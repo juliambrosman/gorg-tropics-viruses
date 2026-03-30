@@ -1,0 +1,117 @@
+{
+    "version": "2.6.1",
+    "command_line": "gtdbtk classify_wf --genome_dir /mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/contigs/microbes/ --out_dir /mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/ --cpus 32 --extension fasta",
+    "database_version": "r226",
+    "database_path": "/mnt/databases/gtdbtk/release226",
+    "steps": [
+        {
+            "name": "ANI screen",
+            "output_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+            "starts_at": "2025-12-16T09:04:52.872958",
+            "ends_at": "2025-12-16T09:46:35.667856",
+            "duration": "0:41:42",
+            "status": "completed",
+            "genome_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/contigs/microbes/",
+            "batchfile": null,
+            "min_af": 0.5,
+            "output_files": {
+                "bac120": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/ani_screen/gtdbtk.bac120.ani_summary.tsv",
+                "ar53": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/ani_screen/gtdbtk.ar53.ani_summary.tsv"
+            }
+        },
+        {
+            "name": "identify",
+            "output_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+            "starts_at": "2025-12-16T09:46:35.727980",
+            "ends_at": "2025-12-16T10:10:27.516042",
+            "duration": "0:23:51",
+            "status": "completed",
+            "genes": false,
+            "extension": "fasta",
+            "write_single_copy_genes": false,
+            "genome_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/contigs/microbes/",
+            "batchfile": null,
+            "output_files": {
+                "all": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/identify/gtdbtk.failed_genomes.tsv",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/identify/gtdbtk.translation_table_summary.tsv"
+                ],
+                "ar53": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/identify/gtdbtk.ar53.markers_summary.tsv"
+                ],
+                "bac120": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/identify/gtdbtk.bac120.markers_summary.tsv"
+                ]
+            }
+        },
+        {
+            "name": "align",
+            "output_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+            "starts_at": "2025-12-16T10:10:27.517204",
+            "ends_at": "2025-12-16T10:20:17.846391",
+            "duration": "0:09:50",
+            "status": "completed",
+            "identify_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+            "skip_gtdb_refs": false,
+            "taxa_filter": null,
+            "min_perc_aa": 10,
+            "custom_msa_filters": false,
+            "skip_trimming": false,
+            "rnd_seed": null,
+            "cols_per_gene": null,
+            "min_consensus": null,
+            "max_consensus": null,
+            "min_perc_taxa": null,
+            "outgroup_taxon": null,
+            "output_files": {
+                "bac120": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/gtdbtk.bac120.filtered.tsv",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/gtdbtk.bac120.msa.fasta",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/gtdbtk.bac120.user_msa.fasta"
+                ],
+                "ar53": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/gtdbtk.ar53.filtered.tsv",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/gtdbtk.ar53.msa.fasta",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/gtdbtk.ar53.user_msa.fasta"
+                ],
+                "all": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/align/intermediate_results/gtdbtk.align.failed.tsv"
+                ]
+            }
+        },
+        {
+            "name": "classify",
+            "output_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+            "starts_at": "2025-12-16T10:20:17.846808",
+            "ends_at": "2025-12-16T13:20:15.934680",
+            "duration": "2:59:58",
+            "status": "completed",
+            "align_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+            "genome_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/contigs/microbes/",
+            "batchfile": null,
+            "scratch_dir": null,
+            "debug_option": false,
+            "full_tree": false,
+            "skip_ani_screen": true,
+            "output_files": {
+                "ar53": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.ar53.summary.tsv"
+                ],
+                "bac120": [
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.backbone.bac120.classify.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.3.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.8.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.1.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.2.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.5.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.7.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.classify.tree.6.tree",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.tree.mapping.tsv",
+                    "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/classify/gtdbtk.bac120.summary.tsv"
+                ]
+            }
+        }
+    ],
+    "output_dir": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/",
+    "path": "/mnt/scgc/scgc_nfs/lab/julia/gorg-virus/notebooks/gorgv-genomad/vcontig_bioinfo/gtdbtk/gorg-tropics_non-virus_contigs/gtdbtk.json"
+}

@@ -1,0 +1,877 @@
+## Contig_id,Category,Fragment,Nb genes,Nb genes contigs,Nb phage hallmark genes,Non-Caudovirales phage gene enrichment sig,Pfam depletion sig,Phage gene enrichment sig,Short genes enrichment sig,Strand switch depletion sig,Uncharacterized enrichment sig,category,id
+VIRSorter_AG-313-B02_NODE_19,2,VIRSorter_AG-313-B02_NODE_19,4,4,,,,2.33940189242128,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-C05_NODE_24,2,VIRSorter_AG-313-C05_NODE_24,15,15,2,,6.42276571553309,gene_2-gene_14:2.77195834823114,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-C05_NODE_7,2,VIRSorter_AG-313-C05_NODE_7,65,65,,,21.63287316332375,gene_3-gene_63:11.08646135311415,,gene_8-gene_65:3.96969291642276,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-D21_NODE_22,2,VIRSorter_AG-313-D21_NODE_22,4,4,1,,2.85952002490123,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-D21_NODE_6,1,VIRSorter_AG-313-D21_NODE_6-gene_60-gene_82,23,82,3,,gene_64-gene_82:10.15119553409339,gene_60-gene_82:5.54100769635444,,,,category 1 (sure),Prophages
+VIRSorter_AG-313-G06_NODE_20,2,VIRSorter_AG-313-G06_NODE_20,10,10,,,3.13784932323475,2.49336899279398,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-O04_NODE_12,1,VIRSorter_AG-313-O04_NODE_12,7,7,2,,2.52240797815975,2.11260918858845,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-313-O04_NODE_1,2,VIRSorter_AG-313-O04_NODE_1,27,27,,,7.49629180536686,gene_7-gene_20:2.86960161240552,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-P02_NODE_7,2,VIRSorter_AG-313-P02_NODE_7,28,28,1,,gene_2-gene_28:15.18679946414396,,gene_5-gene_27:2.19793096668353,,gene_3-gene_26:4.03880439268786,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-P06_NODE_16,2,VIRSorter_AG-313-P06_NODE_16,12,12,,,6.58147351500699,gene_2-gene_11:5.09870412928517,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-313-P06_NODE_8,2,VIRSorter_AG-313-P06_NODE_8,39,39,4,,21.25132753462959,gene_4-gene_13:4.89055581253446,gene_1-gene_21:3.20122839590215,,gene_14-gene_39:4.84265600473845,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-C05_NODE_5,2,VIRSorter_AG-319-C05_NODE_5,11,11,,,5.48698274083248,4.37377912612157,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-C11_NODE_66,2,VIRSorter_AG-319-C11_NODE_66,4,4,,,2.40993560031969,2.61879203279460,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-C15_NODE_6,2,VIRSorter_AG-319-C15_NODE_6,43,43,2,,16.96114970640533,gene_2-gene_43:8.12797104158677,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-C15_NODE_7,2,VIRSorter_AG-319-C15_NODE_7,36,36,1,,12.10920111091046,gene_17-gene_36:2.65433842830575,gene_1-gene_22:3.03158630674626,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-C21_NODE_54,2,VIRSorter_AG-319-C21_NODE_54,7,7,,,4.17720113818802,2.51402076315393,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-E20_NODE_2,2,VIRSorter_AG-319-E20_NODE_2,75,75,,,39.18605527139133,gene_2-gene_64:16.68385632313003,5.49753481136556,gene_7-gene_73:4.40112782172673,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-F18_AG-319-F18_NODE_20,2,VIRSorter_AG-319-F18_AG-319-F18_NODE_20,7,7,,,5.52149200215431,2.53118733127286,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-F21_NODE_46,2,VIRSorter_AG-319-F21_NODE_46,8,8,,,5.84923750165936,4.57558876154615,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-G09_NODE_14,2,VIRSorter_AG-319-G09_NODE_14,32,32,,,14.86585450853721,gene_1-gene_31:5.22872486541944,gene_9-gene_23:2.03243007191199,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-G09_NODE_42,2,VIRSorter_AG-319-G09_NODE_42,10,10,2,,6.02960083840624,,2.78649887135540,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-G21_NODE_19,2,VIRSorter_AG-319-G21_NODE_19,17,17,,,9.21163304184290,gene_3-gene_17:6.31341858083350,gene_1-gene_11:3.08386770637745,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-G21_NODE_5,2,VIRSorter_AG-319-G21_NODE_5,43,43,,,24.46202587734427,gene_2-gene_39:15.98112427007158,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-I10_NODE_40,2,VIRSorter_AG-319-I10_NODE_40,8,8,,,,2.52401496780322,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-J03_NODE_8,2,VIRSorter_AG-319-J03_NODE_8,7,7,,,,2.12951423879416,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-J10_NODE_1,2,VIRSorter_AG-319-J10_NODE_1,26,26,,,3.97182515382402,3.90766675893500,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-J10_NODE_2,2,VIRSorter_AG-319-J10_NODE_2,28,28,2,,4.35134118250738,gene_18-gene_28:2.47664441238348,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-K08_NODE_25,2,VIRSorter_AG-319-K08_NODE_25-gene_5-gene_15,11,15,,,gene_5-gene_15:2.86761902132543,gene_5-gene_14:2.02388162525236,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-319-K21_NODE_10,2,VIRSorter_AG-319-K21_NODE_10,26,26,,,15.17152969037025,gene_1-gene_25:7.18880989979324,gene_2-gene_21:2.96094762017152,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-K21_NODE_29,2,VIRSorter_AG-319-K21_NODE_29,12,12,,,7.23241234401075,gene_1-gene_11:3.18203067551791,gene_1-gene_11:2.75098849548826,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-L17_NODE_7,2,VIRSorter_AG-319-L17_NODE_7-gene_3-gene_28,26,38,,,gene_3-gene_28:12.33324526439605,gene_8-gene_28:2.04606503105125,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-319-L18_NODE_6,2,VIRSorter_AG-319-L18_NODE_6,7,7,,,,2.49732245204816,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-L20_NODE_21,1,VIRSorter_AG-319-L20_NODE_21,4,4,1,,2.94754213341739,2.66674234530405,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-319-O19_NODE_25,2,VIRSorter_AG-319-O19_NODE_25,5,5,,,2.84177067418014,2.14387188212046,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-319-P04_NODE_51,2,VIRSorter_AG-319-P04_NODE_51,5,5,,,4.29539341673754,2.44261691139059,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-B18_NODE_17,2,VIRSorter_AG-325-B18_NODE_17,17,17,,,11.98706925316020,gene_2-gene_13:4.31930322000817,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-C02_AG-325-C02_NODE_41,2,VIRSorter_AG-325-C02_AG-325-C02_NODE_41,5,5,,,3.95462769210036,2.35912121118488,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-C16_NODE_15,2,VIRSorter_AG-325-C16_NODE_15,12,12,1,,6.18723485739978,gene_3-gene_12:3.59989718605642,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-C16_NODE_2,2,VIRSorter_AG-325-C16_NODE_2,49,49,,,25.52817942106528,gene_1-gene_47:18.98489362188386,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-I09_NODE_21,2,VIRSorter_AG-325-I09_NODE_21,10,10,,,6.84070527394452,3.15944055243052,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-I09_NODE_25,2,VIRSorter_AG-325-I09_NODE_25,19,19,,,11.25697733100035,gene_1-gene_12:5.11947146469810,gene_9-gene_18:4.68723044294770,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-I09_NODE_41,2,VIRSorter_AG-325-I09_NODE_41,5,5,,,3.42035263697226,2.23007473535585,2.06752623532285,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-J19_NODE_3,2,VIRSorter_AG-325-J19_NODE_3,9,9,,,,2.36295853094717,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-M05_NODE_39,2,VIRSorter_AG-325-M05_NODE_39,8,8,,,,2.48267859940155,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-M21_NODE_1,2,VIRSorter_AG-325-M21_NODE_1,49,49,4,,10.32370417797094,gene_1-gene_31:6.47153929442619,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-O14_NODE_35,2,VIRSorter_AG-325-O14_NODE_35,4,4,,,3.14131934004307,3.00470223510585,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-O23_NODE_54,2,VIRSorter_AG-325-O23_NODE_54,3,3,,,2.32276861950036,2.41099750745025,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-325-P04_NODE_36,2,VIRSorter_AG-325-P04_NODE_36,4,4,,,2.73198791343842,3.01999855912043,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-A06_NODE_21,2,VIRSorter_AG-333-A06_NODE_21,7,7,1,,3.38397236418081,,,,2.35387910491921,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-A09_NODE_12,2,VIRSorter_AG-333-A09_NODE_12,9,9,1,,3.90290004844715,,,,2.14707873909121,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-D10_NODE_15,2,VIRSorter_AG-333-D10_NODE_15,10,10,,,3.66906385888792,2.05962737879777,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-E20_NODE_28,2,VIRSorter_AG-333-E20_NODE_28,17,17,1,,8.10384539347966,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-G14_NODE_24,2,VIRSorter_AG-333-G14_NODE_24,6,6,1,,2.21416712827366,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-J23_NODE_10,1,VIRSorter_AG-333-J23_NODE_10,8,8,3,,2.49595627273207,3.88500155679626,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-333-J23_NODE_1,2,VIRSorter_AG-333-J23_NODE_1,17,17,,,3.74760457878835,gene_2-gene_17:4.68287167517380,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-J23_NODE_5,2,VIRSorter_AG-333-J23_NODE_5,11,11,,,2.95481862028693,gene_2-gene_11:3.04481327491847,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-J23_NODE_6,2,VIRSorter_AG-333-J23_NODE_6,22,22,,,3.52237103567626,2.67497901161090,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-J23_NODE_8,2,VIRSorter_AG-333-J23_NODE_8,11,11,,,2.95481862028693,4.86475588587519,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-J23_NODE_9,2,VIRSorter_AG-333-J23_NODE_9,10,10,,,3.11994534091508,2.52903702483343,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-K13_NODE_12,1,VIRSorter_AG-333-K13_NODE_12,17,17,2,,10.75049893477865,10.54540224095519,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-333-M13_NODE_4,2,VIRSorter_AG-333-M13_NODE_4,31,31,,,17.82343381779665,gene_1-gene_30:14.30381445591722,gene_14-gene_30:3.59697584986351,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-M23_NODE_32,2,VIRSorter_AG-333-M23_NODE_32,3,3,,,,2.23181144955763,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-N15_NODE_2,2,VIRSorter_AG-333-N15_NODE_2,112,112,2,gene_13-gene_112:2.80458650622761,gene_88-gene_112:14.77631138737003,gene_99-gene_112:5.67250979542885,gene_95-gene_105:3.61904223280695,gene_13-gene_112:2.80458650622761,gene_13-gene_112:2.80458650622761,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-O03_NODE_31,2,VIRSorter_AG-333-O03_NODE_31,8,8,,,6.70519344047142,3.11084319489765,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-333-P03_NODE_1,1,VIRSorter_AG-333-P03_NODE_1-gene_4-gene_103,100,159,5,gene_4-gene_103:15.43143253823495,gene_4-gene_103:15.43143253823495,,gene_4-gene_103:15.43143253823495,gene_4-gene_103:15.43143253823495,gene_4-gene_103:15.43143253823495,category 1 (sure),Prophages
+VIRSorter_AG-337-B23_NODE_20,2,VIRSorter_AG-337-B23_NODE_20,6,6,,,2.85570026559024,2.03230374060379,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-C14_NODE_21,2,VIRSorter_AG-337-C14_NODE_21,7,7,,,5.93886348034182,3.68776584521583,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-F07_NODE_1,2,VIRSorter_AG-337-F07_NODE_1-gene_32-gene_44,13,44,,,gene_32-gene_44:5.92769901683223,gene_33-gene_43:3.05710261741701,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-337-F21_NODE_110,1,VIRSorter_AG-337-F21_NODE_110,6,6,2,,3.42571809477047,2.10905911635853,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-337-I11_NODE_1,2,VIRSorter_AG-337-I11_NODE_1,46,46,3,,gene_1-gene_44:15.38630483403781,,,,gene_1-gene_44:2.15664830272045,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-J10_NODE_38,2,VIRSorter_AG-337-J10_NODE_38,5,5,,,3.79668224327655,2.36022064033983,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-J16_NODE_18,2,VIRSorter_AG-337-J16_NODE_18,29,29,2,,gene_1-gene_26:9.26889291280347,gene_1-gene_20:6.60102641245524,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-J18_NODE_35,1,VIRSorter_AG-337-J18_NODE_35,10,10,2,,5.38262117127303,2.20695670395945,,2.00310976264071,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-337-J18_NODE_20,2,VIRSorter_AG-337-J18_NODE_20,16,16,,,7.16503584269462,gene_1-gene_14:6.60976101233723,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-J18_NODE_31,2,VIRSorter_AG-337-J18_NODE_31,11,11,,,5.44376203368067,5.57917061501174,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-J18_NODE_36,2,VIRSorter_AG-337-J18_NODE_36,16,16,,,7.16503584269462,7.95491806885738,gene_6-gene_16:2.08198171452969,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-K19_NODE_7,2,VIRSorter_AG-337-K19_NODE_7,40,40,4,,23.70923361046275,gene_10-gene_40:10.05830348263969,,2.00664408908736,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-L21_NODE_20,2,VIRSorter_AG-337-L21_NODE_20,12,12,,,2.57951346217565,gene_1-gene_10:2.46433239518339,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-M03_NODE_47,2,VIRSorter_AG-337-M03_NODE_47,9,9,,,4.05013120960095,2.22255812434530,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-M22_NODE_10,2,VIRSorter_AG-337-M22_NODE_10-gene_4-gene_16,13,26,1,,gene_4-gene_16:4.09692776729508,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-337-O03_NODE_14,2,VIRSorter_AG-337-O03_NODE_14,17,17,,,gene_1-gene_15:6.05951093058983,gene_1-gene_15:2.27230083185101,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-337-P07_NODE_41,2,VIRSorter_AG-337-P07_NODE_41,8,8,,,2.36725715062475,3.61484959836155,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-B06_NODE_76,2,VIRSorter_AG-343-B06_NODE_76,4,4,,,2.18320011450986,3.03651205228085,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-B16_NODE_1,1,VIRSorter_AG-343-B16_NODE_1-gene_51-gene_150,100,164,4,gene_51-gene_150:7.86630880917786,gene_51-gene_150:7.86630880917786,,gene_51-gene_150:7.86630880917786,gene_51-gene_150:7.86630880917786,gene_51-gene_150:7.86630880917786,category 1 (sure),Prophages
+VIRSorter_AG-343-E05_NODE_17,2,VIRSorter_AG-343-E05_NODE_17,10,10,,,3.75241280015962,2.41418634139709,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-E22_NODE_11,2,VIRSorter_AG-343-E22_NODE_11,8,8,,,5.21022411198515,4.35254435480220,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-E22_NODE_13,2,VIRSorter_AG-343-E22_NODE_13,4,4,1,,2.60511205599257,,,,2.02219144655515,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-E22_NODE_5,2,VIRSorter_AG-343-E22_NODE_5,12,12,,,7.03718491759408,gene_3-gene_12:2.17503730156062,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-I09_NODE_11,2,VIRSorter_AG-343-I09_NODE_11,27,27,3,,8.86963083473271,gene_1-gene_26:13.77046264860328,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-I09_NODE_40,2,VIRSorter_AG-343-I09_NODE_40,5,5,1,,2.05604202687498,,2.06752623532285,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-J13_NODE_14,2,VIRSorter_AG-343-J13_NODE_14,8,8,,,2.76034625184991,2.72294226576527,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-K03_NODE_16,2,VIRSorter_AG-343-K03_NODE_16,13,13,,,gene_2-gene_13:5.15726007075986,gene_2-gene_12:2.07799592015866,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-K03_NODE_2,2,VIRSorter_AG-343-K03_NODE_2,149,149,4,gene_28-gene_127:45.01787144312371,gene_28-gene_127:45.01787144312371,gene_2-gene_101:17.90264235898673;gene_13-gene_112:18.82688438172908;gene_3-gene_102:17.90264235898673;gene_12-gene_111:18.82688438172908;gene_21-gene_120:19.77760202529605;gene_20-gene_119:19.77760202529605;gene_5-gene_104:17.90264235898673;gene_4-gene_103:17.90264235898673,gene_28-gene_127:45.01787144312371,gene_28-gene_127:45.01787144312371,gene_28-gene_127:45.01787144312371,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-K03_NODE_4,2,VIRSorter_AG-343-K03_NODE_4,132,132,,gene_10-gene_109:45.10350044572208,gene_10-gene_109:45.10350044572208,gene_1-gene_100:8.69756938390802;gene_27-gene_118:14.80762929897091,gene_10-gene_109:45.10350044572208,gene_10-gene_109:45.10350044572208,gene_10-gene_109:45.10350044572208,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-K10_NODE_5,2,VIRSorter_AG-343-K10_NODE_5,17,17,,,10.34996539121862,gene_1-gene_10:2.67052987494316,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-K11_NODE_3,2,VIRSorter_AG-343-K11_NODE_3,36,36,1,,6.71975722316240,,,,6.01980258973290,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-M08_NODE_11,2,VIRSorter_AG-343-M08_NODE_11,5,5,,,2.66972085715249,2.00277138796832,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-M11_NODE_1,2,VIRSorter_AG-343-M11_NODE_1-gene_78-gene_125,48,151,4,,gene_78-gene_125:33.16989483607984,gene_78-gene_117:12.51818442024795,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-343-O21_NODE_23,2,VIRSorter_AG-343-O21_NODE_23-gene_1-gene_13,13,18,1,,gene_1-gene_13:4.84397210987481,,,,gene_1-gene_12:3.08397089601098,category 2 (somewhat sure),Prophages
+VIRSorter_AG-343-P09_NODE_3,2,VIRSorter_AG-343-P09_NODE_3,48,48,4,,22.52783605667734,gene_13-gene_47:8.08986361448482,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-P16_NODE_1,2,VIRSorter_AG-343-P16_NODE_1,104,104,4,gene_5-gene_104:9.51590383015299,gene_5-gene_104:9.51590383015299,,gene_5-gene_104:9.51590383015299,gene_5-gene_104:9.51590383015299,gene_5-gene_104:9.51590383015299,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-343-P16_NODE_6,2,VIRSorter_AG-343-P16_NODE_6,44,44,4,,4.32791167689625,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-A02_NODE_3,2,VIRSorter_AG-349-A02_NODE_3-gene_59-gene_110,52,122,4,,gene_59-gene_110:34.83598974332185,gene_80-gene_110:6.93235339086247,gene_60-gene_110:4.45217604135432,,gene_60-gene_84:3.95010673169917,category 2 (somewhat sure),Prophages
+VIRSorter_AG-349-A20_NODE_20,2,VIRSorter_AG-349-A20_NODE_20,6,6,,,2.20114955768002,2.06038146872466,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-B03_NODE_36,2,VIRSorter_AG-349-B03_NODE_36,6,6,,,2.59260804928411,2.11307437975761,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-B10_NODE_31,2,VIRSorter_AG-349-B10_NODE_31,3,3,,,2.27900353406889,2.08665103523365,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-C13_NODE_14,2,VIRSorter_AG-349-C13_NODE_14,76,76,1,,34.42301176021508,gene_4-gene_73:23.03711739646090,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-C18_NODE_22,2,VIRSorter_AG-349-C18_NODE_22,4,4,,,2.50897414938485,2.78977393749818,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-D06_NODE_21,2,VIRSorter_AG-349-D06_NODE_21,5,5,,,2.56913995351253,2.24983868110487,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-D09_NODE_21,2,VIRSorter_AG-349-D09_NODE_21,16,16,1,,2.02099900902880,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-E22_NODE_10,2,VIRSorter_AG-349-E22_NODE_10,11,11,,,6.22162825638723,6.87836007555677,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-E22_NODE_21,2,VIRSorter_AG-349-E22_NODE_21,17,17,,,8.79631038003428,8.01003643243471,gene_3-gene_13:4.34734373923942,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-349-K20_NODE_2,2,VIRSorter_AG-349-K20_NODE_2,14,14,,,,2.12733821248567,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-A03_NODE_102,2,VIRSorter_AG-359-A03_NODE_102,9,9,1,,5.30775497815801,,2.07929796534391,,4.05311457061027,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-A03_NODE_153,2,VIRSorter_AG-359-A03_NODE_153,8,8,1,,4.71800442502935,,3.36486825475282,,3.48974306629019,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-A06_NODE_1,1,VIRSorter_AG-359-A06_NODE_1-gene_255-gene_354,100,416,4,gene_255-gene_354:8.22099040236873,gene_255-gene_354:8.22099040236873,,gene_255-gene_354:8.22099040236873,gene_255-gene_354:8.22099040236873,gene_255-gene_354:8.22099040236873,category 1 (sure),Prophages
+VIRSorter_AG-359-A06_NODE_1,2,VIRSorter_AG-359-A06_NODE_1-gene_138-gene_237,100,416,,gene_138-gene_237:6.92242331255084,gene_138-gene_237:6.92242331255084,,gene_138-gene_237:6.92242331255084,gene_138-gene_237:6.92242331255084,gene_138-gene_237:6.92242331255084,category 2 (somewhat sure),Prophages
+VIRSorter_AG-359-A06_NODE_1,2,VIRSorter_AG-359-A06_NODE_1-gene_34-gene_133,100,416,,gene_34-gene_133:3.11923901173252,gene_43-gene_133:3.68483251142021,,gene_34-gene_133:3.11923901173252,gene_34-gene_133:3.11923901173252,gene_34-gene_133:3.11923901173252,category 2 (somewhat sure),Prophages
+VIRSorter_AG-359-A09_NODE_35,2,VIRSorter_AG-359-A09_NODE_35,16,16,1,,gene_1-gene_15:6.10409247497027,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-B02_NODE_10,2,VIRSorter_AG-359-B02_NODE_10,26,26,,,3.77282685474719,gene_3-gene_15:2.14733504005054,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-B02_NODE_52,2,VIRSorter_AG-359-B02_NODE_52,3,3,,,,2.29878977840154,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-C09_NODE_17,2,VIRSorter_AG-359-C09_NODE_17,6,6,,,5.19253067575289,2.87182457058774,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-D02_NODE_34,2,VIRSorter_AG-359-D02_NODE_34,5,5,,,2.14869200806307,2.21956443651152,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-E22_NODE_18,2,VIRSorter_AG-359-E22_NODE_18,14,14,1,,3.36628120972903,,,,2.48910343151990,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-F13_NODE_7,2,VIRSorter_AG-359-F13_NODE_7,9,9,,,,2.97639064495404,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-J09_NODE_42,2,VIRSorter_AG-359-J09_NODE_42,11,11,1,,2.97673996358350,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-359-L15_NODE_78,2,VIRSorter_AG-359-L15_NODE_78,12,12,1,,3.31402479589592,,,,gene_2-gene_12:2.98652695395197,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-360-B21_NODE_16,2,VIRSorter_AG-360-B21_NODE_16,10,10,,,,2.12165071409816,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-360-E08_NODE_14,2,VIRSorter_AG-360-E08_NODE_14,6,6,,,4.66890750230186,2.84831135219748,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-360-M13_NODE_1,2,VIRSorter_AG-360-M13_NODE_1-gene_36-gene_73,38,73,2,,gene_36-gene_73:9.34455419610541,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-360-N15_NODE_9,2,VIRSorter_AG-360-N15_NODE_9,26,26,3,,15.82056314828109,gene_1-gene_23:8.96931982870366,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-360-O02_NODE_5,2,VIRSorter_AG-360-O02_NODE_5-gene_3-gene_19,17,34,,,gene_3-gene_19:4.39672793238488,gene_5-gene_17:2.87960019650274,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-360-P05_NODE_39,2,VIRSorter_AG-360-P05_NODE_39,5,5,,,,2.68441505162729,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-360-P05_NODE_63,2,VIRSorter_AG-360-P05_NODE_63,5,5,,,,2.68441505162729,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-360-P11_NODE_10,2,VIRSorter_AG-360-P11_NODE_10,28,28,3,,gene_2-gene_28:14.85163796524927,,,,gene_2-gene_28:6.39424591735372,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-362-D18_NODE_4,2,VIRSorter_AG-362-D18_NODE_4,18,18,1,,8.69512690134290,gene_2-gene_15:2.07021005536044,gene_7-gene_18:2.64625390395630,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-362-I22_NODE_6,2,VIRSorter_AG-362-I22_NODE_6,11,11,,,,gene_1-gene_10:3.36655076010797,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-A09_NODE_3,2,VIRSorter_AG-365-A09_NODE_3,52,52,1,,4.03179506830753,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-A09_NODE_1,1,VIRSorter_AG-365-A09_NODE_1-gene_180-gene_279,100,279,4,gene_180-gene_279:9.16509571400855,gene_180-gene_279:9.16509571400855,,gene_180-gene_279:9.16509571400855,gene_180-gene_279:9.16509571400855,gene_180-gene_279:9.16509571400855,category 1 (sure),Prophages
+VIRSorter_AG-365-A22_NODE_1,2,VIRSorter_AG-365-A22_NODE_1,166,166,5,gene_10-gene_109:7.85710185545768,gene_10-gene_109:7.85710185545768,gene_51-gene_150:4.36338232256849;gene_14-gene_113:4.36338232256849;gene_38-gene_137:4.36338232256849;gene_11-gene_110:4.36338232256849;gene_52-gene_151:4.36338232256849;gene_36-gene_135:4.36338232256849;gene_42-gene_141:4.36338232256849;gene_53-gene_152:4.36338232256849;gene_15-gene_114:4.36338232256849;gene_17-gene_116:4.36338232256849;gene_43-gene_142:4.36338232256849;gene_41-gene_140:4.36338232256849;gene_39-gene_138:4.36338232256849;gene_50-gene_149:4.36338232256849;gene_12-gene_111:4.36338232256849;gene_13-gene_112:4.36338232256849;gene_37-gene_136:4.36338232256849;gene_40-gene_139:4.36338232256849;gene_16-gene_115:4.36338232256849;gene_72-gene_166:5.76091594965550,gene_10-gene_109:7.85710185545768,gene_10-gene_109:7.85710185545768,gene_10-gene_109:7.85710185545768,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-A22_NODE_2,2,VIRSorter_AG-365-A22_NODE_2,74,74,3,,gene_4-gene_70:4.61836475468006,,,,gene_4-gene_45:2.61313730987078,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-A22_NODE_3,2,VIRSorter_AG-365-A22_NODE_3,41,41,1,,2.14216419835026,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-A22_NODE_4,2,VIRSorter_AG-365-A22_NODE_4,54,54,1,,gene_6-gene_54:2.79908667272705,,,,gene_16-gene_52:13.07723192243975,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-B21_NODE_2,2,VIRSorter_AG-365-B21_NODE_2,21,21,,,5.95309931637397,gene_7-gene_18:2.26253836568803,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-B23_NODE_106,2,VIRSorter_AG-365-B23_NODE_106,6,6,1,,3.41661309623142,,2.89619627904404,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-B23_NODE_16,2,VIRSorter_AG-365-B23_NODE_16,29,29,1,,gene_1-gene_27:9.62880816999027,,,,gene_1-gene_26:2.37400155706190,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-B23_NODE_1,2,VIRSorter_AG-365-B23_NODE_1-gene_25-gene_65,41,65,2,,gene_25-gene_65:13.38911232485374,gene_45-gene_60:2.12756085992205,gene_26-gene_42:2.79706348402461,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-365-C20_NODE_15,2,VIRSorter_AG-365-C20_NODE_15,35,35,1,,22.85945360839723,gene_2-gene_35:6.57668900378233,gene_1-gene_10:2.49462185987412,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-D18_NODE_33,2,VIRSorter_AG-365-D18_NODE_33,4,4,1,,3.08124416825890,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-D18_NODE_8,2,VIRSorter_AG-365-D18_NODE_8-gene_1-gene_31,31,50,3,,gene_1-gene_31:20.94463915255283,,,,gene_11-gene_30:4.41985494735610,category 2 (somewhat sure),Prophages
+VIRSorter_AG-365-E21_NODE_6,1,VIRSorter_AG-365-E21_NODE_6,17,17,3,,4.44985323690590,3.27657068866236,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-365-E21_NODE_45,2,VIRSorter_AG-365-E21_NODE_45,7,7,,,2.47312295080661,2.09421807710224,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-F06_NODE_35,2,VIRSorter_AG-365-F06_NODE_35,5,5,,,3.76042879972358,2.22171927076532,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-G17_NODE_40,2,VIRSorter_AG-365-G17_NODE_40,12,12,,,8.15127078079751,gene_3-gene_12:2.45263017394870,4.68864502559046,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-G23_NODE_79,2,VIRSorter_AG-365-G23_NODE_79,3,3,,,,2.47703329104950,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-I18_NODE_1,2,VIRSorter_AG-365-I18_NODE_1,75,75,4,,11.82206995088423,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-J22_NODE_1,2,VIRSorter_AG-365-J22_NODE_1,103,103,2,gene_4-gene_103:11.76970428843556,gene_4-gene_103:11.76970428843556,,gene_4-gene_103:11.76970428843556,gene_4-gene_103:11.76970428843556,gene_4-gene_103:11.76970428843556,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-K06_NODE_72,2,VIRSorter_AG-365-K06_NODE_72,4,4,1,,2.16509404160867,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-L02_NODE_13,2,VIRSorter_AG-365-L02_NODE_13,33,33,1,,11.65770346775773,,,,5.67753354230632,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-P17_NODE_11,2,VIRSorter_AG-365-P17_NODE_11,6,6,,,,2.48604399061004,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-365-P17_NODE_16,2,VIRSorter_AG-365-P17_NODE_16,8,8,,,,4.00638445079052,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-B08_NODE_19,1,VIRSorter_AG-390-B08_NODE_19,7,7,3,,2.35762285722639,5.69747164026403,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-390-C04_NODE_3,2,VIRSorter_AG-390-C04_NODE_3-gene_18-gene_28,11,42,1,,gene_18-gene_28:3.90160178609453,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-390-D02_NODE_11,2,VIRSorter_AG-390-D02_NODE_11,25,25,,,16.91355203335954,14.23829353554997,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-D08_NODE_25,2,VIRSorter_AG-390-D08_NODE_25,5,5,,,2.62928099097178,2.32006490064588,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-E03_NODE_17,2,VIRSorter_AG-390-E03_NODE_17,36,36,3,,21.58147790329718,gene_2-gene_36:11.38524136919348,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-E09_NODE_13,2,VIRSorter_AG-390-E09_NODE_13,5,5,,,2.02456958748591,2.29328859423916,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-E21_NODE_21,1,VIRSorter_AG-390-E21_NODE_21,7,7,3,,5.02973976399000,4.41157087526703,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-390-E21_NODE_5,2,VIRSorter_AG-390-E21_NODE_5-gene_1-gene_21,21,67,1,,gene_1-gene_21:11.85596928242890,gene_2-gene_14:4.95966733024053,gene_5-gene_18:3.93166753979980,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-390-F11_NODE_6,2,VIRSorter_AG-390-F11_NODE_6-gene_14-gene_28,15,28,1,,gene_14-gene_28:8.95463358217243,,,,gene_14-gene_27:3.06528488081044,category 2 (somewhat sure),Prophages
+VIRSorter_AG-390-F16_NODE_42,2,VIRSorter_AG-390-F16_NODE_42,5,5,,,4.16254456353118,2.39204705921505,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-G03_NODE_24,2,VIRSorter_AG-390-G03_NODE_24,4,4,,,2.92388869075270,2.59866893204277,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-G03_NODE_9,2,VIRSorter_AG-390-G03_NODE_9,7,7,,,3.61606842256149,3.14551413800165,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-L11_NODE_4,2,VIRSorter_AG-390-L11_NODE_4-gene_50-gene_80,31,80,3,,gene_50-gene_80:19.53347931939118,gene_65-gene_80:6.46386240617316,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-390-O05_NODE_54,2,VIRSorter_AG-390-O05_NODE_54,4,4,,,2.51146901973699,3.06088546521992,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-390-O18_AG-390-O18_NODE_1,2,VIRSorter_AG-390-O18_AG-390-O18_NODE_1-gene_530-gene_629,100,640,,gene_530-gene_629:2.10035844174153,gene_586-gene_629:3.01073477362742,,gene_530-gene_629:2.10035844174153,gene_530-gene_629:2.10035844174153,gene_530-gene_629:2.10035844174153,category 2 (somewhat sure),Prophages
+VIRSorter_AG-404-A03_NODE_26,2,VIRSorter_AG-404-A03_NODE_26,5,5,,,4.03670853787581,2.25272798311177,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-A11_NODE_1,2,VIRSorter_AG-404-A11_NODE_1-gene_12-gene_32,21,73,,,gene_12-gene_32:4.49409814339073,gene_23-gene_32:2.68112300835187,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-404-C20_NODE_68,2,VIRSorter_AG-404-C20_NODE_68,3,3,,,2.39961150023064,2.30305745011644,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-D05_NODE_13,2,VIRSorter_AG-404-D05_NODE_13,6,6,,,2.10105292515288,2.02080803639068,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-D14_NODE_35,2,VIRSorter_AG-404-D14_NODE_35,10,10,,,2.04890815268943,2.56993430854001,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-I02_NODE_49,2,VIRSorter_AG-404-I02_NODE_49,3,3,,,,2.46156292922454,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-I11_NODE_10,2,VIRSorter_AG-404-I11_NODE_10,13,13,,,6.87741545774933,6.45448586944168,gene_4-gene_13:2.83297051764977,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-K22_NODE_13,2,VIRSorter_AG-404-K22_NODE_13-gene_1-gene_24,24,30,1,,gene_1-gene_24:12.19441351402356,gene_1-gene_13:4.46901372665176,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-404-L13_NODE_6,1,VIRSorter_AG-404-L13_NODE_6,92,92,1,,58.72929285023347,30.43500148609439,gene_8-gene_65:9.31446565585083,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-404-L19_NODE_27,2,VIRSorter_AG-404-L19_NODE_27,7,7,,,5.54933850516226,2.22083083335196,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-404-P10_NODE_19,2,VIRSorter_AG-404-P10_NODE_19,24,24,3,,gene_1-gene_20:5.61131674656889,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-C07_NODE_1,1,VIRSorter_AG-410-C07_NODE_1-gene_154-gene_253,100,253,4,gene_154-gene_253:18.11203024280898,gene_154-gene_253:18.11203024280898,,gene_154-gene_253:18.11203024280898,gene_154-gene_253:18.11203024280898,gene_154-gene_253:18.11203024280898,category 1 (sure),Prophages
+VIRSorter_AG-410-C07_NODE_1,2,VIRSorter_AG-410-C07_NODE_1-gene_1-gene_123,123,253,,gene_24-gene_123:18.11203024280898,gene_1-gene_99:20.95054064900265,gene_1-gene_74:3.80544938496425,gene_24-gene_123:18.11203024280898,gene_24-gene_123:18.11203024280898,gene_24-gene_123:18.11203024280898,category 2 (somewhat sure),Prophages
+VIRSorter_AG-410-D11_NODE_1,1,VIRSorter_AG-410-D11_NODE_1-gene_100-gene_199,100,413,3,gene_100-gene_199:5.95939921110187,gene_100-gene_199:5.95939921110187,,gene_100-gene_199:5.95939921110187,gene_100-gene_199:5.95939921110187,gene_100-gene_199:5.95939921110187,category 1 (sure),Prophages
+VIRSorter_AG-410-E14_NODE_27,2,VIRSorter_AG-410-E14_NODE_27,9,9,,,3.23136617255582,2.03950032143486,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-F17_NODE_17,2,VIRSorter_AG-410-F17_NODE_17,6,6,,,2.46221398736967,4.25296461771354,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-F17_NODE_6,2,VIRSorter_AG-410-F17_NODE_6,14,14,,,4.56907471147356,gene_3-gene_14:2.08312708863652,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-G05_NODE_11,1,VIRSorter_AG-410-G05_NODE_11,14,14,1,,,2.09008875747923,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-410-G05_NODE_2,2,VIRSorter_AG-410-G05_NODE_2,64,64,1,,7.90695746730129,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-G05_NODE_3,2,VIRSorter_AG-410-G05_NODE_3,54,54,4,,6.34602562144830,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-G05_NODE_4,2,VIRSorter_AG-410-G05_NODE_4,46,46,2,,gene_5-gene_46:4.43379598594558,,,,9.66862920185269,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-G17_NODE_1,2,VIRSorter_AG-410-G17_NODE_1,92,92,1,,2.54446033429650,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-J22_NODE_1,2,VIRSorter_AG-410-J22_NODE_1,111,111,2,gene_8-gene_107:19.33369520352655,gene_1-gene_98:19.80942692393709,,gene_8-gene_107:19.33369520352655,gene_8-gene_107:19.33369520352655,gene_8-gene_107:19.33369520352655,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-K11_NODE_27,2,VIRSorter_AG-410-K11_NODE_27,38,38,1,,10.73643887343248,,,2.30935947950117,gene_9-gene_26:4.57340771708985,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-K17_NODE_40,2,VIRSorter_AG-410-K17_NODE_40,5,5,,,2.02966081185809,2.29842995462369,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-L06_NODE_14,2,VIRSorter_AG-410-L06_NODE_14,11,11,,,,2.00010505314373,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-L06_NODE_2,2,VIRSorter_AG-410-L06_NODE_2,85,85,2,,2.57115274405078,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-L06_NODE_3,2,VIRSorter_AG-410-L06_NODE_3,61,61,,,,4.60429365651350,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-L22_NODE_1,2,VIRSorter_AG-410-L22_NODE_1,222,222,10,gene_10-gene_109:8.34430828955605;gene_110-gene_209:13.21692599196859,gene_10-gene_109:8.34430828955605;gene_110-gene_209:13.21692599196859,gene_101-gene_200:12.43121518594256;gene_108-gene_207:13.21692599196859;gene_109-gene_208:13.21692599196859;gene_99-gene_198:12.43121518594256;gene_93-gene_192:12.43121518594256;gene_110-gene_209:13.21692599196859;gene_107-gene_206:13.21692599196859;gene_100-gene_199:12.43121518594256;gene_119-gene_214:15.08919355219057,gene_10-gene_109:8.34430828955605;gene_110-gene_209:13.21692599196859,gene_10-gene_109:8.34430828955605;gene_110-gene_209:13.21692599196859,gene_10-gene_109:8.34430828955605;gene_110-gene_209:13.21692599196859,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-L22_NODE_27,2,VIRSorter_AG-410-L22_NODE_27,6,6,,,,2.85231693959460,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-L22_NODE_3,2,VIRSorter_AG-410-L22_NODE_3,181,181,4,gene_82-gene_181:23.71105288673898,gene_82-gene_181:23.71105288673898;gene_1-gene_71:5.13042688702729,gene_22-gene_121:18.56775074021698;gene_47-gene_146:19.53347503866938;gene_48-gene_147:19.53347503866938;gene_18-gene_117:18.56775074021698;gene_77-gene_176:23.71105288673898;gene_78-gene_177:23.71105288673898;gene_82-gene_181:23.71105288673898;gene_17-gene_116:18.56775074021698;gene_79-gene_178:23.71105288673898;gene_61-gene_160:21.55612498746940;gene_67-gene_166:21.55612498746940;gene_39-gene_138:18.56775074021698;gene_23-gene_122:18.56775074021698;gene_38-gene_137:18.56775074021698;gene_30-gene_129:19.53347503866938;gene_66-gene_165:21.55612498746940;gene_19-gene_118:18.56775074021698;gene_40-gene_139:18.56775074021698;gene_64-gene_163:21.55612498746940;gene_62-gene_161:21.55612498746940;gene_65-gene_164:21.55612498746940;gene_20-gene_119:18.56775074021698;gene_63-gene_162:21.55612498746940;gene_21-gene_120:18.56775074021698;gene_80-gene_179:23.71105288673898;gene_60-gene_159:21.55612498746940;gene_76-gene_175:23.71105288673898;gene_24-gene_123:18.56775074021698;gene_81-gene_180:23.71105288673898;gene_41-gene_140:18.56775074021698;gene_1-gene_14:2.59256107911035,gene_82-gene_181:23.71105288673898,gene_82-gene_181:23.71105288673898,gene_82-gene_181:23.71105288673898,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-M03_NODE_2,2,VIRSorter_AG-410-M03_NODE_2,37,37,2,,5.32980586879250,,,,gene_5-gene_36:5.18246118406012,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-M03_NODE_1,1,VIRSorter_AG-410-M03_NODE_1-gene_181-gene_280,100,295,4,gene_181-gene_280:15.30172231491664,gene_181-gene_280:15.30172231491664,,gene_181-gene_280:15.30172231491664,gene_181-gene_280:15.30172231491664,gene_181-gene_280:15.30172231491664,category 1 (sure),Prophages
+VIRSorter_AG-410-N09_NODE_53,1,VIRSorter_AG-410-N09_NODE_53,6,6,1,4.07779214227819,,,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_8,1,VIRSorter_AG-410-N09_NODE_8,48,48,4,,2.50493363109420,2.83904429114334,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_12,2,VIRSorter_AG-410-N09_NODE_12,43,43,2,,3.20846774798178,,,,gene_1-gene_37:7.90833065046665,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_19,2,VIRSorter_AG-410-N09_NODE_19,28,28,1,,,,,,gene_1-gene_24:7.63968234681791,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_2,2,VIRSorter_AG-410-N09_NODE_2,189,189,4,gene_10-gene_109:9.82454277804512,gene_10-gene_109:9.82454277804512,gene_59-gene_158:7.59654195118886;gene_33-gene_132:2.50820665274819;gene_32-gene_131:2.50820665274819;gene_29-gene_128:2.50820665274819;gene_31-gene_130:2.50820665274819;gene_58-gene_157:7.59654195118886;gene_34-gene_133:2.50820665274819;gene_28-gene_127:2.50820665274819;gene_30-gene_129:2.50820665274819;gene_70-gene_169:7.59654195118886,gene_10-gene_109:9.82454277804512,gene_10-gene_109:9.82454277804512,gene_10-gene_109:9.82454277804512,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_3,2,VIRSorter_AG-410-N09_NODE_3,155,155,2,gene_10-gene_109:5.97493949994826,gene_44-gene_142:6.94795154665468,,gene_10-gene_109:5.97493949994826,gene_10-gene_109:5.97493949994826,gene_10-gene_109:5.97493949994826,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_5,2,VIRSorter_AG-410-N09_NODE_5,131,131,1,gene_7-gene_106:4.24390618754375,gene_1-gene_82:6.05917363610675,,gene_7-gene_106:4.24390618754375,gene_7-gene_106:4.24390618754375,gene_7-gene_106:4.24390618754375,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-N09_NODE_1,1,VIRSorter_AG-410-N09_NODE_1-gene_113-gene_212,100,212,4,gene_113-gene_212:6.88421764790713,gene_113-gene_212:6.88421764790713,,gene_113-gene_212:6.88421764790713,gene_113-gene_212:6.88421764790713,gene_113-gene_212:6.88421764790713,category 1 (sure),Prophages
+VIRSorter_AG-410-N09_NODE_1,2,VIRSorter_AG-410-N09_NODE_1-gene_1-gene_98,98,212,,,gene_1-gene_98:7.89804565430088,gene_12-gene_98:6.27835424612649,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-410-N09_NODE_4,2,VIRSorter_AG-410-N09_NODE_4-gene_1-gene_53,53,188,1,,gene_1-gene_53:3.28823031691055,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-410-N09_NODE_4,2,VIRSorter_AG-410-N09_NODE_4-gene_57-gene_188,132,188,5,gene_89-gene_188:9.82777174817532,gene_89-gene_188:9.82777174817532,gene_74-gene_173:3.29277004137367;gene_65-gene_164:2.69416554892270;gene_58-gene_157:2.13209276607813;gene_76-gene_175:3.29277004137367;gene_75-gene_174:3.29277004137367;gene_64-gene_163:2.69416554892270;gene_57-gene_156:2.13209276607813,gene_89-gene_188:9.82777174817532,gene_89-gene_188:9.82777174817532,gene_89-gene_188:9.82777174817532,category 2 (somewhat sure),Prophages
+VIRSorter_AG-410-N09_NODE_4,2,VIRSorter_AG-410-N09_NODE_4-gene_64-gene_188,125,188,5,gene_89-gene_188:9.82777174817532,gene_89-gene_188:9.82777174817532,gene_74-gene_173:3.10251775422626;gene_75-gene_174:3.10251775422626;gene_64-gene_163:2.51143562287839;gene_76-gene_175:3.10251775422626;gene_65-gene_164:2.51143562287839,gene_89-gene_188:9.82777174817532,gene_89-gene_188:9.82777174817532,gene_89-gene_188:9.82777174817532,category 2 (somewhat sure),Prophages
+VIRSorter_AG-410-N19_NODE_1,2,VIRSorter_AG-410-N19_NODE_1,31,31,1,,3.49716212210321,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-O04_NODE_31,2,VIRSorter_AG-410-O04_NODE_31,6,6,1,,2.00048861184764,,2.89619627904404,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-O14_NODE_24,2,VIRSorter_AG-410-O14_NODE_24,8,8,,,3.35539179508982,2.10928912404095,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P02_NODE_11,2,VIRSorter_AG-410-P02_NODE_11,14,14,1,,3.69566674490099,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P02_NODE_18,2,VIRSorter_AG-410-P02_NODE_18,7,7,1,,2.43587900197834,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P02_NODE_2,2,VIRSorter_AG-410-P02_NODE_2,17,17,1,,4.35940364689438,gene_2-gene_17:2.22824784391395,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P02_NODE_3,2,VIRSorter_AG-410-P02_NODE_3,38,38,,,7.54016200979382,gene_24-gene_38:2.08749876856361,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P02_NODE_5,2,VIRSorter_AG-410-P02_NODE_5-gene_6-gene_19,14,19,,,gene_6-gene_19:3.13139531446243,gene_6-gene_17:2.04042773092035,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-410-P07_NODE_1,2,VIRSorter_AG-410-P07_NODE_1,88,88,,,9.24566666600266,gene_1-gene_81:17.51290157231127,,gene_12-gene_88:6.39954666391845,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P15_NODE_12,2,VIRSorter_AG-410-P15_NODE_12,33,33,,,gene_1-gene_32:13.04554449152211,gene_2-gene_32:5.04633735409493,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P15_NODE_23,2,VIRSorter_AG-410-P15_NODE_23,12,12,2,,5.75888536835482,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P15_NODE_4,2,VIRSorter_AG-410-P15_NODE_4,110,110,4,gene_10-gene_109:46.27217157082097,gene_10-gene_109:46.27217157082097,gene_8-gene_86:14.87498764900853,gene_10-gene_109:46.27217157082097,gene_10-gene_109:46.27217157082097,gene_10-gene_109:46.27217157082097,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-410-P15_NODE_5,2,VIRSorter_AG-410-P15_NODE_5,115,115,2,gene_10-gene_109:36.25492654811034,gene_10-gene_109:36.25492654811034,,gene_10-gene_109:36.25492654811034,gene_10-gene_109:36.25492654811034,gene_10-gene_109:36.25492654811034,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-A09_NODE_33,2,VIRSorter_AG-414-A09_NODE_33,10,10,1,,2.65423121795607,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-A09_NODE_11,2,VIRSorter_AG-414-A09_NODE_11-gene_14-gene_23,10,34,1,,gene_14-gene_23:2.51803269747333,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-414-A23_NODE_3,2,VIRSorter_AG-414-A23_NODE_3,92,92,1,,57.16024749963237,gene_4-gene_86:19.58228847833290,gene_1-gene_29:8.58895277386701,gene_18-gene_88:2.49638011177057,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-B23_NODE_6,2,VIRSorter_AG-414-B23_NODE_6,10,10,,,,2.43038048686295,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-C05_NODE_1,2,VIRSorter_AG-414-C05_NODE_1,152,152,,gene_53-gene_152:4.96876376933554,gene_74-gene_152:5.22595156274508;gene_1-gene_64:2.16924355951763,gene_48-gene_147:3.85484274636039;gene_39-gene_138:2.68514836997675;gene_74-gene_152:6.35862407359403,gene_53-gene_152:4.96876376933554,gene_53-gene_152:4.96876376933554,gene_53-gene_152:4.96876376933554,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-C05_NODE_2,2,VIRSorter_AG-414-C05_NODE_2,106,106,5,gene_1-gene_100:7.94042239158673,gene_1-gene_100:7.94042239158673,,gene_1-gene_100:7.94042239158673,gene_1-gene_100:7.94042239158673,gene_1-gene_100:7.94042239158673,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-C05_NODE_6,2,VIRSorter_AG-414-C05_NODE_6,32,32,2,,,,,,3.52832726877093,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-D20_NODE_9,2,VIRSorter_AG-414-D20_NODE_9-gene_11-gene_29,19,29,1,,gene_11-gene_29:11.42603781090874,gene_14-gene_29:8.24643244122227,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-414-I03_NODE_2,2,VIRSorter_AG-414-I03_NODE_2,39,39,4,,3.03154043856134,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-I23_NODE_1,2,VIRSorter_AG-414-I23_NODE_1,34,34,1,,2.27796652115255,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-I23_NODE_3,2,VIRSorter_AG-414-I23_NODE_3,43,43,4,,3.28323435579060,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-J07_NODE_1,2,VIRSorter_AG-414-J07_NODE_1,50,50,5,,2.94387869664288,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-J07_NODE_6,2,VIRSorter_AG-414-J07_NODE_6,20,20,,,,gene_3-gene_20:3.35237298821681,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-J07_NODE_8,2,VIRSorter_AG-414-J07_NODE_8-gene_11-gene_25,15,25,,,,gene_11-gene_25:2.17639186142868,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-414-L09_NODE_33,2,VIRSorter_AG-414-L09_NODE_33,3,3,,,2.46767370496008,2.13396132816734,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-L23_NODE_1,2,VIRSorter_AG-414-L23_NODE_1,62,62,,,,gene_5-gene_62:4.98732722877622,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-414-M10_NODE_27,1,VIRSorter_AG-414-M10_NODE_27,13,13,3,,9.51654757137224,6.40924968738056,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-414-M22_NODE_10,2,VIRSorter_AG-414-M22_NODE_10-gene_4-gene_15,12,15,,,gene_4-gene_15:3.81884654016022,gene_4-gene_14:2.33524350704958,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-414-P02_NODE_1,1,VIRSorter_AG-414-P02_NODE_1-gene_10-gene_109,100,231,5,gene_10-gene_109:9.88253621577320,gene_10-gene_109:9.88253621577320,,gene_10-gene_109:9.88253621577320,gene_10-gene_109:9.88253621577320,gene_10-gene_109:9.88253621577320,category 1 (sure),Prophages
+VIRSorter_AG-414-P02_NODE_1,1,VIRSorter_AG-414-P02_NODE_1-gene_132-gene_231,100,231,1,gene_132-gene_231:9.88253621577320,gene_132-gene_231:9.88253621577320,,gene_132-gene_231:9.88253621577320,gene_132-gene_231:9.88253621577320,gene_132-gene_231:9.88253621577320,category 1 (sure),Prophages
+VIRSorter_AG-414-P05_NODE_20,2,VIRSorter_AG-414-P05_NODE_20-gene_2-gene_12,11,17,,,gene_2-gene_12:4.25790181073849,gene_2-gene_12:3.42418938932304,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-A06_NODE_2,2,VIRSorter_AG-422-A06_NODE_2,74,74,1,,3.99380601916636,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-A08_NODE_10,2,VIRSorter_AG-422-A08_NODE_10,8,8,,,3.51466155064210,3.53464085795439,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-A08_NODE_14,2,VIRSorter_AG-422-A08_NODE_14,6,6,,,2.63599616298157,2.41547126628898,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-A10_NODE_10,2,VIRSorter_AG-422-A10_NODE_10,27,27,,,8.48127896983151,12.05680143585444,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-A10_NODE_4,2,VIRSorter_AG-422-A10_NODE_4,38,38,,,12.44086085595273,gene_2-gene_38:14.99367278199260,gene_20-gene_34:2.90720223207635,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-B03_NODE_62,1,VIRSorter_AG-422-B03_NODE_62,11,11,3,,3.99903791163645,3.02262422356520,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-422-B03_NODE_8,2,VIRSorter_AG-422-B03_NODE_8,45,45,,,17.62495163768031,gene_2-gene_45:9.74079987425178,,2.69271648422685,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-B14_NODE_19,2,VIRSorter_AG-422-B14_NODE_19,22,22,2,,9.96875111471815,gene_4-gene_22:6.94657234756461,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-C02_NODE_45,2,VIRSorter_AG-422-C02_NODE_45,5,5,,,2.64904810827486,2.36201166829207,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-C07_NODE_25,2,VIRSorter_AG-422-C07_NODE_25,8,8,,,5.15703595759375,2.90704547233005,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-D16_NODE_22,1,VIRSorter_AG-422-D16_NODE_22,23,23,3,,9.80367864126057,12.77295015336623,,2.71341278925764,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-422-D17_AG-422-D17_NODE_14,2,VIRSorter_AG-422-D17_AG-422-D17_NODE_14,17,17,1,,gene_3-gene_17:6.99820565617165,,,,gene_4-gene_17:2.01085778888931,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-D19_NODE_26,2,VIRSorter_AG-422-D19_NODE_26,4,4,,,2.76736766452590,2.93698305873825,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-D22_NODE_6,2,VIRSorter_AG-422-D22_NODE_6-gene_21-gene_53,33,53,4,,gene_21-gene_53:21.69456969660703,gene_32-gene_53:4.58108178835591,gene_23-gene_36:2.90725849049304,,gene_23-gene_37:4.22322134648575,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-E06_NODE_1,2,VIRSorter_AG-422-E06_NODE_1,58,58,5,,5.63424372290464,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-E06_NODE_2,2,VIRSorter_AG-422-E06_NODE_2,99,99,1,,11.27594611716071,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-E10_NODE_1,2,VIRSorter_AG-422-E10_NODE_1,228,228,7,gene_129-gene_228:37.36599729750078;gene_10-gene_109:39.60956919181069,gene_129-gene_228:37.36599729750078;gene_10-gene_109:39.60956919181069,gene_123-gene_222:37.09922594689554;gene_33-gene_132:21.65509979392174;gene_126-gene_225:37.09922594689554;gene_125-gene_224:37.09922594689554;gene_124-gene_223:37.09922594689554;gene_31-gene_130:21.65509979392174;gene_129-gene_228:37.09922594689554;gene_93-gene_192:26.06679533919065;gene_82-gene_181:22.70654556312968;gene_63-gene_162:21.65509979392174;gene_69-gene_168:22.70654556312968;gene_44-gene_143:22.70654556312968;gene_127-gene_226:37.09922594689554;gene_72-gene_171:22.70654556312968;gene_60-gene_159:21.65509979392174;gene_59-gene_158:21.65509979392174;gene_62-gene_161:21.65509979392174;gene_61-gene_160:21.65509979392174;gene_70-gene_169:22.70654556312968;gene_32-gene_131:21.65509979392174;gene_30-gene_129:21.65509979392174;gene_34-gene_133:21.65509979392174;gene_43-gene_142:22.70654556312968;gene_128-gene_227:37.09922594689554;gene_1-gene_100:29.78609108697064;gene_41-gene_140:22.70654556312968;gene_35-gene_134:21.65509979392174;gene_73-gene_172:22.70654556312968;gene_42-gene_141:22.70654556312968;gene_58-gene_157:21.65509979392174;gene_71-gene_170:22.70654556312968,gene_129-gene_228:37.36599729750078;gene_10-gene_109:39.60956919181069,gene_129-gene_228:37.36599729750078;gene_10-gene_109:39.60956919181069,gene_129-gene_228:37.36599729750078;gene_10-gene_109:39.60956919181069,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-E10_NODE_14,2,VIRSorter_AG-422-E10_NODE_14,28,28,1,,9.98781115212320,gene_8-gene_26:4.16591442532403,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-E13_NODE_19,2,VIRSorter_AG-422-E13_NODE_19-gene_19-gene_31,13,31,,,gene_19-gene_31:7.91762621677229,gene_20-gene_31:3.48541581686978,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-F03_NODE_2,2,VIRSorter_AG-422-F03_NODE_2,120,120,6,gene_10-gene_109:7.59813977889913,gene_10-gene_109:7.59813977889913,gene_7-gene_106:2.18175762685761;gene_21-gene_120:2.81677863424721;gene_8-gene_107:2.18175762685761;gene_15-gene_114:2.81677863424721;gene_19-gene_118:2.81677863424721;gene_9-gene_108:2.18175762685761;gene_17-gene_116:2.81677863424721;gene_20-gene_119:2.81677863424721;gene_18-gene_117:2.81677863424721;gene_16-gene_115:2.81677863424721;gene_1-gene_89:2.92817019417013,gene_10-gene_109:7.59813977889913,gene_10-gene_109:7.59813977889913,gene_10-gene_109:7.59813977889913,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F03_NODE_3,2,VIRSorter_AG-422-F03_NODE_3,110,110,4,gene_10-gene_109:7.66949568743480,gene_10-gene_109:7.66949568743480,,gene_10-gene_109:7.66949568743480,gene_10-gene_109:7.66949568743480,gene_10-gene_109:7.66949568743480,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F03_NODE_6,2,VIRSorter_AG-422-F03_NODE_6,47,47,3,,3.20686086697625,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F03_NODE_1,2,VIRSorter_AG-422-F03_NODE_1-gene_1-gene_74,74,122,3,,gene_1-gene_74:4.35011978519852,,,,gene_33-gene_71:3.44734023040776,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-F07_NODE_4,2,VIRSorter_AG-422-F07_NODE_4,52,52,1,,2.00722613258120,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F07_NODE_1,1,VIRSorter_AG-422-F07_NODE_1-gene_10-gene_109,100,160,6,gene_10-gene_109:7.98940703466337,gene_10-gene_109:7.98940703466337,,gene_10-gene_109:7.98940703466337,gene_10-gene_109:7.98940703466337,gene_10-gene_109:7.98940703466337,category 1 (sure),Prophages
+VIRSorter_AG-422-F07_NODE_2,1,VIRSorter_AG-422-F07_NODE_2-gene_10-gene_109,100,153,3,gene_10-gene_109:8.01907770533059,gene_10-gene_109:8.01907770533059,,gene_10-gene_109:8.01907770533059,gene_10-gene_109:8.01907770533059,gene_10-gene_109:8.01907770533059,category 1 (sure),Prophages
+VIRSorter_AG-422-F10_NODE_10,2,VIRSorter_AG-422-F10_NODE_10-gene_1-gene_11,11,30,1,,gene_1-gene_11:5.74343048069842,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-F21_NODE_1,2,VIRSorter_AG-422-F21_NODE_1,96,96,5,,10.81041269239623,gene_10-gene_93:2.86080521448472,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F21_NODE_2,2,VIRSorter_AG-422-F21_NODE_2,71,71,1,,7.35440513303062,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F21_NODE_3,2,VIRSorter_AG-422-F21_NODE_3,71,71,1,,gene_3-gene_71:7.05454295341601,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F21_NODE_6,2,VIRSorter_AG-422-F21_NODE_6,55,55,1,,gene_2-gene_55:5.06245315564102,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F21_NODE_8,2,VIRSorter_AG-422-F21_NODE_8,37,37,4,,2.93892428929300,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-F23_NODE_1,2,VIRSorter_AG-422-F23_NODE_1,23,23,2,,3.56868582071484,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-G02_NODE_16,2,VIRSorter_AG-422-G02_NODE_16,21,21,1,,,,,,6.65455805938769,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-G02_NODE_3,2,VIRSorter_AG-422-G02_NODE_3,61,61,5,,4.42050460177312,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-G02_NODE_4,2,VIRSorter_AG-422-G02_NODE_4,62,62,1,,4.52804457606601,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-G02_NODE_5,2,VIRSorter_AG-422-G02_NODE_5,43,43,3,,,,,,gene_6-gene_43:8.29165052617576,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-G02_NODE_1,2,VIRSorter_AG-422-G02_NODE_1-gene_1-gene_135,135,176,3,gene_10-gene_109:8.34763782511027,gene_10-gene_109:8.34763782511027,gene_1-gene_67:2.79229397821315;gene_84-gene_135:2.31533708618814,gene_10-gene_109:8.34763782511027,gene_10-gene_109:8.34763782511027,gene_10-gene_109:8.34763782511027,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-G20_NODE_2,2,VIRSorter_AG-422-G20_NODE_2,61,61,5,,29.62502103052024,gene_1-gene_50:24.08590840792450,,gene_1-gene_57:2.35955354032151,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-I02_AG-422-I02_NODE_7,2,VIRSorter_AG-422-I02_AG-422-I02_NODE_7,84,84,1,,55.34750457734907,gene_3-gene_83:30.49914332881567,gene_27-gene_73:9.33805327052881,gene_1-gene_51:2.12307406845564,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-I07_NODE_3,2,VIRSorter_AG-422-I07_NODE_3,22,22,,,4.06626909932697,5.55464124945321,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-I18_NODE_14,1,VIRSorter_AG-422-I18_NODE_14,40,40,4,,13.78086674144276,14.86133676815964,,4.21818148925188,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-422-I20_NODE_2,2,VIRSorter_AG-422-I20_NODE_2,107,107,3,gene_8-gene_107:32.52607779238713,gene_8-gene_107:32.52607779238713,,gene_8-gene_107:32.52607779238713,gene_8-gene_107:32.52607779238713,gene_8-gene_107:32.52607779238713,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-I21_NODE_36,2,VIRSorter_AG-422-I21_NODE_36-gene_1-gene_12,12,26,1,,gene_1-gene_12:2.14282361714632,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-422-J20_NODE_10,2,VIRSorter_AG-422-J20_NODE_10,28,28,4,,19.50948140978917,gene_1-gene_27:8.37567587814558,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-J21_NODE_42,2,VIRSorter_AG-422-J21_NODE_42,4,4,,,3.03162018008712,2.71669444818343,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-J21_NODE_2,1,VIRSorter_AG-422-J21_NODE_2-gene_1-gene_38,38,88,4,,gene_1-gene_38:25.30070462820926,gene_1-gene_38:12.38365532092928,,,,category 1 (sure),Prophages
+VIRSorter_AG-422-K02_NODE_1,2,VIRSorter_AG-422-K02_NODE_1,172,172,3,gene_10-gene_109:8.48913624221339,gene_10-gene_109:8.48913624221339,gene_51-gene_150:6.56023369346330;gene_1-gene_100:2.28239381858428;gene_41-gene_140:4.19338293066920;gene_39-gene_138:4.19338293066920;gene_17-gene_116:2.87619286489651;gene_12-gene_111:2.87619286489651;gene_40-gene_139:4.19338293066920;gene_31-gene_130:2.87619286489651;gene_11-gene_110:2.87619286489651;gene_19-gene_118:2.87619286489651;gene_54-gene_153:6.56023369346330;gene_14-gene_113:2.87619286489651;gene_20-gene_119:2.87619286489651;gene_53-gene_152:6.56023369346330;gene_16-gene_115:2.87619286489651;gene_15-gene_114:2.87619286489651;gene_18-gene_117:2.87619286489651;gene_52-gene_151:6.56023369346330;gene_13-gene_112:2.87619286489651;gene_73-gene_172:7.48015963800054;gene_66-gene_155:7.92501667474914,gene_10-gene_109:8.48913624221339,gene_10-gene_109:8.48913624221339,gene_10-gene_109:8.48913624221339,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-K02_NODE_3,2,VIRSorter_AG-422-K02_NODE_3,92,92,1,,7.97612748771939,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-K04_NODE_24,1,VIRSorter_AG-422-K04_NODE_24,6,6,1,2.03040037413105,,,,,2.05078474027593,category 1 (sure),Complete phage contigs
+VIRSorter_AG-422-K04_NODE_1,2,VIRSorter_AG-422-K04_NODE_1,77,77,3,,4.07870315155959,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-K09_NODE_1,2,VIRSorter_AG-422-K09_NODE_1,62,62,1,,4.63894705863845,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-M10_NODE_13,2,VIRSorter_AG-422-M10_NODE_13,49,49,2,,26.72333329156930,gene_1-gene_38:13.55030283489881,gene_16-gene_45:4.53479967968509,4.65222047031326,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-M11_NODE_19,2,VIRSorter_AG-422-M11_NODE_19,11,11,,,gene_1-gene_10:4.27953098024013,gene_1-gene_10:2.68862458349830,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-M20_NODE_22,2,VIRSorter_AG-422-M20_NODE_22,23,23,1,,4.49308902520493,,,,4.23758791310356,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-N22_NODE_46,1,VIRSorter_AG-422-N22_NODE_46,7,7,3,,5.01124896616458,3.44647041488803,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-422-N22_NODE_23,2,VIRSorter_AG-422-N22_NODE_23,20,20,,,10.56902669581650,gene_1-gene_17:2.32873336518235,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-N22_NODE_37,2,VIRSorter_AG-422-N22_NODE_37,8,8,1,,5.72714167561667,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-O07_NODE_16,1,VIRSorter_AG-422-O07_NODE_16,5,5,2,,3.66009764655656,3.33258990277441,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-422-O11_NODE_42,2,VIRSorter_AG-422-O11_NODE_42,7,7,,,,2.02475777139781,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-O20_NODE_1,2,VIRSorter_AG-422-O20_NODE_1,33,33,2,,8.59454704572089,gene_2-gene_33:3.56722222099765,,2.42842809866881,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-O20_NODE_2,2,VIRSorter_AG-422-O20_NODE_2,28,28,,,6.92991296678992,gene_1-gene_21:3.27389110784610,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-P03_NODE_13,2,VIRSorter_AG-422-P03_NODE_13,8,8,,,2.53015969776575,2.81446630079765,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-P03_NODE_2,2,VIRSorter_AG-422-P03_NODE_2,49,49,,,12.58341429643148,5.65794017388729,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-P03_NODE_8,2,VIRSorter_AG-422-P03_NODE_8,10,10,,,3.16269962220718,2.38837300429360,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-P19_NODE_10,2,VIRSorter_AG-422-P19_NODE_10,15,15,3,,5.72459333350630,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-422-P19_NODE_5,2,VIRSorter_AG-422-P19_NODE_5,67,67,4,,35.53153598751433,gene_49-gene_67:3.52552418322080,gene_6-gene_53:8.30791833839236,,gene_11-gene_48:9.68364430921159,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-B11_NODE_1,2,VIRSorter_AG-426-B11_NODE_1-gene_92-gene_218,127,222,,gene_119-gene_218:4.88878392341884,gene_92-gene_187:7.46835130077166,,gene_119-gene_218:4.88878392341884,gene_119-gene_218:4.88878392341884,gene_119-gene_218:4.88878392341884,category 2 (somewhat sure),Prophages
+VIRSorter_AG-426-C09_NODE_1,2,VIRSorter_AG-426-C09_NODE_1,25,25,2,,,gene_4-gene_24:2.69866186762501,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-D09_NODE_1,2,VIRSorter_AG-426-D09_NODE_1-gene_248-gene_347,100,566,,gene_248-gene_347:4.74413786100370,gene_248-gene_347:4.74413786100370,,gene_248-gene_347:4.74413786100370,gene_248-gene_347:4.74413786100370,gene_248-gene_347:4.74413786100370,category 2 (somewhat sure),Prophages
+VIRSorter_AG-426-E16_NODE_25,2,VIRSorter_AG-426-E16_NODE_25,10,10,,,2.61562210571088,2.31680716225360,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-F03_NODE_14,2,VIRSorter_AG-426-F03_NODE_14,12,12,,,,gene_1-gene_11:2.64434729713322,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-F15_NODE_9,2,VIRSorter_AG-426-F15_NODE_9,26,26,1,,gene_1-gene_24:15.98552185203681,,gene_12-gene_23:4.59563237407359,,gene_2-gene_23:5.46823010171159,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-F15_NODE_7,1,VIRSorter_AG-426-F15_NODE_7-gene_1-gene_25,25,40,3,,gene_1-gene_25:16.23182382648314,gene_1-gene_25:8.21201015087114,,,,category 1 (sure),Prophages
+VIRSorter_AG-426-I04_NODE_10,1,VIRSorter_AG-426-I04_NODE_10,23,23,2,,16.60459088328503,14.03649081748285,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-426-I04_NODE_15,2,VIRSorter_AG-426-I04_NODE_15,21,21,,,15.11405252032927,5.42287881784592,gene_1-gene_16:7.01591767260229,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-I04_NODE_27,2,VIRSorter_AG-426-I04_NODE_27,3,3,,,2.42944958900282,2.09448001520254,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-I20_NODE_36,2,VIRSorter_AG-426-I20_NODE_36,4,4,,,2.84072992643885,3.27921784053563,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-J08_NODE_56,2,VIRSorter_AG-426-J08_NODE_56,3,3,,,2.31268516753427,2.17541269585224,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-K10_NODE_50,1,VIRSorter_AG-426-K10_NODE_50,3,3,1,,,2.11023099793969,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-426-K10_NODE_33,2,VIRSorter_AG-426-K10_NODE_33,12,12,,,5.76700239169625,gene_1-gene_10:6.25595207608199,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-K10_NODE_6,2,VIRSorter_AG-426-K10_NODE_6-gene_41-gene_59,19,59,,,gene_41-gene_59:7.25764974852319,gene_41-gene_59:5.43113236925362,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-426-L13_NODE_20,2,VIRSorter_AG-426-L13_NODE_20,12,12,,,7.01700537709961,gene_1-gene_11:3.17797541580568,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-L13_NODE_37,2,VIRSorter_AG-426-L13_NODE_37,5,5,,,3.24798192811802,3.71638714250731,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-N05_NODE_6,2,VIRSorter_AG-426-N05_NODE_6,9,9,,,2.82531860899930,2.15656272011534,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-426-N15_NODE_6,2,VIRSorter_AG-426-N15_NODE_6-gene_5-gene_23,19,60,,,gene_5-gene_23:7.80134742222902,gene_10-gene_19:2.09683658740606,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-430-A01_NODE_1,2,VIRSorter_AG-430-A01_NODE_1,42,42,,,12.55088104882789,gene_3-gene_42:5.26239287090539,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-A01_NODE_4,2,VIRSorter_AG-430-A01_NODE_4,4,4,,,,2.05556479399333,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-B06_NODE_1,2,VIRSorter_AG-430-B06_NODE_1,29,29,4,,3.50431114590676,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-D05_NODE_1,1,VIRSorter_AG-430-D05_NODE_1,61,61,4,,17.26557423595790,7.70739652809815,,3.22817642543475,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-430-D05_NODE_2,2,VIRSorter_AG-430-D05_NODE_2,56,56,,,gene_1-gene_53:14.67647193374717,gene_1-gene_47:7.90986624266389,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-D05_NODE_3,2,VIRSorter_AG-430-D05_NODE_3,17,17,2,,4.13028764201963,gene_2-gene_16:2.45707519252667,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-E03_NODE_22,2,VIRSorter_AG-430-E03_NODE_22,5,5,,,2.94692498000303,2.57161962546891,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-F04_NODE_7,2,VIRSorter_AG-430-F04_NODE_7,7,7,,,3.01954634911291,3.93130200151934,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-J11_NODE_1,2,VIRSorter_AG-430-J11_NODE_1,59,59,1,,5.55580090949797,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-J23_NODE_17,2,VIRSorter_AG-430-J23_NODE_17,5,5,,,2.90292439088019,2.73412850623701,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-M07_NODE_18,2,VIRSorter_AG-430-M07_NODE_18,8,8,,,,2.05615799644605,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-N21_NODE_21,2,VIRSorter_AG-430-N21_NODE_21,6,6,2,,2.57086845552900,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-N23_NODE_10,2,VIRSorter_AG-430-N23_NODE_10,35,35,,,24.12694795069081,gene_1-gene_34:13.58067163615182,gene_19-gene_35:7.24727208106126,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-N23_NODE_14,2,VIRSorter_AG-430-N23_NODE_14,25,25,,,16.91807185388452,13.64754888302816,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-430-O17_NODE_29,2,VIRSorter_AG-430-O17_NODE_29,12,12,,,,gene_3-gene_12:2.01230492398046,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-A09_NODE_31,2,VIRSorter_AG-435-A09_NODE_31,8,8,,,2.26937198942827,2.06873696106295,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-B21_NODE_30,2,VIRSorter_AG-435-B21_NODE_30,3,3,,,2.53529412004277,2.13835711661149,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-C04_NODE_49,2,VIRSorter_AG-435-C04_NODE_49,8,8,,,5.26061855342235,2.49234300464297,2.29892011493682,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-C17_NODE_13,2,VIRSorter_AG-435-C17_NODE_13-gene_7-gene_17,11,18,,,gene_7-gene_17:2.83762445958805,gene_7-gene_17:2.61430918743966,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-435-E13_NODE_3,2,VIRSorter_AG-435-E13_NODE_3,41,41,2,,26.45129047487183,gene_1-gene_36:18.72372269330945,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-E13_NODE_46,2,VIRSorter_AG-435-E13_NODE_46,5,5,,,3.55779565822020,2.00265149873775,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-E13_NODE_50,2,VIRSorter_AG-435-E13_NODE_50,13,13,,,8.25026871137252,gene_1-gene_11:6.19626955401295,gene_4-gene_13:7.04095860767891,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-E13_NODE_56,2,VIRSorter_AG-435-E13_NODE_56,4,4,,,2.84623652657616,2.61682529236835,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-F15_NODE_17,2,VIRSorter_AG-435-F15_NODE_17,10,10,,,4.89105912694623,3.10801377917150,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-F22_NODE_9,2,VIRSorter_AG-435-F22_NODE_9,14,14,,,4.07408694733707,gene_2-gene_13:2.20151578314452,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-I23_NODE_43,2,VIRSorter_AG-435-I23_NODE_43,7,7,,,5.45045736832547,2.19087352276821,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-L04_NODE_25,2,VIRSorter_AG-435-L04_NODE_25,5,5,,,3.50184349764292,2.43862245406232,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-M19_NODE_14,1,VIRSorter_AG-435-M19_NODE_14,9,9,1,,6.53799984578790,4.93660510015841,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-435-M20_NODE_11,1,VIRSorter_AG-435-M20_NODE_11,14,14,4,,8.60948880164858,4.11849894298057,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-435-N23_NODE_32,2,VIRSorter_AG-435-N23_NODE_32,9,9,,,6.15896530337816,2.78419661303568,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-435-P04_NODE_7,2,VIRSorter_AG-435-P04_NODE_7-gene_16-gene_34,19,34,1,,gene_16-gene_34:10.55384307432085,gene_19-gene_29:3.26105702134025,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-435-P16_NODE_9,1,VIRSorter_AG-435-P16_NODE_9,5,5,1,,2.81275725022144,2.05872716594961,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-439-C13_NODE_21,2,VIRSorter_AG-439-C13_NODE_21,18,18,,,gene_1-gene_16:10.12422597235155,gene_1-gene_11:2.88850368808620,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-C13_NODE_7,2,VIRSorter_AG-439-C13_NODE_7-gene_24-gene_63,40,63,4,,gene_24-gene_63:26.27186976166402,,gene_25-gene_56:2.08736882726048,,gene_25-gene_61:5.10617660289778,category 2 (somewhat sure),Prophages
+VIRSorter_AG-439-C21_NODE_18,2,VIRSorter_AG-439-C21_NODE_18,11,11,,,5.44943072413613,gene_2-gene_11:3.59104158189733,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-C23_NODE_1,2,VIRSorter_AG-439-C23_NODE_1-gene_1-gene_150,150,204,4,gene_5-gene_104:8.26458413252524,gene_59-gene_150:8.40342842273133;gene_1-gene_56:4.47265418260939,,gene_5-gene_104:8.26458413252524,gene_5-gene_104:8.26458413252524,gene_5-gene_104:8.26458413252524,category 2 (somewhat sure),Prophages
+VIRSorter_AG-439-D15_NODE_15,2,VIRSorter_AG-439-D15_NODE_15,32,32,1,,21.93669820663237,gene_1-gene_30:12.87369529274801,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-D15_NODE_17,2,VIRSorter_AG-439-D15_NODE_17,39,39,,,24.77009348535262,gene_1-gene_38:8.48001907730121,gene_3-gene_39:10.01504304847547,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-E20_NODE_7,2,VIRSorter_AG-439-E20_NODE_7,26,26,,,16.75871281369570,gene_1-gene_25:3.94286654780668,gene_12-gene_25:6.37937824432256,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-G02_NODE_5,2,VIRSorter_AG-439-G02_NODE_5,19,19,3,,11.18382810864616,,,,6.08281081754896,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-G03_NODE_112,2,VIRSorter_AG-439-G03_NODE_112,4,4,,,2.35514720360996,2.01082042108070,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-I03_NODE_12,2,VIRSorter_AG-439-I03_NODE_12,40,40,,,15.02805860088772,gene_4-gene_32:8.60997396729136,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-I03_NODE_17,2,VIRSorter_AG-439-I03_NODE_17,30,30,2,,10.92904322814129,gene_1-gene_29:11.57358961718680,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-I06_NODE_19,2,VIRSorter_AG-439-I06_NODE_19,11,11,,,6.73342616138456,5.25674073340077,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-I09_NODE_46,2,VIRSorter_AG-439-I09_NODE_46,6,6,,,,2.14379286865382,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-J22_NODE_35,2,VIRSorter_AG-439-J22_NODE_35,3,3,,,2.36406601322981,2.22567085001282,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-K14_NODE_35,2,VIRSorter_AG-439-K14_NODE_35,6,6,,,3.96525573408653,3.14985248708240,2.89619627904404,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-K16_NODE_24,2,VIRSorter_AG-439-K16_NODE_24,8,8,,,3.17643170114404,3.22696253252436,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-K17_NODE_3,2,VIRSorter_AG-439-K17_NODE_3,60,60,,,31.93248245049552,gene_1-gene_32:12.90659486001447,,,gene_33-gene_60:3.47000797768064,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-L06_NODE_30,2,VIRSorter_AG-439-L06_NODE_30,3,3,,,,2.84817001993474,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-L10_NODE_21,2,VIRSorter_AG-439-L10_NODE_21,10,10,,,2.66022471784495,2.17925792118514,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M08_NODE_1,2,VIRSorter_AG-439-M08_NODE_1,32,32,1,,2.90142306564075,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M08_NODE_2,2,VIRSorter_AG-439-M08_NODE_2,65,65,1,,7.64857928801305,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M17_NODE_22,2,VIRSorter_AG-439-M17_NODE_22,11,11,1,,4.77737096566640,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M17_NODE_27,2,VIRSorter_AG-439-M17_NODE_27,13,13,,,7.04535537438896,gene_1-gene_11:3.07337978401126,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M17_NODE_38,2,VIRSorter_AG-439-M17_NODE_38,4,4,3,,2.47549396135045,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M17_NODE_5,2,VIRSorter_AG-439-M17_NODE_5,22,22,,,11.65617539510638,gene_2-gene_21:3.73884504482449,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-M21_NODE_9,2,VIRSorter_AG-439-M21_NODE_9-gene_2-gene_12,11,41,,,gene_2-gene_12:6.81325593266953,gene_2-gene_12:2.12498731895074,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-439-N16_NODE_32,1,VIRSorter_AG-439-N16_NODE_32,7,7,1,,4.97239336554403,2.05649730700109,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-439-N16_NODE_15,2,VIRSorter_AG-439-N16_NODE_15,36,36,,,22.99481693724634,gene_1-gene_13:4.07984805269081,gene_8-gene_32:4.21276961899752,,gene_14-gene_36:7.71591791766120,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-N16_NODE_20,2,VIRSorter_AG-439-N16_NODE_20,12,12,3,,7.74595166197755,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-439-O10_NODE_11,2,VIRSorter_AG-439-O10_NODE_11,9,9,,,2.39734872641634,2.16784145546238,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-D16_NODE_14,2,VIRSorter_AG-447-D16_NODE_14,4,4,,,2.81815183429984,2.55838860656778,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-E06_NODE_33,2,VIRSorter_AG-447-E06_NODE_33,5,5,,3.36371567130999,2.90640880683829,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-E19_NODE_31,2,VIRSorter_AG-447-E19_NODE_31,8,8,,,5.45463446208437,2.19843069391185,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-E23_NODE_4,1,VIRSorter_AG-447-E23_NODE_4,43,43,4,,22.03942012575909,15.48013249320737,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-447-E23_NODE_11,2,VIRSorter_AG-447-E23_NODE_11,45,45,1,,23.14459947122374,gene_3-gene_44:4.27162995858899,gene_1-gene_21:4.08584342026124,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-E23_NODE_19,2,VIRSorter_AG-447-E23_NODE_19,34,34,,,gene_1-gene_33:16.53137068597676,gene_4-gene_33:10.94692383254567,gene_24-gene_34:2.12828684616587,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-E23_NODE_3,2,VIRSorter_AG-447-E23_NODE_3,85,85,,,45.58453155673278,gene_2-gene_85:28.63142388572426,gene_5-gene_52:5.35774767692937,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-F22_NODE_19,2,VIRSorter_AG-447-F22_NODE_19,15,15,,,8.15903166744110,gene_2-gene_14:2.88761842065122,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-G11_NODE_74,2,VIRSorter_AG-447-G11_NODE_74,4,4,1,,3.29686221775104,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-G22_NODE_4,2,VIRSorter_AG-447-G22_NODE_4-gene_6-gene_16,11,19,,,gene_6-gene_16:8.28699637989786,gene_7-gene_16:4.97781489342979,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-447-J16_NODE_20,2,VIRSorter_AG-447-J16_NODE_20,7,7,,,5.17431873662052,4.65029963076563,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-J20_NODE_20,2,VIRSorter_AG-447-J20_NODE_20,10,10,,,2.98544746357061,2.14067931599830,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-K10_NODE_7,2,VIRSorter_AG-447-K10_NODE_7,3,3,,,,2.24244729185158,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-K18_NODE_4,2,VIRSorter_AG-447-K18_NODE_4,25,25,3,,14.58291334330929,gene_1-gene_21:11.25983471372805,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-L06_NODE_21,2,VIRSorter_AG-447-L06_NODE_21,4,4,,,3.66966336593338,3.00819379127775,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-L15_NODE_54,2,VIRSorter_AG-447-L15_NODE_54,3,3,,,2.27900353406889,2.28990638803417,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-L18_NODE_12,2,VIRSorter_AG-447-L18_NODE_12,22,22,,,gene_4-gene_22:7.39079609368417,gene_10-gene_21:5.46671689594969,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-L21_NODE_1,2,VIRSorter_AG-447-L21_NODE_1,47,47,1,,8.96056322282215,,,gene_1-gene_46:2.36908595546232,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-N17_NODE_20,2,VIRSorter_AG-447-N17_NODE_20,25,25,5,,15.11450797559530,gene_4-gene_18:6.17016112766972,2.79897990131751,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-N17_NODE_40,2,VIRSorter_AG-447-N17_NODE_40,9,9,,,6.20929687822759,4.49906165708048,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-O09_NODE_12,2,VIRSorter_AG-447-O09_NODE_12,9,9,,,,2.05176187836771,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-O14_NODE_28,2,VIRSorter_AG-447-O14_NODE_28,5,5,,,4.48125281230819,2.39816271576060,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-447-O15_NODE_16,2,VIRSorter_AG-447-O15_NODE_16,24,24,2,,17.06405263180742,gene_4-gene_24:13.92695374092391,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-D04_NODE_17,1,VIRSorter_AG-453-D04_NODE_17,20,20,1,,7.55637338316876,2.04649078486370,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-453-D04_NODE_2,2,VIRSorter_AG-453-D04_NODE_2,38,38,2,,15.17575364859556,gene_1-gene_36:17.04915552367314,,gene_1-gene_29:3.22154368484989,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-E05_NODE_39,2,VIRSorter_AG-453-E05_NODE_39,3,3,,,2.17339917426260,2.10455158004970,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-E17_NODE_44,1,VIRSorter_AG-453-E17_NODE_44,6,6,1,,3.98853542282950,3.02499044359408,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-453-F05_NODE_1,2,VIRSorter_AG-453-F05_NODE_1,116,116,,gene_2-gene_101:4.03144320200242,gene_17-gene_115:7.11103942918555,,gene_2-gene_101:4.03144320200242,gene_2-gene_101:4.03144320200242,gene_2-gene_101:4.03144320200242,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-G02_NODE_1,2,VIRSorter_AG-453-G02_NODE_1-gene_16-gene_59,44,74,1,,gene_16-gene_59:8.78919000800051,,,,gene_19-gene_56:2.49509778190809,category 2 (somewhat sure),Prophages
+VIRSorter_AG-453-G18_NODE_4,2,VIRSorter_AG-453-G18_NODE_4,9,9,,,5.91095092087408,5.37096955379651,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-I03_NODE_21,2,VIRSorter_AG-453-I03_NODE_21,13,13,,,gene_1-gene_12:5.34651008118519,gene_1-gene_11:2.13840268196062,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-M05_NODE_11,2,VIRSorter_AG-453-M05_NODE_11,12,12,,,3.36984945740869,gene_3-gene_12:2.60226779996328,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-M05_NODE_18,2,VIRSorter_AG-453-M05_NODE_18,6,6,,,2.07400035389617,2.81469359877090,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-M05_NODE_4,2,VIRSorter_AG-453-M05_NODE_4,15,15,,,3.86278159000649,gene_5-gene_15:3.83805230301273,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-M22_NODE_63,2,VIRSorter_AG-453-M22_NODE_63,13,13,,,7.78852056796713,gene_3-gene_13:3.38726382684501,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-M22_NODE_70,2,VIRSorter_AG-453-M22_NODE_70,6,6,,,,2.14492464368895,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-N02_NODE_11,2,VIRSorter_AG-453-N02_NODE_11-gene_15-gene_42,28,42,4,,gene_15-gene_42:19.61297502445102,gene_18-gene_42:6.68551927799739,gene_16-gene_29:4.41595468808474,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-453-N23_NODE_6,1,VIRSorter_AG-453-N23_NODE_6,9,9,1,,2.97893897137282,2.61031150226266,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-453-N23_NODE_16,2,VIRSorter_AG-453-N23_NODE_16,10,10,,,3.30993219041424,2.90034611362518,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-N23_NODE_3,2,VIRSorter_AG-453-N23_NODE_3,9,9,,,2.97893897137282,2.61031150226266,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-N23_NODE_4,2,VIRSorter_AG-453-N23_NODE_4,20,20,,,4.80032044528661,3.98114829170849,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-453-P06_NODE_1,2,VIRSorter_AG-453-P06_NODE_1,89,89,1,,39.16388592168384,gene_2-gene_84:24.82892367397837,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-A21_NODE_1,2,VIRSorter_AG-457-A21_NODE_1,88,88,4,,gene_1-gene_76:8.49641002193529,,,,gene_49-gene_69:3.72467718091632,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-B17_NODE_17,2,VIRSorter_AG-457-B17_NODE_17,12,12,,,gene_1-gene_10:5.84761976519128,3.07445667359135,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-B17_NODE_3,2,VIRSorter_AG-457-B17_NODE_3,43,43,,,25.71629840124360,gene_2-gene_43:16.10692673599202,gene_20-gene_41:3.83418653649292,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-B17_NODE_58,2,VIRSorter_AG-457-B17_NODE_58,6,6,,,3.97546260934495,2.59200909852752,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-C07_NODE_1,2,VIRSorter_AG-457-C07_NODE_1,49,49,1,,3.87848940869141,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-C09_NODE_13,2,VIRSorter_AG-457-C09_NODE_13,20,20,3,,gene_1-gene_18:12.03684123279794,gene_4-gene_20:4.31513850370690,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-C17_NODE_1,2,VIRSorter_AG-457-C17_NODE_1,57,57,4,,5.85224287102000,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-D06_NODE_13,2,VIRSorter_AG-457-D06_NODE_13,6,6,,,2.15301821073533,2.13884397819709,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-G09_NODE_13,2,VIRSorter_AG-457-G09_NODE_13,15,15,1,,3.50444091615631,gene_2-gene_13:3.64572081153140,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-I23_NODE_39,2,VIRSorter_AG-457-I23_NODE_39,4,4,1,,2.50567734874963,,2.43179827593301,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-457-K16_NODE_2,1,VIRSorter_AG-457-K16_NODE_2,26,26,4,,,7.81144570011007,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-457-K16_NODE_4,1,VIRSorter_AG-457-K16_NODE_4,12,12,1,,,3.88012701976737,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-457-L17_NODE_13,2,VIRSorter_AG-457-L17_NODE_13-gene_5-gene_14,10,14,,gene_5-gene_14:2.39875101979546,,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-457-N18_NODE_2,2,VIRSorter_AG-457-N18_NODE_2-gene_1-gene_20,20,88,1,,gene_1-gene_20:10.72701976138409,,gene_1-gene_18:4.48360180061028,,gene_1-gene_19:2.53620755585476,category 2 (somewhat sure),Prophages
+VIRSorter_AG-461-E04_NODE_18,2,VIRSorter_AG-461-E04_NODE_18,6,6,,,3.25048309902687,2.89919453955935,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-J23_NODE_103,2,VIRSorter_AG-461-J23_NODE_103,7,7,2,,3.17980860232111,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-J23_NODE_40,2,VIRSorter_AG-461-J23_NODE_40,21,21,1,,gene_1-gene_19:6.73881446075253,gene_7-gene_21:3.33261854449977,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-J23_NODE_66,2,VIRSorter_AG-461-J23_NODE_66,11,11,3,,4.51972083464208,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-K23_NODE_88,2,VIRSorter_AG-461-K23_NODE_88,19,19,1,,7.08881624794712,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-L02_NODE_2,2,VIRSorter_AG-461-L02_NODE_2-gene_5-gene_41,37,63,4,,gene_5-gene_41:22.27679310922013,gene_6-gene_21:4.80090155113199,,,gene_22-gene_40:2.96460803191233,category 2 (somewhat sure),Prophages
+VIRSorter_AG-461-N07_NODE_18,2,VIRSorter_AG-461-N07_NODE_18,12,12,,,4.78032963183190,7.09078695310521,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-N07_NODE_2,2,VIRSorter_AG-461-N07_NODE_2,41,41,,,16.26884242503598,gene_2-gene_40:7.55790556690621,,2.65006083686750,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-N07_NODE_31,2,VIRSorter_AG-461-N07_NODE_31,8,8,,,3.70565392147703,3.78041942015606,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-O04_NODE_25,2,VIRSorter_AG-461-O04_NODE_25,8,8,,,,2.34308192098987,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-461-O19_NODE_77,1,VIRSorter_AG-461-O19_NODE_77,4,4,2,,,2.01771027976184,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-464-B22_NODE_8,2,VIRSorter_AG-464-B22_NODE_8,14,14,1,,4.91841304905149,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-C04_NODE_7,1,VIRSorter_AG-464-C04_NODE_7,36,36,3,,10.42158770520049,14.45447118112290,,2.37099645650090,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-464-F14_NODE_23,2,VIRSorter_AG-464-F14_NODE_23,20,20,,,5.49881743459601,gene_3-gene_19:6.17861101646578,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-I21_NODE_1,1,VIRSorter_AG-464-I21_NODE_1-gene_69-gene_168,100,168,3,gene_69-gene_168:6.87930383870363,gene_69-gene_168:6.87930383870363,,gene_69-gene_168:6.87930383870363,gene_69-gene_168:6.87930383870363,gene_69-gene_168:6.87930383870363,category 1 (sure),Prophages
+VIRSorter_AG-464-J02_NODE_14,2,VIRSorter_AG-464-J02_NODE_14,36,36,,,24.36032812397112,gene_2-gene_36:13.46972380491324,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-J03_NODE_24,2,VIRSorter_AG-464-J03_NODE_24,13,13,,,7.70361972968750,5.45953794123018,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-K14_NODE_7,2,VIRSorter_AG-464-K14_NODE_7,20,20,2,,gene_3-gene_20:4.32671181341073,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-L20_NODE_25,2,VIRSorter_AG-464-L20_NODE_25,7,7,,,5.95339944790698,3.55413352278187,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-O08_NODE_1,2,VIRSorter_AG-464-O08_NODE_1-gene_32-gene_46,15,74,,,gene_32-gene_46:2.27755851463893,gene_32-gene_45:2.85385839552479,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-464-O15_NODE_22,2,VIRSorter_AG-464-O15_NODE_22,4,4,,,3.09370189958947,2.42735102634572,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-P14_NODE_13,2,VIRSorter_AG-464-P14_NODE_13,10,10,1,,,,,,2.10734065397530,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-P14_NODE_2,2,VIRSorter_AG-464-P14_NODE_2,57,57,3,,3.46126007197327,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-P14_NODE_3,2,VIRSorter_AG-464-P14_NODE_3,55,55,4,,2.02298370107027,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-464-P14_NODE_5,2,VIRSorter_AG-464-P14_NODE_5,54,54,3,,3.17295507583027,,,,gene_7-gene_48:3.47183851892464,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-A17_NODE_15,2,VIRSorter_AG-470-A17_NODE_15,15,15,,,6.62436750368965,gene_1-gene_12:7.81435318687109,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-B07_NODE_12,2,VIRSorter_AG-470-B07_NODE_12,12,12,1,,5.58170717666445,,,,2.29356053941859,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-B14_NODE_11,2,VIRSorter_AG-470-B14_NODE_11,9,9,,,,2.17388821335994,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-G06_AG-470-G06_NODE_1,2,VIRSorter_AG-470-G06_AG-470-G06_NODE_1,90,90,1,,40.23966919893903,gene_49-gene_90:14.85754373225811,gene_3-gene_54:6.19620731203261,,gene_7-gene_48:3.61304335171129,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-G20_NODE_1,2,VIRSorter_AG-470-G20_NODE_1-gene_2-gene_71,70,194,3,,gene_2-gene_71:3.71456353321880,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-470-L10_NODE_24,2,VIRSorter_AG-470-L10_NODE_24,13,13,,,5.92107446370439,4.84919810052607,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-O07_NODE_43,2,VIRSorter_AG-470-O07_NODE_43,11,11,1,,gene_1-gene_10:4.42374106412064,,,,gene_1-gene_10:2.16411687809903,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-O07_NODE_84,2,VIRSorter_AG-470-O07_NODE_84,6,6,1,,2.94051739130418,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-O10_NODE_8,2,VIRSorter_AG-470-O10_NODE_8,71,71,4,,gene_1-gene_58:36.56980803170567,gene_6-gene_36:5.71222781577104,gene_2-gene_60:4.36560517062279,,gene_30-gene_58:6.61537109482631,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-P03_NODE_2,2,VIRSorter_AG-470-P03_NODE_2-gene_9-gene_21,13,73,1,,gene_9-gene_21:4.13993406423895,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-470-P20_NODE_130,2,VIRSorter_AG-470-P20_NODE_130,5,5,1,,2.58641680969212,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-470-P20_NODE_4,2,VIRSorter_AG-470-P20_NODE_4-gene_2-gene_30,29,41,1,,gene_2-gene_30:6.43346105661657,,,,gene_5-gene_30:2.09886762014157,category 2 (somewhat sure),Prophages
+VIRSorter_AG-891-A04_NODE_50,2,VIRSorter_AG-891-A04_NODE_50,19,19,5,,gene_4-gene_19:5.78149896092183,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-A04_NODE_76,2,VIRSorter_AG-891-A04_NODE_76,8,8,1,,3.76093082520804,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-A17_NODE_38,2,VIRSorter_AG-891-A17_NODE_38,8,8,,,5.76401553654583,3.35483324945335,4.63059858630338,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-A17_NODE_9,2,VIRSorter_AG-891-A17_NODE_9,44,44,,,28.90274490154846,21.16267194367085,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-B17_NODE_3,2,VIRSorter_AG-891-B17_NODE_3,104,104,1,,gene_18-gene_103:4.33967547906462,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-D09_NODE_8,2,VIRSorter_AG-891-D09_NODE_8,38,38,1,,6.47778925303234,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-D09_NODE_19,2,VIRSorter_AG-891-D09_NODE_19-gene_1-gene_13,13,23,1,,gene_1-gene_13:2.09043619573618,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-891-E08_NODE_11,2,VIRSorter_AG-891-E08_NODE_11-gene_8-gene_26,19,26,,,gene_13-gene_26:3.64976174433662,gene_8-gene_25:2.44888299290460,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-891-F11_NODE_9,2,VIRSorter_AG-891-F11_NODE_9-gene_1-gene_17,17,37,2,,gene_1-gene_17:9.35695590450734,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-891-G11_NODE_8,2,VIRSorter_AG-891-G11_NODE_8,76,76,1,,51.50407494661670,gene_2-gene_76:17.25466497616253,gene_1-gene_64:3.56251485470426,,gene_28-gene_55:4.29302409209990,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-G13_NODE_18,2,VIRSorter_AG-891-G13_NODE_18,5,5,,,2.82797145036048,2.32468693501170,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-I04_NODE_10,2,VIRSorter_AG-891-I04_NODE_10,9,9,,,2.72420900854049,2.42332943128711,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-K20_NODE_3,2,VIRSorter_AG-891-K20_NODE_3-gene_4-gene_103,100,165,,gene_4-gene_103:8.53610229696136,gene_4-gene_57:10.13449955294161,,gene_4-gene_103:8.53610229696136,gene_4-gene_103:8.53610229696136,gene_4-gene_103:8.53610229696136,category 2 (somewhat sure),Prophages
+VIRSorter_AG-891-N07_NODE_1,2,VIRSorter_AG-891-N07_NODE_1-gene_176-gene_329,154,498,,gene_176-gene_275:2.66740189083463,gene_255-gene_329:3.62488118031128,,gene_176-gene_275:2.66740189083463,gene_176-gene_275:2.66740189083463,gene_176-gene_275:2.66740189083463,category 2 (somewhat sure),Prophages
+VIRSorter_AG-891-N11_NODE_12,2,VIRSorter_AG-891-N11_NODE_12,13,13,1,,8.10828312814526,,,,gene_2-gene_13:3.66707407455181,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-O18_NODE_20,2,VIRSorter_AG-891-O18_NODE_20,4,4,,,2.43962209742519,2.90355767324669,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-891-P02_NODE_1,2,VIRSorter_AG-891-P02_NODE_1,31,31,,,7.83970645264910,6.02854675162193,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-A15_NODE_7,2,VIRSorter_AG-892-A15_NODE_7,43,43,,,27.07017783744628,gene_3-gene_43:12.11114943577652,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-B04_NODE_11,2,VIRSorter_AG-892-B04_NODE_11,22,22,,,9.44579035204197,2.67745239342788,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-B07_NODE_14,2,VIRSorter_AG-892-B07_NODE_14,7,7,,,2.14727349063318,2.35186259783243,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-B22_NODE_2,2,VIRSorter_AG-892-B22_NODE_2-gene_74-gene_136,63,158,1,,gene_74-gene_136:3.34854942165334,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-C18_NODE_22,2,VIRSorter_AG-892-C18_NODE_22,10,10,,,7.33665952550787,4.82442021499275,3.83297051764977,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-C18_NODE_8,2,VIRSorter_AG-892-C18_NODE_8,53,53,4,,gene_1-gene_44:29.28566671763709,gene_1-gene_25:4.48327440760671,gene_14-gene_47:4.43123637034791,,gene_21-gene_53:3.08116449226570,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-C21_NODE_1,2,VIRSorter_AG-892-C21_NODE_1-gene_275-gene_427,153,489,,gene_275-gene_374:2.33079617208396,gene_334-gene_427:3.64540956816878,,gene_275-gene_374:2.33079617208396,gene_275-gene_374:2.33079617208396,gene_275-gene_374:2.33079617208396,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-D18_NODE_7,2,VIRSorter_AG-892-D18_NODE_7-gene_11-gene_23,13,24,,,,gene_11-gene_23:3.18423472569727,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-E05_NODE_2,2,VIRSorter_AG-892-E05_NODE_2-gene_3-gene_116,114,295,,gene_3-gene_102:3.16383848778626,gene_24-gene_116:4.18802744536709,,gene_3-gene_102:3.16383848778626,gene_3-gene_102:3.16383848778626,gene_3-gene_102:3.16383848778626,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-F15_NODE_2,2,VIRSorter_AG-892-F15_NODE_2-gene_130-gene_177,48,315,4,,gene_130-gene_177:33.03022466325513,gene_140-gene_175:13.97713789445858,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-F22_NODE_28,2,VIRSorter_AG-892-F22_NODE_28,9,9,,,5.02344137230943,5.04740152203032,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-J03_NODE_1,2,VIRSorter_AG-892-J03_NODE_1-gene_274-gene_331,58,446,4,,gene_274-gene_331:39.15207240268687,gene_276-gene_303:9.46529014121884,gene_274-gene_328:3.76907647484118,,gene_304-gene_331:6.15754785553407,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-K03_NODE_7,2,VIRSorter_AG-892-K03_NODE_7-gene_19-gene_30,12,39,1,,gene_19-gene_30:2.03416466993333,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-K03_NODE_8,2,VIRSorter_AG-892-K03_NODE_8-gene_10-gene_42,33,42,1,,gene_10-gene_42:3.07485608333452,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-892-L09_NODE_10,2,VIRSorter_AG-892-L09_NODE_10,12,12,,,5.29670024558597,4.22769698308660,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-M21_NODE_20,2,VIRSorter_AG-892-M21_NODE_20,8,8,,,2.20631404591817,2.13344892664084,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-P18_NODE_18,2,VIRSorter_AG-892-P18_NODE_18,12,12,1,,gene_1-gene_11:7.99771407179761,,gene_1-gene_10:4.26177772595630,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-892-P18_NODE_4,1,VIRSorter_AG-892-P18_NODE_4-gene_1-gene_28,28,57,3,,gene_1-gene_28:19.26815895290307,gene_1-gene_28:8.58700614380672,,,,category 1 (sure),Prophages
+VIRSorter_AG-893-G21_NODE_30,2,VIRSorter_AG-893-G21_NODE_30,15,15,,,9.62167261859153,2.44509095300885,2.18553655696255,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-893-G21_NODE_34,2,VIRSorter_AG-893-G21_NODE_34,12,12,3,,7.97696228027672,gene_1-gene_11:6.08513400639386,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-893-J23_NODE_16,2,VIRSorter_AG-893-J23_NODE_16,62,62,1,,gene_3-gene_62:8.24808030525315,,gene_26-gene_62:2.80890522309778,,gene_7-gene_57:6.24942765163484,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-893-J23_NODE_5,2,VIRSorter_AG-893-J23_NODE_5-gene_29-gene_79,51,100,4,,gene_29-gene_79:25.52033779044008,gene_29-gene_72:17.68087536315188,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-893-K09_NODE_6,2,VIRSorter_AG-893-K09_NODE_6,6,6,,,4.76414546412482,2.70612522934438,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-893-K09_NODE_2,2,VIRSorter_AG-893-K09_NODE_2-gene_72-gene_171,100,336,,gene_72-gene_171:2.57224789267040,gene_86-gene_159:3.12388443593241,,gene_72-gene_171:2.57224789267040,gene_72-gene_171:2.57224789267040,gene_72-gene_171:2.57224789267040,category 2 (somewhat sure),Prophages
+VIRSorter_AG-893-M18_NODE_46,2,VIRSorter_AG-893-M18_NODE_46,9,9,,,2.18020136117091,3.14140310784037,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-894-B21_NODE_24,2,VIRSorter_AG-894-B21_NODE_24,20,20,,,,gene_1-gene_19:2.16771202325159,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-894-K07_NODE_8,2,VIRSorter_AG-894-K07_NODE_8,14,14,1,,gene_2-gene_14:7.88291078012443,,,,gene_2-gene_14:3.80145285207038,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-894-M09_NODE_1,2,VIRSorter_AG-894-M09_NODE_1-gene_52-gene_65,14,214,,,gene_52-gene_65:4.66396332004518,gene_52-gene_62:2.17088389402816,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-894-M17_NODE_2,2,VIRSorter_AG-894-M17_NODE_2,14,14,,,4.31858832253181,gene_3-gene_14:2.13904805425439,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-A09_NODE_22,2,VIRSorter_AG-895-A09_NODE_22,8,8,,,4.38636428267061,2.34508462910829,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-A23_NODE_13,2,VIRSorter_AG-895-A23_NODE_13,19,19,,,5.84631428930180,gene_9-gene_18:3.70180756374389,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-A23_NODE_32,2,VIRSorter_AG-895-A23_NODE_32,21,21,,,6.61921667267080,gene_1-gene_15:2.12016497471752,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-A23_NODE_6,2,VIRSorter_AG-895-A23_NODE_6,38,38,1,,gene_5-gene_38:11.95325323118223,gene_1-gene_36:3.79877219251170,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-C04_NODE_41,2,VIRSorter_AG-895-C04_NODE_41,5,5,,,2.31833915059076,2.57911678864633,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-D09_NODE_35,2,VIRSorter_AG-895-D09_NODE_35,6,6,,,3.47644878459122,2.08389053180200,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-E20_NODE_22,1,VIRSorter_AG-895-E20_NODE_22,3,3,2,,2.11929983669760,2.07657851935377,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-895-E20_NODE_11,2,VIRSorter_AG-895-E20_NODE_11-gene_6-gene_22,17,22,1,,gene_6-gene_22:10.05032434896529,,gene_11-gene_21:2.68112881482365,,gene_7-gene_18:2.94715310297922,category 2 (somewhat sure),Prophages
+VIRSorter_AG-895-E21_NODE_3,2,VIRSorter_AG-895-E21_NODE_3-gene_19-gene_60,42,96,1,,gene_19-gene_39:9.50280508289880,,gene_25-gene_39:3.14606930866796,,gene_19-gene_60:3.15543731447876,category 2 (somewhat sure),Prophages
+VIRSorter_AG-895-F09_NODE_55,2,VIRSorter_AG-895-F09_NODE_55,10,10,,,6.43564191310758,2.03534559300199,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-I03_NODE_44,2,VIRSorter_AG-895-I03_NODE_44,3,3,,,,2.38381129891440,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-L21_NODE_3,2,VIRSorter_AG-895-L21_NODE_3-gene_24-gene_52,29,81,3,,gene_24-gene_52:18.89435686210341,,,,gene_25-gene_52:2.37889900537333,category 2 (somewhat sure),Prophages
+VIRSorter_AG-895-N18_NODE_1,2,VIRSorter_AG-895-N18_NODE_1-gene_77-gene_102,26,118,,,gene_77-gene_102:9.77340387981559,gene_84-gene_102:3.19303312952654,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-895-P08_NODE_20,2,VIRSorter_AG-895-P08_NODE_20,15,15,3,,8.46054966569570,gene_2-gene_11:4.05018149939607,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-895-P08_NODE_7,2,VIRSorter_AG-895-P08_NODE_7-gene_1-gene_16,16,43,,,gene_1-gene_16:7.66043659206305,gene_3-gene_12:2.59788382840144,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-896-A07_NODE_37,2,VIRSorter_AG-896-A07_NODE_37,22,22,1,,11.52873494393096,gene_9-gene_22:2.97141717452149,6.87595143669650,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-A07_NODE_17,2,VIRSorter_AG-896-A07_NODE_17-gene_2-gene_11,10,25,,,gene_2-gene_11:2.49173819045424,gene_2-gene_11:2.46599896427937,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-896-A13_NODE_51,2,VIRSorter_AG-896-A13_NODE_51,5,5,1,,2.66758931008484,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-A17_NODE_12,2,VIRSorter_AG-896-A17_NODE_12,5,5,,,2.50797512051431,3.04025177508575,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-C07_NODE_45,1,VIRSorter_AG-896-C07_NODE_45,6,6,2,2.18775715196388,4.74926791584813,3.99526706786353,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-896-C07_NODE_29,2,VIRSorter_AG-896-C07_NODE_29,17,17,,,gene_1-gene_16:11.10841194149438,gene_1-gene_16:3.55915549700130,gene_2-gene_12:3.08386770637745,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-F09_NODE_46,2,VIRSorter_AG-896-F09_NODE_46,3,3,,,2.18018162707972,2.34673361062921,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-G21_NODE_67,1,VIRSorter_AG-896-G21_NODE_67,4,4,3,,2.30710193713202,3.25240822907194,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-896-G21_NODE_9,2,VIRSorter_AG-896-G21_NODE_9-gene_1-gene_29,29,38,3,,gene_1-gene_29:10.58215505171666,gene_1-gene_13:4.54543465270425,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-896-J21_NODE_25,2,VIRSorter_AG-896-J21_NODE_25,11,11,2,,7.61163951459147,gene_2-gene_11:2.66339591106161,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-J21_NODE_17,2,VIRSorter_AG-896-J21_NODE_17-gene_11-gene_25,15,25,1,,gene_11-gene_25:7.06695297532191,,,,gene_12-gene_25:4.04248569709419,category 2 (somewhat sure),Prophages
+VIRSorter_AG-896-L16_NODE_13,2,VIRSorter_AG-896-L16_NODE_13,40,40,,,28.16854558439190,gene_3-gene_40:21.34291235628748,gene_26-gene_40:2.85020981254079,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-L16_NODE_42,2,VIRSorter_AG-896-L16_NODE_42,5,5,,,3.85800340761026,3.16294658326022,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-896-M21_NODE_9,2,VIRSorter_AG-896-M21_NODE_9-gene_10-gene_41,32,55,3,,gene_10-gene_41:17.07267330388914,,,,gene_11-gene_41:4.64388319028255,category 2 (somewhat sure),Prophages
+VIRSorter_AG-896-N10_NODE_2,2,VIRSorter_AG-896-N10_NODE_2-gene_95-gene_194,100,194,,gene_95-gene_194:8.57673549574915,gene_95-gene_194:8.57673549574915,,gene_95-gene_194:8.57673549574915,gene_95-gene_194:8.57673549574915,gene_95-gene_194:8.57673549574915,category 2 (somewhat sure),Prophages
+VIRSorter_AG-897-B22_NODE_34,1,VIRSorter_AG-897-B22_NODE_34,9,9,3,,6.42074774984646,5.90961264164579,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-897-B22_NODE_23,2,VIRSorter_AG-897-B22_NODE_23,16,16,,,gene_1-gene_14:8.54067180175227,gene_2-gene_14:2.95346882660282,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-C02_NODE_10,2,VIRSorter_AG-897-C02_NODE_10,52,52,4,,34.49267401886402,gene_19-gene_50:6.92584658481216,gene_2-gene_50:4.82836010634161,,gene_2-gene_20:3.42085908433949,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-F16_NODE_19,2,VIRSorter_AG-897-F16_NODE_19,8,8,,,3.38993310566685,2.08724283654344,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-K15_NODE_22,2,VIRSorter_AG-897-K15_NODE_22,12,12,,,6.05356484085365,gene_3-gene_12:2.33740285914831,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-L23_NODE_31,2,VIRSorter_AG-897-L23_NODE_31,6,6,1,,4.12432879071723,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-N02_NODE_27,2,VIRSorter_AG-897-N02_NODE_27,7,7,,,,2.17161186187659,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-O14_NODE_48,1,VIRSorter_AG-897-O14_NODE_48,7,7,1,,3.86280187682841,5.71534626072121,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-897-O14_NODE_43,2,VIRSorter_AG-897-O14_NODE_43,5,5,3,,2.75914419773458,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-897-P03_NODE_16,2,VIRSorter_AG-897-P03_NODE_16-gene_4-gene_19,16,21,,,gene_6-gene_19:3.38089802042900,gene_4-gene_19:3.32789968124159,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-898-A05_NODE_1,2,VIRSorter_AG-898-A05_NODE_1,25,25,4,,9.69349301457785,gene_11-gene_20:2.71961842497912,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-A15_NODE_29,2,VIRSorter_AG-898-A15_NODE_29,7,7,,,3.86675403194085,2.45386864399694,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-A15_NODE_49,2,VIRSorter_AG-898-A15_NODE_49,5,5,,,2.76196716567204,2.27460928255076,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-B13_NODE_12,2,VIRSorter_AG-898-B13_NODE_12,18,18,1,,gene_3-gene_18:4.06787536728417,gene_7-gene_18:6.99788244891347,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-D16_NODE_39,2,VIRSorter_AG-898-D16_NODE_39,9,9,,,,2.04983644558487,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-E20_NODE_4,2,VIRSorter_AG-898-E20_NODE_4,25,25,2,,6.42702811218493,gene_8-gene_25:6.27896660537889,gene_3-gene_14:3.33325736760388,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-G10_NODE_19,2,VIRSorter_AG-898-G10_NODE_19,10,10,,,3.64183971632128,2.03898712166250,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-K07_NODE_14,2,VIRSorter_AG-898-K07_NODE_14,11,11,,,2.15644004703812,gene_2-gene_11:2.82329299773231,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-K17_NODE_26,1,VIRSorter_AG-898-K17_NODE_26,9,9,3,,6.51071214723311,2.84024496725986,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-898-K19_NODE_38,2,VIRSorter_AG-898-K19_NODE_38,3,3,,,,2.26226390192638,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-M03_NODE_31,2,VIRSorter_AG-898-M03_NODE_31,6,6,,,,2.10932386148815,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-M06_NODE_4,2,VIRSorter_AG-898-M06_NODE_4,31,31,,,7.10480046404999,gene_7-gene_31:4.73913516401780,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-M07_NODE_24,2,VIRSorter_AG-898-M07_NODE_24,9,9,,,3.42438094831506,2.06626180557944,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-M13_NODE_13,2,VIRSorter_AG-898-M13_NODE_13-gene_1-gene_11,11,39,1,,gene_1-gene_11:3.76217421527030,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-898-N23_NODE_33,2,VIRSorter_AG-898-N23_NODE_33,3,3,,,,2.54522720586078,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-898-O08_NODE_3,2,VIRSorter_AG-898-O08_NODE_3-gene_39-gene_72,34,75,,,gene_39-gene_72:11.48729919045248,gene_39-gene_57:2.97432896733575,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-898-O09_NODE_8,2,VIRSorter_AG-898-O09_NODE_8,7,7,,,,2.36885416947857,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-899-J05_NODE_35,2,VIRSorter_AG-899-J05_NODE_35,4,4,1,,2.27923919427727,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-899-J05_NODE_5,2,VIRSorter_AG-899-J05_NODE_5,62,62,2,,32.17256787753794,gene_2-gene_51:17.37835036246632,,3.05128133379365,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-899-J14_NODE_2,2,VIRSorter_AG-899-J14_NODE_2-gene_2-gene_70,69,143,2,,gene_2-gene_70:10.22856652036492,,,,gene_2-gene_67:3.66589796412493,category 2 (somewhat sure),Prophages
+VIRSorter_AG-899-J15_NODE_1,2,VIRSorter_AG-899-J15_NODE_1-gene_239-gene_261,23,261,2,,gene_239-gene_261:11.42571890499556,gene_239-gene_258:9.50306569814098,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-899-M07_NODE_7,2,VIRSorter_AG-899-M07_NODE_7-gene_21-gene_66,46,103,4,,gene_21-gene_66:30.60282722632463,gene_28-gene_66:15.04453791621660,gene_24-gene_60:4.00796687444762,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-899-M14_NODE_4,2,VIRSorter_AG-899-M14_NODE_4-gene_34-gene_45,12,45,1,,gene_34-gene_45:8.23088061757235,,gene_35-gene_45:3.08017201083640,,gene_34-gene_45:3.38386495169024,category 2 (somewhat sure),Prophages
+VIRSorter_AG-899-N03_NODE_31,2,VIRSorter_AG-899-N03_NODE_31,4,4,3,,3.00611508105291,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-899-N03_NODE_7,2,VIRSorter_AG-899-N03_NODE_7-gene_1-gene_23,23,52,1,,gene_1-gene_23:14.30927057965247,gene_1-gene_16:6.20708227021132,gene_9-gene_20:3.80443266848940,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-899-O10_NODE_1,2,VIRSorter_AG-899-O10_NODE_1,210,210,5,gene_10-gene_109:9.31769139907009;gene_110-gene_209:7.74524226235224,gene_10-gene_109:9.31769139907009;gene_110-gene_209:7.74524226235224,,gene_10-gene_109:9.31769139907009;gene_110-gene_209:7.74524226235224,gene_10-gene_109:9.31769139907009;gene_110-gene_209:7.74524226235224,gene_10-gene_109:9.31769139907009;gene_110-gene_209:7.74524226235224,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-A17_NODE_36,2,VIRSorter_AG-900-A17_NODE_36,6,6,,,3.43682107550861,2.01361593321726,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-A21_NODE_14,2,VIRSorter_AG-900-A21_NODE_14,6,6,,,,2.43393133046769,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-A21_NODE_36,2,VIRSorter_AG-900-A21_NODE_36,4,4,,,2.34141719130044,2.07814203814243,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-B11_NODE_32,2,VIRSorter_AG-900-B11_NODE_32,6,6,,,,2.12781143670596,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-G07_NODE_59,2,VIRSorter_AG-900-G07_NODE_59,5,5,,,2.02082490473499,2.61444111163232,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-I06_NODE_43,2,VIRSorter_AG-900-I06_NODE_43,5,5,1,,2.84304417346922,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-N03_NODE_15,2,VIRSorter_AG-900-N03_NODE_15,32,32,1,,gene_1-gene_29:8.46666794283492,,,,gene_1-gene_23:5.23915910163339,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-N04_NODE_7,2,VIRSorter_AG-900-N04_NODE_7-gene_1-gene_20,20,39,,,gene_1-gene_12:6.88795294018389,gene_2-gene_20:3.47951583060968,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-900-O03_NODE_63,2,VIRSorter_AG-900-O03_NODE_63,3,3,,,,2.51181810750690,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-900-O17_NODE_8,2,VIRSorter_AG-900-O17_NODE_8-gene_20-gene_73,54,76,4,,gene_20-gene_73:36.85051392444823,gene_20-gene_53:5.82607481140854,,,gene_52-gene_72:5.90563564003800,category 2 (somewhat sure),Prophages
+VIRSorter_AG-900-P23_NODE_84,2,VIRSorter_AG-900-P23_NODE_84,3,3,,,,2.47279372264336,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-C06_NODE_37,2,VIRSorter_AG-901-C06_NODE_37,18,18,1,,gene_1-gene_14:4.60157268388909,,,,gene_2-gene_16:2.09155314871795,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-C06_NODE_67,2,VIRSorter_AG-901-C06_NODE_67,9,9,2,,3.64323884038355,,4.19223503262022,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-C06_NODE_74,2,VIRSorter_AG-901-C06_NODE_74,6,6,,,3.35650705812624,2.07451472899095,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-E20_NODE_34,2,VIRSorter_AG-901-E20_NODE_34,7,7,,,2.42826506874033,2.55828824551752,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-G02_NODE_1,1,VIRSorter_AG-901-G02_NODE_1-gene_40-gene_139,100,221,7,gene_40-gene_139:6.70462481428752,gene_40-gene_139:6.70462481428752,,gene_40-gene_139:6.70462481428752,gene_40-gene_139:6.70462481428752,gene_40-gene_139:6.70462481428752,category 1 (sure),Prophages
+VIRSorter_AG-901-I05_NODE_15,2,VIRSorter_AG-901-I05_NODE_15,22,22,1,,3.23029738048591,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-J11_NODE_18,2,VIRSorter_AG-901-J11_NODE_18-gene_1-gene_14,14,23,1,,gene_1-gene_14:3.70388362023979,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-901-J20_NODE_8,2,VIRSorter_AG-901-J20_NODE_8-gene_10-gene_20,11,69,1,,gene_10-gene_20:2.18826153060586,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-901-M14_NODE_9,2,VIRSorter_AG-901-M14_NODE_9-gene_1-gene_12,12,23,,,gene_1-gene_12:7.62843659757372,gene_2-gene_12:6.15542440009671,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-901-N03_NODE_11,2,VIRSorter_AG-901-N03_NODE_11,12,12,,gene_3-gene_12:2.44312309536286,,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-901-N23_NODE_4,2,VIRSorter_AG-901-N23_NODE_4-gene_31-gene_60,30,60,3,,gene_31-gene_60:19.18233316774156,,,,gene_32-gene_60:3.14234329322217,category 2 (somewhat sure),Prophages
+VIRSorter_AG-901-P19_NODE_24,2,VIRSorter_AG-901-P19_NODE_24,5,5,,,4.30754218542703,2.13547552166410,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-903-I18_NODE_24,2,VIRSorter_AG-903-I18_NODE_24,5,5,,,3.80848292348666,2.13132548597494,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-903-J16_NODE_16,2,VIRSorter_AG-903-J16_NODE_16,4,4,,,,2.06888128940782,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-903-K03_NODE_43,2,VIRSorter_AG-903-K03_NODE_43,3,3,,,2.11669387278963,2.22038702813990,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-903-O05_NODE_21,2,VIRSorter_AG-903-O05_NODE_21,13,13,,,6.91828640035187,gene_4-gene_13:3.73255202761734,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-903-O13_NODE_3,2,VIRSorter_AG-903-O13_NODE_3,12,12,,,7.26682327621194,5.82711947129096,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-903-P21_NODE_33,2,VIRSorter_AG-903-P21_NODE_33,5,5,,,4.51978854261585,3.68024949260845,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-A08_NODE_7,2,VIRSorter_AG-904-A08_NODE_7-gene_18-gene_57,40,76,,,gene_18-gene_57:10.81107314026737,gene_41-gene_51:2.62701267876718,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-904-B06_NODE_30,2,VIRSorter_AG-904-B06_NODE_30,9,9,,,2.53835835731869,2.59452740117140,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-B09_NODE_24,2,VIRSorter_AG-904-B09_NODE_24,7,7,,,3.14150498841852,2.24255685241816,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-D02_NODE_36,2,VIRSorter_AG-904-D02_NODE_36,6,6,,,4.93455397296114,2.94899240872752,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-D14_NODE_25,2,VIRSorter_AG-904-D14_NODE_25,10,10,,,6.42336915826265,3.44934306935321,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-D14_NODE_42,2,VIRSorter_AG-904-D14_NODE_42,4,4,,,3.27084895809850,3.03647009703511,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-F09_NODE_26,2,VIRSorter_AG-904-F09_NODE_26,3,3,,,,2.43156163058090,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-G11_NODE_7,2,VIRSorter_AG-904-G11_NODE_7-gene_14-gene_37,24,37,2,,gene_14-gene_37:11.84279635705618,gene_17-gene_37:8.51927692754016,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-904-G11_NODE_8,2,VIRSorter_AG-904-G11_NODE_8-gene_1-gene_21,21,33,1,,gene_1-gene_21:11.89010688539495,gene_8-gene_21:2.07230828149287,gene_7-gene_18:4.30320255017153,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-904-J16_NODE_19,2,VIRSorter_AG-904-J16_NODE_19,9,9,,,6.93538301243878,2.88950281829579,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-904-O09_NODE_5,1,VIRSorter_AG-904-O09_NODE_5,7,7,2,,2.60670132939755,3.07532885681184,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-904-O13_NODE_5,2,VIRSorter_AG-904-O13_NODE_5-gene_59-gene_110,52,113,4,,gene_59-gene_110:33.89518902975326,gene_59-gene_86:6.83161882443455,,,gene_87-gene_109:4.27394450096992,category 2 (somewhat sure),Prophages
+VIRSorter_AG-904-O17_NODE_5,2,VIRSorter_AG-904-O17_NODE_5-gene_8-gene_48,41,71,3,,gene_8-gene_48:20.35119136875571,gene_23-gene_48:10.66158330207010,,,gene_8-gene_22:2.47940421824548,category 2 (somewhat sure),Prophages
+VIRSorter_AG-905-E11_NODE_12,2,VIRSorter_AG-905-E11_NODE_12,40,40,4,,gene_4-gene_40:26.59058116534990,gene_25-gene_39:4.47411535130977,gene_6-gene_37:6.19658538571960,,gene_5-gene_24:6.42312636759589,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-905-E11_NODE_21,2,VIRSorter_AG-905-E11_NODE_21-gene_6-gene_17,12,17,,,gene_6-gene_17:7.94188004253220,gene_8-gene_17:5.37426660293979,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-905-F19_NODE_33,2,VIRSorter_AG-905-F19_NODE_33,5,5,,,3.94987852449580,3.73914627089799,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-905-G02_NODE_17,2,VIRSorter_AG-905-G02_NODE_17,10,10,,2.02999531070632,2.87459277991430,2.11735038641526,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-905-G05_NODE_11,2,VIRSorter_AG-905-G05_NODE_11-gene_12-gene_21,10,32,,,,gene_12-gene_21:2.10714746109684,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-905-G05_NODE_21,2,VIRSorter_AG-905-G05_NODE_21-gene_7-gene_18,12,18,1,,gene_7-gene_18:4.74800079537500,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-905-J21_NODE_45,2,VIRSorter_AG-905-J21_NODE_45,3,3,,,2.08991151751064,2.12528609169932,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-905-M18_NODE_22,2,VIRSorter_AG-905-M18_NODE_22,11,11,3,,7.15444963552857,gene_2-gene_11:4.83540237461109,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-905-M18_NODE_10,2,VIRSorter_AG-905-M18_NODE_10-gene_1-gene_16,16,35,1,,gene_1-gene_16:8.55515963298615,,gene_3-gene_13:3.35833912354088,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-905-M18_NODE_12,2,VIRSorter_AG-905-M18_NODE_12-gene_18-gene_35,18,35,,,gene_18-gene_35:8.08580373181625,gene_21-gene_33:4.73067927107466,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-905-P09_NODE_23,2,VIRSorter_AG-905-P09_NODE_23,10,10,,,5.59447947908997,2.14628880400110,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-A19_NODE_7,2,VIRSorter_AG-907-A19_NODE_7,4,4,,,3.55210496222428,2.51355572020125,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-B06_NODE_57,2,VIRSorter_AG-907-B06_NODE_57,3,3,,,,2.26219615397446,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-C04_NODE_1,2,VIRSorter_AG-907-C04_NODE_1-gene_99-gene_234,136,362,,gene_99-gene_198:5.40981790178312,gene_136-gene_234:5.58076256194374,,gene_99-gene_198:5.40981790178312,gene_99-gene_198:5.40981790178312,gene_99-gene_198:5.40981790178312,category 2 (somewhat sure),Prophages
+VIRSorter_AG-907-C16_NODE_11,2,VIRSorter_AG-907-C16_NODE_11,70,70,4,,gene_2-gene_70:41.14985728802668,gene_42-gene_70:10.98156881065762,gene_14-gene_44:5.90156771806433,,gene_3-gene_41:8.57232784733012,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-C19_NODE_2,1,VIRSorter_AG-907-C19_NODE_2,85,85,1,,30.09400140428172,16.08219114025911,,gene_24-gene_79:2.89706294206831,,category 1 (sure),Complete phage contigs
+VIRSorter_AG-907-E06_NODE_13,2,VIRSorter_AG-907-E06_NODE_13,21,21,,,gene_1-gene_17:2.85019008702002,gene_6-gene_16:2.29432828040433,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-E08_NODE_3,2,VIRSorter_AG-907-E08_NODE_3,12,12,,,,3.03597068569993,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-I10_NODE_4,2,VIRSorter_AG-907-I10_NODE_4,40,40,1,,23.38909526256149,gene_1-gene_36:11.76150174897768,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-K20_NODE_37,2,VIRSorter_AG-907-K20_NODE_37,5,5,1,,2.37240579276727,,2.06752623532285,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-907-P16_NODE_21,2,VIRSorter_AG-907-P16_NODE_21,10,10,,,5.60234330000108,2.17624913237133,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-908-B21_NODE_3,2,VIRSorter_AG-908-B21_NODE_3-gene_20-gene_64,45,75,4,,gene_20-gene_64:28.61136893623548,gene_26-gene_64:14.28511466023627,gene_23-gene_35:2.96467973002828,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-908-F15_NODE_15,2,VIRSorter_AG-908-F15_NODE_15,33,33,,,16.39650745239882,15.84473643266428,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-908-F15_NODE_26,2,VIRSorter_AG-908-F15_NODE_26,28,28,,,13.73523439296588,gene_14-gene_28:6.05472621852428,gene_1-gene_27:4.97046272652257,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-908-O22_NODE_13,2,VIRSorter_AG-908-O22_NODE_13,40,40,1,,gene_3-gene_39:7.44099751269139,,gene_17-gene_38:3.91322182573127,,gene_17-gene_38:5.25137341511242,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-909-I03_NODE_14,2,VIRSorter_AG-909-I03_NODE_14,8,8,1,,3.08035994082530,,,,2.17784152324235,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-909-L17_NODE_2,2,VIRSorter_AG-909-L17_NODE_2,12,12,,,,gene_2-gene_12:3.54465723955968,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-909-P11_NODE_13,2,VIRSorter_AG-909-P11_NODE_13-gene_10-gene_20,11,20,,,gene_10-gene_20:5.25961693890978,gene_10-gene_19:2.06253809919674,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-910-A13_NODE_25,2,VIRSorter_AG-910-A13_NODE_25,8,8,,,4.66822822622694,3.37073208342417,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-A14_NODE_12,2,VIRSorter_AG-910-A14_NODE_12-gene_6-gene_19,14,19,,,gene_6-gene_19:5.77616055727927,gene_10-gene_19:2.43972903863196,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-910-D20_NODE_40,2,VIRSorter_AG-910-D20_NODE_40,3,3,,,2.49709610402267,2.19761205594686,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-F10_NODE_11,2,VIRSorter_AG-910-F10_NODE_11-gene_1-gene_17,17,25,,,gene_1-gene_17:9.82694139259108,gene_6-gene_17:4.53123947533007,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-910-J20_NODE_25,2,VIRSorter_AG-910-J20_NODE_25,12,12,1,,8.75516806569491,,3.52131516734800,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-J20_NODE_38,2,VIRSorter_AG-910-J20_NODE_38,6,6,,,4.76665965803928,2.57532665680856,2.89619627904404,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-K03_NODE_11,2,VIRSorter_AG-910-K03_NODE_11,46,46,,,30.35687194460408,gene_1-gene_41:19.35461522661596,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-K03_NODE_18,2,VIRSorter_AG-910-K03_NODE_18,20,20,,,12.61690270342505,3.70684854692118,gene_7-gene_20:4.08334974954872,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-K21_NODE_13,2,VIRSorter_AG-910-K21_NODE_13,10,10,,,4.87470337227058,2.28957804027867,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-M05_NODE_20,2,VIRSorter_AG-910-M05_NODE_20,6,6,,,,2.16122974444695,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-M07_NODE_24,2,VIRSorter_AG-910-M07_NODE_24,6,6,,,4.91603909871204,2.79833113432917,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-M08_NODE_22,2,VIRSorter_AG-910-M08_NODE_22,7,7,,,4.50012971315563,2.35077597909216,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-N11_NODE_16,2,VIRSorter_AG-910-N11_NODE_16,17,17,1,,4.98026784695381,,,,gene_7-gene_17:2.83410802494242,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-910-N21_NODE_5,2,VIRSorter_AG-910-N21_NODE_5-gene_1-gene_16,16,77,,,gene_1-gene_16:3.27447068689370,gene_1-gene_16:3.28748556142982,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-910-P04_NODE_17,2,VIRSorter_AG-910-P04_NODE_17-gene_1-gene_19,19,30,1,,gene_1-gene_19:2.28400776072187,,,,gene_3-gene_19:2.25989992916427,category 2 (somewhat sure),Prophages
+VIRSorter_AG-911-A11_NODE_93,2,VIRSorter_AG-911-A11_NODE_93,9,9,1,,3.64753868748087,,2.07929796534391,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-A11_NODE_9,2,VIRSorter_AG-911-A11_NODE_9-gene_40-gene_51,12,51,2,,gene_40-gene_51:3.76404880456125,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-911-C05_NODE_33,2,VIRSorter_AG-911-C05_NODE_33,10,10,,,3.14241991527621,2.55559937005895,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-F23_NODE_3,2,VIRSorter_AG-911-F23_NODE_3-gene_23-gene_75,53,98,4,,gene_23-gene_75:31.66278238357614,gene_41-gene_75:6.06935432090152,gene_24-gene_75:3.68201317433540,,gene_24-gene_46:2.86546514712901,category 2 (somewhat sure),Prophages
+VIRSorter_AG-911-G23_NODE_25,2,VIRSorter_AG-911-G23_NODE_25,6,6,,,,2.08295919001525,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-I20_NODE_17,2,VIRSorter_AG-911-I20_NODE_17,7,7,,,2.41490671635849,2.24521010805195,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-J17_NODE_51,2,VIRSorter_AG-911-J17_NODE_51,9,9,,,4.09697101984549,2.10888296404018,2.07929796534391,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-K09_NODE_31,2,VIRSorter_AG-911-K09_NODE_31,7,7,,,,2.47441323961282,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-N11_NODE_41,2,VIRSorter_AG-911-N11_NODE_41,5,5,1,,2.13694171425914,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-911-O08_NODE_3,2,VIRSorter_AG-911-O08_NODE_3-gene_17-gene_73,57,105,4,,gene_17-gene_73:35.28960697244216,gene_17-gene_48:7.69132237360006,,,gene_49-gene_73:4.23852885371109,category 2 (somewhat sure),Prophages
+VIRSorter_AG-912-B08_NODE_29,2,VIRSorter_AG-912-B08_NODE_29,5,5,,,,2.69563289016010,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-B21_NODE_41,2,VIRSorter_AG-912-B21_NODE_41,3,3,,,2.60000231993380,2.28625705827978,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-C06_NODE_11,2,VIRSorter_AG-912-C06_NODE_11-gene_1-gene_26,26,45,1,,gene_1-gene_26:3.31010354312964,,,,gene_3-gene_20:2.87048360648992,category 2 (somewhat sure),Prophages
+VIRSorter_AG-912-C13_NODE_8,2,VIRSorter_AG-912-C13_NODE_8,6,6,,,,2.01764588760189,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-D13_NODE_1,2,VIRSorter_AG-912-D13_NODE_1-gene_1-gene_34,34,127,,,gene_1-gene_34:11.32957701386720,gene_9-gene_19:3.03224482730907,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-912-D17_NODE_13,2,VIRSorter_AG-912-D17_NODE_13-gene_1-gene_21,21,29,1,,gene_1-gene_21:14.75337240845299,gene_6-gene_15:3.16322163410477,gene_1-gene_17:3.67787707630540,,gene_1-gene_21:2.08099759079834,category 2 (somewhat sure),Prophages
+VIRSorter_AG-912-O18_NODE_10,2,VIRSorter_AG-912-O18_NODE_10,30,30,,,17.77135795070444,7.17030049563986,gene_10-gene_30:8.15811081075446,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-O18_NODE_9,2,VIRSorter_AG-912-O18_NODE_9,17,17,,,9.85351379323744,5.66656303566345,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-O23_NODE_20,2,VIRSorter_AG-912-O23_NODE_20,6,6,,,,2.20116333037043,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-P04_NODE_10,2,VIRSorter_AG-912-P04_NODE_10,4,4,,,,2.01189935033095,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-912-P07_NODE_27,2,VIRSorter_AG-912-P07_NODE_27,6,6,,,3.34946919593730,2.06363972405608,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-913-A06_NODE_1,2,VIRSorter_AG-913-A06_NODE_1-gene_64-gene_119,56,149,4,,gene_64-gene_119:36.92357897888742,gene_84-gene_119:5.28693343813054,gene_67-gene_117:5.13214027875082,,gene_65-gene_85:5.18967806906112,category 2 (somewhat sure),Prophages
+VIRSorter_AG-913-D15_NODE_1,2,VIRSorter_AG-913-D15_NODE_1,45,45,2,,2.13119257056403,gene_6-gene_42:2.47029011667601,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-913-E13_NODE_1,2,VIRSorter_AG-913-E13_NODE_1,66,66,1,,6.75046873181389,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-913-E13_NODE_2,2,VIRSorter_AG-913-E13_NODE_2,44,44,4,,3.84648717413664,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-913-J16_NODE_6,2,VIRSorter_AG-913-J16_NODE_6-gene_21-gene_32,12,54,1,,gene_21-gene_32:2.82540286965030,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-913-O17_NODE_4,2,VIRSorter_AG-913-O17_NODE_4,10,10,,,,3.36203893345367,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-913-P05_NODE_5,2,VIRSorter_AG-913-P05_NODE_5-gene_29-gene_90,62,90,1,,gene_29-gene_90:3.63917707819376,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-A07_NODE_1,2,VIRSorter_AG-914-A07_NODE_1-gene_99-gene_129,31,244,2,,gene_99-gene_129:21.02038952484602,,gene_100-gene_115:4.67021728201885,,gene_100-gene_129:3.48925298516431,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-B08_NODE_7,2,VIRSorter_AG-914-B08_NODE_7-gene_1-gene_19,19,25,1,,gene_1-gene_19:3.28997175563427,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-C05_NODE_27,2,VIRSorter_AG-914-C05_NODE_27,6,6,,,3.57507836364618,2.14886589030939,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-D05_NODE_22,2,VIRSorter_AG-914-D05_NODE_22,11,11,,,gene_1-gene_10:2.04569859207986,gene_2-gene_11:2.14514025599229,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-E13_NODE_2,2,VIRSorter_AG-914-E13_NODE_2,10,10,3,,2.26928275145632,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-F14_NODE_5,2,VIRSorter_AG-914-F14_NODE_5-gene_62-gene_106,45,120,4,,gene_62-gene_106:30.15172980363269,gene_62-gene_101:13.78448707376318,gene_93-gene_105:3.88911763344815,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-J03_NODE_2,2,VIRSorter_AG-914-J03_NODE_2-gene_29-gene_65,37,118,1,,gene_29-gene_65:7.63304227013620,,,,gene_44-gene_65:3.54809129839434,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-J03_NODE_7,2,VIRSorter_AG-914-J03_NODE_7-gene_14-gene_32,19,32,1,,gene_14-gene_32:4.26579528694849,,,,gene_14-gene_31:3.02072073339471,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-J03_NODE_8,2,VIRSorter_AG-914-J03_NODE_8-gene_14-gene_32,19,32,2,,gene_14-gene_32:4.26579528694849,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-914-J21_NODE_8,2,VIRSorter_AG-914-J21_NODE_8,12,12,,,3.22477098357251,gene_2-gene_11:2.10770148795414,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-N08_NODE_22,2,VIRSorter_AG-914-N08_NODE_22,9,9,,,5.80819776243589,2.48804625184517,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-N14_NODE_28,2,VIRSorter_AG-914-N14_NODE_28,4,4,,,2.32430199938334,3.37181348619067,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-O16_NODE_26,2,VIRSorter_AG-914-O16_NODE_26,5,5,,,4.67848390612511,3.83415943297695,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-O23_NODE_59,2,VIRSorter_AG-914-O23_NODE_59,11,11,,,3.44497213765445,gene_2-gene_11:2.25242313328029,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-914-O23_NODE_36,2,VIRSorter_AG-914-O23_NODE_36-gene_1-gene_18,18,27,,,gene_1-gene_18:6.90907667220135,gene_2-gene_12:2.14620425814598,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-915-E03_NODE_26,2,VIRSorter_AG-915-E03_NODE_26,14,14,1,,4.47405068495079,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-915-I19_NODE_8,2,VIRSorter_AG-915-I19_NODE_8,5,5,,,2.11666987529657,2.36140441073316,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-915-J17_NODE_1,2,VIRSorter_AG-915-J17_NODE_1,52,52,3,,4.56519904942072,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-915-L05_NODE_7,2,VIRSorter_AG-915-L05_NODE_7,37,37,,,24.82230652331976,gene_4-gene_37:19.30324452237847,gene_1-gene_12:5.65467921149845,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-915-M05_NODE_13,2,VIRSorter_AG-915-M05_NODE_13,10,10,,,,2.84500847952924,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-915-N08_NODE_1,2,VIRSorter_AG-915-N08_NODE_1,38,38,1,,4.39326260797245,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-915-O22_NODE_18,2,VIRSorter_AG-915-O22_NODE_18-gene_1-gene_19,19,26,1,,gene_1-gene_19:2.65921903988060,,,,gene_3-gene_19:2.62792173533360,category 2 (somewhat sure),Prophages
+VIRSorter_AG-916-B03_NODE_6,2,VIRSorter_AG-916-B03_NODE_6,35,35,3,,gene_1-gene_29:19.17800715418937,,gene_2-gene_14:2.54673304571868,,gene_2-gene_29:3.69001851437641,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-B16_NODE_5,2,VIRSorter_AG-916-B16_NODE_5,87,87,1,,gene_10-gene_85:12.41458212195085,,,,gene_15-gene_84:7.96994922679699,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-B20_NODE_17,2,VIRSorter_AG-916-B20_NODE_17,11,11,,,,gene_2-gene_11:2.11627550643790,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-C06_NODE_75,2,VIRSorter_AG-916-C06_NODE_75,7,7,,,4.10616990681075,2.78142934760948,3.75325529027616,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-D05_NODE_14,2,VIRSorter_AG-916-D05_NODE_14,13,13,,,gene_1-gene_12:8.46324112408586,gene_2-gene_12:3.96139184045974,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-D05_NODE_18,2,VIRSorter_AG-916-D05_NODE_18,10,10,,,7.88603427007155,5.88679558944838,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-D05_NODE_8,2,VIRSorter_AG-916-D05_NODE_8,40,40,,,28.84865540379599,18.78669780327351,gene_27-gene_40:4.46943587285070,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-D10_NODE_5,2,VIRSorter_AG-916-D10_NODE_5-gene_12-gene_34,23,34,1,,gene_12-gene_34:3.22250382036857,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-916-D16_NODE_13,2,VIRSorter_AG-916-D16_NODE_13,25,25,3,,16.92885769432567,gene_2-gene_25:4.86280040691082,gene_1-gene_11:2.50663129877452,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-D19_NODE_35,2,VIRSorter_AG-916-D19_NODE_35,10,10,,,,3.14265838247889,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-M19_NODE_43,2,VIRSorter_AG-916-M19_NODE_43,7,7,,,,8.33127806654431,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-M19_NODE_47,2,VIRSorter_AG-916-M19_NODE_47,4,4,,,,6.11012303278905,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-916-N15_NODE_6,2,VIRSorter_AG-916-N15_NODE_6-gene_75-gene_86,12,89,,,gene_77-gene_86:3.82624154656426,gene_75-gene_86:2.30181906470070,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-B05_NODE_8,2,VIRSorter_AG-917-B05_NODE_8,43,43,4,,gene_1-gene_41:22.65949058515594,gene_4-gene_19:5.34028679779675,,,gene_20-gene_40:3.60628967605810,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-917-B07_NODE_3,2,VIRSorter_AG-917-B07_NODE_3-gene_49-gene_158,110,162,,gene_49-gene_148:2.17655205425720,gene_79-gene_158:5.26738700086944,,gene_49-gene_148:2.17655205425720,gene_49-gene_148:2.17655205425720,gene_85-gene_116:2.19116169415018,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-D03_NODE_1,2,VIRSorter_AG-917-D03_NODE_1-gene_142-gene_191,50,295,4,,gene_142-gene_191:34.53473418235708,gene_153-gene_188:13.25096306157237,gene_145-gene_182:3.99473146008805,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-D14_NODE_9,2,VIRSorter_AG-917-D14_NODE_9-gene_43-gene_62,20,62,1,,gene_43-gene_62:12.60048707885543,gene_43-gene_53:2.90889487699895,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-D23_NODE_3,1,VIRSorter_AG-917-D23_NODE_3-gene_99-gene_198,100,207,4,gene_99-gene_198:19.32346583746856,gene_147-gene_198:35.47925646625325,gene_147-gene_177:9.20639332868779,gene_99-gene_198:19.32346583746856,gene_99-gene_198:19.32346583746856,gene_99-gene_198:19.32346583746856,category 1 (sure),Prophages
+VIRSorter_AG-917-F11_NODE_1,2,VIRSorter_AG-917-F11_NODE_1-gene_42-gene_146,105,169,4,gene_47-gene_146:2.84811002537690,gene_42-gene_93:34.01936753970369,gene_63-gene_90:6.46928118735296,gene_43-gene_93:3.43265240510197,gene_44-gene_129:3.04002192437606,gene_43-gene_62:3.42681109583149,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-F14_NODE_9,2,VIRSorter_AG-917-F14_NODE_9-gene_23-gene_53,31,61,,,gene_23-gene_53:8.49284053975160,gene_44-gene_53:2.26788380351242,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-F18_NODE_1,2,VIRSorter_AG-917-F18_NODE_1-gene_266-gene_313,48,350,4,,gene_266-gene_313:34.57148282184959,gene_273-gene_313:20.69072465299106,gene_269-gene_307:2.80617358483660,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-G14_NODE_45,2,VIRSorter_AG-917-G14_NODE_45,5,5,,,2.39122764825468,2.50152999857189,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-917-I20_NODE_20,2,VIRSorter_AG-917-I20_NODE_20,13,13,,,8.52947687813654,2.97374708318142,gene_1-gene_12:4.46679627597410,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-917-I20_NODE_7,2,VIRSorter_AG-917-I20_NODE_7-gene_18-gene_28,11,28,1,,gene_18-gene_28:5.78464991131655,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-L15_NODE_28,2,VIRSorter_AG-917-L15_NODE_28,5,5,,,2.91140671576571,2.44025953095763,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-917-L17_NODE_2,2,VIRSorter_AG-917-L17_NODE_2,22,22,,,,gene_2-gene_22:2.05668365355842,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-917-M09_NODE_7,2,VIRSorter_AG-917-M09_NODE_7-gene_1-gene_44,44,71,1,,gene_1-gene_44:2.80422768982056,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-O05_NODE_27,2,VIRSorter_AG-917-O05_NODE_27,17,17,,,gene_2-gene_17:6.22988835892573,gene_2-gene_12:3.78987303924838,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-917-O11_NODE_2,2,VIRSorter_AG-917-O11_NODE_2-gene_39-gene_138,100,144,,gene_39-gene_138:6.03882556658322,gene_54-gene_115:7.76158575189332,,gene_39-gene_138:6.03882556658322,gene_39-gene_138:6.03882556658322,gene_39-gene_138:6.03882556658322,category 2 (somewhat sure),Prophages
+VIRSorter_AG-917-O13_NODE_22,2,VIRSorter_AG-917-O13_NODE_22,18,18,1,,gene_2-gene_18:11.27086172449865,,gene_5-gene_18:5.51170503556556,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-918-B08_NODE_6,2,VIRSorter_AG-918-B08_NODE_6-gene_29-gene_74,46,79,4,,gene_29-gene_74:32.61518300272321,gene_29-gene_67:11.16004216311867,gene_35-gene_71:4.26187795372788,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-918-D04_NODE_8,2,VIRSorter_AG-918-D04_NODE_8,15,15,3,,8.84957868570955,gene_5-gene_15:6.13709922425798,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-918-D16_NODE_1,2,VIRSorter_AG-918-D16_NODE_1-gene_84-gene_112,29,112,3,,gene_84-gene_112:19.85201795675877,gene_85-gene_112:6.40532017926151,gene_95-gene_105:2.18117685412267,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-918-E04_NODE_22,2,VIRSorter_AG-918-E04_NODE_22,11,11,,,4.62688359997780,gene_1-gene_10:2.31809149540342,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-918-E04_NODE_33,2,VIRSorter_AG-918-E04_NODE_33,5,5,1,,2.34233835642855,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-918-M15_NODE_24,2,VIRSorter_AG-918-M15_NODE_24,4,4,,,3.28535417357049,2.86564223347487,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-C08_NODE_38,2,VIRSorter_AG-919-C08_NODE_38,9,9,,,,2.18080258516839,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-D18_NODE_7,2,VIRSorter_AG-919-D18_NODE_7,74,74,,,47.72139354654048,gene_17-gene_74:19.71073706913252,gene_6-gene_18:4.33627566479037,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-E03_NODE_13,2,VIRSorter_AG-919-E03_NODE_13,5,5,1,,2.93410012385613,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-F18_NODE_10,2,VIRSorter_AG-919-F18_NODE_10,30,30,3,,gene_2-gene_30:18.54705651477473,gene_2-gene_30:6.50287775774600,gene_4-gene_17:2.40061375231789,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-F22_NODE_16,2,VIRSorter_AG-919-F22_NODE_16,9,9,,,4.49992566529735,2.66895901182010,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-G14_NODE_11,2,VIRSorter_AG-919-G14_NODE_11,44,44,4,,23.02245807090203,gene_1-gene_43:9.86747367836559,,3.15156040676860,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-N05_NODE_10,2,VIRSorter_AG-919-N05_NODE_10,6,6,,,,2.46747285270945,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-N05_NODE_5,2,VIRSorter_AG-919-N05_NODE_5,10,10,,,3.08583133554427,2.00253889149195,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-N16_NODE_28,2,VIRSorter_AG-919-N16_NODE_28,15,15,1,,2.69242367729670,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-N22_NODE_13,2,VIRSorter_AG-919-N22_NODE_13,49,49,,,gene_5-gene_49:16.70075485737860,gene_7-gene_37:10.88688439015869,,gene_7-gene_44:2.69740108796559,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-N22_NODE_28,2,VIRSorter_AG-919-N22_NODE_28,25,25,4,,11.76763880495460,gene_2-gene_17:4.12010137255638,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-N22_NODE_49,2,VIRSorter_AG-919-N22_NODE_49,7,7,,,3.89232975973095,3.83186075430628,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-919-P14_NODE_43,2,VIRSorter_AG-919-P14_NODE_43,6,6,,,4.54300055340909,4.18737807739172,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-C11_NODE_37,2,VIRSorter_AG-920-C11_NODE_37,6,6,,,,2.03644973453211,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-G14_NODE_6,2,VIRSorter_AG-920-G14_NODE_6,23,23,2,,13.04598737516140,gene_5-gene_19:6.31698761393095,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-I14_NODE_12,2,VIRSorter_AG-920-I14_NODE_12,20,20,,,gene_4-gene_20:7.60584701600503,gene_4-gene_19:4.25006952438939,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-K18_NODE_46,2,VIRSorter_AG-920-K18_NODE_46,5,5,,,2.83569792819283,2.56532341444605,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-M23_NODE_2,2,VIRSorter_AG-920-M23_NODE_2,2,2,,,,2.29225607135648,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-O10_NODE_21,2,VIRSorter_AG-920-O10_NODE_21,7,7,,,2.93057504982901,2.30514155043102,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-O19_NODE_16,2,VIRSorter_AG-920-O19_NODE_16-gene_2-gene_32,31,40,1,,gene_7-gene_32:11.97791357404274,gene_14-gene_28:2.13528717843798,,,gene_2-gene_20:2.11666372582854,category 2 (somewhat sure),Prophages
+VIRSorter_AG-920-O19_NODE_41,2,VIRSorter_AG-920-O19_NODE_41-gene_8-gene_22,15,22,1,,gene_8-gene_22:4.89347446050051,,,,gene_8-gene_22:2.83642891519642,category 2 (somewhat sure),Prophages
+VIRSorter_AG-920-O22_NODE_2,2,VIRSorter_AG-920-O22_NODE_2,31,31,,,,gene_3-gene_28:2.81526042523526,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-920-P11_NODE_5,2,VIRSorter_AG-920-P11_NODE_5,8,8,,,,2.69303041959737,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-925-A11_NODE_1,2,VIRSorter_AG-925-A11_NODE_1,70,70,1,,4.61996811695812,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AG-926-J13_NODE_13,2,VIRSorter_AG-926-J13_NODE_13-gene_6-gene_15,10,15,1,,gene_6-gene_15:2.56695584161144,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AG-926-J13_NODE_2,2,VIRSorter_AG-926-J13_NODE_2-gene_5-gene_18,14,18,,,gene_8-gene_18:2.62488013620456,gene_5-gene_16:2.09498297068133,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-287-B23_NODE_1,2,VIRSorter_AH-287-B23_NODE_1-gene_70-gene_127,58,130,1,,gene_70-gene_127:2.53152197883274,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-287-C09_NODE_33,2,VIRSorter_AH-287-C09_NODE_33,5,5,,,2.61047579771524,2.38243533268298,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-C15_NODE_1,2,VIRSorter_AH-287-C15_NODE_1,89,89,1,,48.42978499631838,gene_1-gene_88:24.74603547146431,gene_17-gene_54:8.83980573265673,gene_7-gene_89:3.42539282476736,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-E02_NODE_2,2,VIRSorter_AH-287-E02_NODE_2,25,25,3,,,gene_5-gene_25:5.91122936633384,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-E04_NODE_42,2,VIRSorter_AH-287-E04_NODE_42,7,7,,,2.48695705365257,2.57447890406471,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-F03_NODE_9,2,VIRSorter_AH-287-F03_NODE_9-gene_4-gene_14,11,31,,,,gene_4-gene_14:2.78082393343665,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-287-G02_NODE_15,1,VIRSorter_AH-287-G02_NODE_15,26,26,1,,10.51762719819394,5.61650794936731,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AH-287-G02_NODE_1,2,VIRSorter_AH-287-G02_NODE_1,63,63,,,27.60696868587473,6.70308027960067,gene_2-gene_50:5.45252460049060,2.93360436585432,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-G02_NODE_12,2,VIRSorter_AH-287-G02_NODE_12,18,18,,,7.14070038323265,gene_1-gene_16:2.75409589684819,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-G02_NODE_3,2,VIRSorter_AH-287-G02_NODE_3,40,40,,,16.84654698352756,12.90586578452775,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-G02_NODE_33,2,VIRSorter_AH-287-G02_NODE_33,18,18,,,5.55591700423614,gene_4-gene_16:2.42787715909501,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-G02_NODE_36,2,VIRSorter_AH-287-G02_NODE_36,10,10,,,4.88550716500444,2.75775226804843,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-G02_NODE_92,2,VIRSorter_AH-287-G02_NODE_92,6,6,1,,2.93130429900266,,4.25963731050576,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-I08_NODE_13,2,VIRSorter_AH-287-I08_NODE_13,24,24,,,gene_1-gene_21:3.16004406718785,gene_7-gene_21:2.11613240885720,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-I14_NODE_31,2,VIRSorter_AH-287-I14_NODE_31,6,6,,,4.13970471120148,2.90658357534440,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-J11_NODE_7,2,VIRSorter_AH-287-J11_NODE_7,4,4,,,,2.09151498112135,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-J11_NODE_8,2,VIRSorter_AH-287-J11_NODE_8,11,11,,,,2.76117934721974,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-K07_NODE_22,2,VIRSorter_AH-287-K07_NODE_22,6,6,,,2.24065955487994,2.12745866042725,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-K11_NODE_6,1,VIRSorter_AH-287-K11_NODE_6,8,8,1,,,2.92604260240509,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AH-287-K15_NODE_13,2,VIRSorter_AH-287-K15_NODE_13,20,20,1,,gene_1-gene_18:11.71585607912999,gene_4-gene_20:4.20727845267412,gene_2-gene_14:3.27249622664264,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-K15_NODE_2,1,VIRSorter_AH-287-K15_NODE_2-gene_29-gene_47,19,47,1,,gene_29-gene_47:11.41754847417430,gene_29-gene_47:4.34062515319495,,,,category 1 (sure),Prophages
+VIRSorter_AH-287-M15_NODE_21,2,VIRSorter_AH-287-M15_NODE_21,6,6,,,,2.28085851038375,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-M21_NODE_1,2,VIRSorter_AH-287-M21_NODE_1,85,85,1,,10.88104740491617,gene_3-gene_83:2.49038796636745,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-N09_NODE_2,2,VIRSorter_AH-287-N09_NODE_2-gene_17-gene_32,16,44,,,,gene_17-gene_32:2.03274372222313,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-287-O16_NODE_32,1,VIRSorter_AH-287-O16_NODE_32,6,6,2,,2.82169098113614,3.04834493149067,,,,category 1 (sure),Complete phage contigs
+VIRSorter_AH-287-O20_NODE_12,1,VIRSorter_AH-287-O20_NODE_12,35,35,1,,21.38662724633285,12.19148699026307,gene_5-gene_35:2.89832528806506,,,category 1 (sure),Complete phage contigs
+VIRSorter_AH-287-O20_NODE_14,2,VIRSorter_AH-287-O20_NODE_14,17,17,,,10.06777990402064,5.72314736006401,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-P11_NODE_25,2,VIRSorter_AH-287-P11_NODE_25,3,3,,,,2.78313738570083,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-287-P11_NODE_40,2,VIRSorter_AH-287-P11_NODE_40,5,5,,,,2.27400432157964,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-A23_NODE_21,1,VIRSorter_AH-321-A23_NODE_21,11,11,1,,4.79390731339813,4.25126306728910,gene_1-gene_10:2.30937761663574,,,category 1 (sure),Complete phage contigs
+VIRSorter_AH-321-A23_NODE_4,2,VIRSorter_AH-321-A23_NODE_4,26,26,1,,8.54679453900792,gene_1-gene_16:2.78645405432820,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-A23_NODE_7,2,VIRSorter_AH-321-A23_NODE_7,22,22,3,,gene_3-gene_22:7.62464691334761,gene_3-gene_22:9.33325081984016,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-B06_NODE_4,2,VIRSorter_AH-321-B06_NODE_4,7,7,,,,2.04669644391156,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-B20_NODE_2,2,VIRSorter_AH-321-B20_NODE_2,13,13,,,6.52479195792333,gene_2-gene_11:2.34586072001159,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-F02_NODE_26,2,VIRSorter_AH-321-F02_NODE_26,6,6,,,,2.07589140947516,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-F18_NODE_21,2,VIRSorter_AH-321-F18_NODE_21,4,4,,,2.48113924573665,2.86877929776887,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-F23_NODE_18,2,VIRSorter_AH-321-F23_NODE_18,7,7,,,2.86437271836475,2.31631819701290,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-G07_NODE_23,2,VIRSorter_AH-321-G07_NODE_23,15,15,,,4.02565083477265,gene_1-gene_10:2.41419854571457,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-G07_NODE_68,2,VIRSorter_AH-321-G07_NODE_68,9,9,,,4.91762669889525,3.08363227079633,7.08618614761628,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-G11_NODE_2,2,VIRSorter_AH-321-G11_NODE_2-gene_63-gene_106,44,106,4,,gene_63-gene_106:22.63852924667159,gene_73-gene_102:6.83223182719642,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-321-J03_NODE_32,2,VIRSorter_AH-321-J03_NODE_32,10,10,,,4.32250986433828,2.04576467728917,2.78649887135540,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-J10_NODE_1,2,VIRSorter_AH-321-J10_NODE_1,88,88,1,,28.20194970949838,gene_1-gene_79:14.07800647445928,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-M02_NODE_6,2,VIRSorter_AH-321-M02_NODE_6,10,10,,,,2.07161632275699,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-M16_NODE_60,2,VIRSorter_AH-321-M16_NODE_60,6,6,,,,3.36220936382171,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-321-P18_NODE_2,2,VIRSorter_AH-321-P18_NODE_2,5,5,,,,2.17263072694617,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-A03_NODE_6,2,VIRSorter_AH-324-A03_NODE_6,42,42,1,,19.95283754790745,gene_6-gene_22:3.61620557863949,,,gene_23-gene_36:4.44741374679497,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-D06_NODE_1,2,VIRSorter_AH-324-D06_NODE_1,79,79,1,,2.25730440551023,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-F13_NODE_1,2,VIRSorter_AH-324-F13_NODE_1-gene_1-gene_47,47,100,3,,gene_1-gene_47:2.39769994767177,,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-324-F13_NODE_5,2,VIRSorter_AH-324-F13_NODE_5-gene_5-gene_14,10,15,,,,gene_5-gene_14:2.27727281043624,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-324-I03_NODE_50,2,VIRSorter_AH-324-I03_NODE_50,4,4,,,,2.07705592866691,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-J03_NODE_15,2,VIRSorter_AH-324-J03_NODE_15,18,18,,,5.35093284942942,gene_1-gene_17:2.65548612671470,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-J16_NODE_1,2,VIRSorter_AH-324-J16_NODE_1,73,73,4,,10.56174322509519,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-L18_NODE_10,2,VIRSorter_AH-324-L18_NODE_10,24,24,,,8.34568133712148,gene_1-gene_22:9.94555115692685,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-L18_NODE_19,2,VIRSorter_AH-324-L18_NODE_19,7,7,,,3.04058492009099,2.02176210019953,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-324-N03_NODE_4,2,VIRSorter_AH-324-N03_NODE_4-gene_39-gene_86,48,129,4,,gene_39-gene_86:31.13514032012719,gene_46-gene_82:16.99096812320976,gene_42-gene_55:3.33081489362811,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-324-N20_NODE_11,2,VIRSorter_AH-324-N20_NODE_11-gene_1-gene_21,21,37,1,,gene_1-gene_21:12.62839719584890,,gene_9-gene_20:2.85827024239691,,gene_2-gene_20:3.28117031824949,category 2 (somewhat sure),Prophages
+VIRSorter_AH-326-A06_NODE_1,2,VIRSorter_AH-326-A06_NODE_1-gene_55-gene_100,46,177,4,,gene_55-gene_100:27.87293912503357,gene_64-gene_100:16.70229237703764,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-326-B22_NODE_16,2,VIRSorter_AH-326-B22_NODE_16,6,6,,,2.04760787740722,2.23024200221528,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-C17_NODE_1,2,VIRSorter_AH-326-C17_NODE_1-gene_10-gene_109,100,134,,gene_10-gene_109:22.87915246402205,gene_10-gene_109:22.87915246402205,,gene_10-gene_109:22.87915246402205,gene_10-gene_109:22.87915246402205,gene_10-gene_109:22.87915246402205,category 2 (somewhat sure),Prophages
+VIRSorter_AH-326-D08_NODE_38,2,VIRSorter_AH-326-D08_NODE_38,6,6,,,,2.29424128787873,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-D22_NODE_11,1,VIRSorter_AH-326-D22_NODE_11,51,51,4,,21.02310438266755,17.08833959003519,,gene_1-gene_42:2.09440035165614,,category 1 (sure),Complete phage contigs
+VIRSorter_AH-326-E20_NODE_1,1,VIRSorter_AH-326-E20_NODE_1-gene_10-gene_109,100,138,1,gene_10-gene_109:11.58380737109332,gene_10-gene_109:11.58380737109332,,gene_10-gene_109:11.58380737109332,gene_10-gene_109:11.58380737109332,gene_10-gene_109:11.58380737109332,category 1 (sure),Prophages
+VIRSorter_AH-326-E23_NODE_2,2,VIRSorter_AH-326-E23_NODE_2,5,5,,,,2.11791609756988,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-F18_NODE_20,2,VIRSorter_AH-326-F18_NODE_20,5,5,,,2.48853607021203,2.37727298896401,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-G03_NODE_2,2,VIRSorter_AH-326-G03_NODE_2-gene_2-gene_44,43,66,4,,gene_2-gene_44:24.71297411658460,gene_2-gene_38:12.92805561039530,gene_6-gene_44:2.40194376303324,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-326-G22_NODE_90,2,VIRSorter_AH-326-G22_NODE_90,4,4,,,,2.04634152475148,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-I15_NODE_7,2,VIRSorter_AH-326-I15_NODE_7,13,13,,,8.91430809467014,8.76765495934420,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-J15_NODE_8,2,VIRSorter_AH-326-J15_NODE_8-gene_1-gene_15,15,25,,,gene_1-gene_15:5.91826551102583,gene_2-gene_14:3.35259328540215,,,,category 2 (somewhat sure),Prophages
+VIRSorter_AH-326-K09_NODE_1,2,VIRSorter_AH-326-K09_NODE_1,94,94,2,,2.25677626195202,,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-L13_NODE_4,2,VIRSorter_AH-326-L13_NODE_4,8,8,,,,2.35748524101623,,,,category 2 (somewhat sure),Complete phage contigs
+VIRSorter_AH-326-P14_NODE_11,2,VIRSorter_AH-326-P14_NODE_11,10,10,,,4.67313140516114,2.24839260334571,,,,category 2 (somewhat sure),Complete phage contigs

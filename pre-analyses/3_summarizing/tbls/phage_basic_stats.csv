@@ -1,0 +1,573 @@
+sag,phage_id,contains_integrase,integrase_text,integrated_check,total_phage_contig_length
+AG-333-G14,A,True,phage integrase ,False,30515
+AG-900-D02,A,True,Phage integrase family ,True,46994
+AG-893-G16,A,True,Phage integrase family ,True,41229
+AG-404-M18,A,True,integrase ,False,23855
+AG-918-C11,A,True,Phage integrase family ,False,57739
+AG-905-D19,A,True,Phage integrase family ,False,64166
+AG-925-K07,A,True,site-specific integrase ,False,33810
+AG-903-P13,A,True,site-specific integrase ,True,49566
+AG-365-L02,A,True,Phage integrase family ,False,57786
+AG-892-O17,A,True,site-specific integrase ,False,26375
+AG-359-J09,A,True,site-specific integrase ,False,62466
+AG-900-I06,A,True,Phage integrase family ,False,29306
+AG-422-G02,A,True,phage integrase ,True,610528
+AG-461-L02,A,True,Integrase,True,44357
+AG-422-K02,A,True,phage-related integrase ,False,617577
+AG-896-F14,A,True,Phage integrase family ,True,17744
+AG-896-A07,A,True,Phage integrase family ,False,47480
+AH-287-B23,A,True,Phage integrase family ,True,59597
+AG-903-F10,A,True,phage integrase ,False,21888
+AG-917-B05,A,True,Integrase,False,25777
+AG-918-B08,A,True,integrase ,True,71118
+AG-891-P02,A,True,integrase ,False,30989
+AG-910-N11,A,True,Phage integrase family ,True,42587
+AH-287-K19,A,True,Integrase,False,35492
+AG-907-C16,A,True,Integrase,True,61211
+AG-404-K22,A,True,Phage integrase family ,True,29178
+AG-461-K23,A,True,site-specific integrase ,True,101816
+AG-457-G09,A,True,Phage integrase family ,True,52426
+AG-893-O15,A,True,integrase ,False,62805
+AG-905-E11,A,True,Integrase,True,42744
+AG-390-E03,A,True,integrase ,False,31607
+AG-914-P14,A,True,Phage integrase family ,False,26425
+AG-343-P09,A,True,Phage integrase family ,False,31627
+AG-893-J23,B,True,phage-related integrase ,True,88995
+AG-926-D18,A,True,Phage integrase family ,False,34606
+AG-360-M13,A,True,Phage integrase family ,True,196897
+AG-895-A23,A,True,Phage integrase family ,False,150077
+AG-901-C06,A,True,Phage integrase family ,True,28279
+AG-919-L13,A,True,Phage integrase family ,True,30950
+AG-422-B03,A,True,Integrase,False,112584
+AG-461-J23,A,True,Phage integrase family ,False,40419
+AG-422-B14,A,True,Phage integrase family ,False,28640
+AG-900-O17,A,True,Integrase,True,58766
+AG-898-B13,A,True,Phage integrase family ,True,31136
+AG-898-E20,A,True,site-specific integrase ,False,32337
+AG-891-D09,A,True,Phage integrase family ,True,75526
+AG-891-L23,A,True,site-specific integrase ,False,40287
+AG-457-F10,A,True,integrase arm-type DNA-binding domain-containing protein ,False,6615
+AG-891-N11,A,True,Phage integrase family ,False,12711
+AG-422-D22,A,True,integrase/recombinase ,True,58403
+AG-891-A04,A,True,Phage integrase family ,False,62197
+AG-426-F15,A,True,Phage integrase family ,True,51663
+AG-891-J15,A,True,Phage integrase family ,True,26640
+AG-404-P10,A,True,integrase ,False,33426
+AG-892-P18,A,True,integrase ,False,11559
+AG-892-K03,A,True,integrase ,True,58942
+AG-920-O19,A,True,integrase arm-type DNA-binding domain-containing protein ,True,50471
+AG-404-L21,A,True,phage integrase ,False,39775
+AG-447-N17,A,True,Phage integrase family ,False,27165
+AG-464-P14,A,True,Phage integrase family ,False,373150
+AG-892-C18,A,True,Phage integrase family ,True,42918
+AG-457-C09,A,True,Integrase,False,21975
+AG-453-G02,A,True,integrase ,True,45311
+AG-359-A03,A,True,integrase arm-type DNA-binding domain-containing protein ,False,18722
+AG-914-O23,A,True,Integrase,True,64796
+AG-430-N21,A,True,Integrase,True,17345
+AG-893-J23,A,True,Phage integrase family ,False,40189
+AG-908-B21,A,True,integrase ,True,66153
+AG-897-C02,A,True,Phage integrase family ,False,34065
+AG-904-G11,A,True,integrase ,True,57267
+AG-892-J03,A,True,Phage integrase family ,True,35345
+AG-313-O04,A,True,integrase ,False,34185
+AG-313-P02,A,True,Phage integrase family ,False,17327
+AH-324-N20,A,True,Phage integrase family ,True,27845
+AG-343-K16,A,True,Phage integrase family ,False,44962
+AG-461-C20,A,True,integrase arm-type DNA-binding domain-containing protein ,True,15481
+AG-410-M03,B,True,Phage integrase family ,False,30568
+AG-439-N16,A,True,integrase ,False,35824
+AG-916-A18,A,True,Phage integrase family ,True,41189
+AG-915-J10,A,True,Phage integrase family ,True,39429
+AG-914-A07,A,True,Phage integrase family ,True,45849
+AG-439-C13,A,True,Phage integrase family ,True,63406
+AG-319-F15,A,True,integrase arm-type DNA-binding domain-containing protein ,False,22886
+AG-904-C11,A,True,integrase arm-type DNA-binding domain-containing protein ,True,25405
+AG-319-J10,A,True,Phage integrase family ,False,48924
+AG-899-J14,A,True,Phage integrase family ,True,18556
+AG-319-E20,A,True,Phage integrase family ,False,73112
+AG-911-O08,A,True,Phage integrase family ,True,77492
+AG-439-M17,A,True,integrase ,False,40766
+AG-914-B08,A,True,site-specific integrase ,True,25080
+AG-912-D17,A,True,integrase ,True,22522
+AG-911-F23,A,True,Integrase,True,78435
+AG-470-N06,A,True,integrase ,True,65487
+AG-895-P08,A,True,Phage integrase family ,True,24578
+AG-359-L15,A,True,integrase arm-type DNA-binding domain-containing protein ,False,28368
+AG-457-F02,A,True,Phage integrase family ,True,6334
+AG-365-F22,A,True,site-specific integrase ,False,25791
+AG-365-D18,A,True,Integrase,True,40609
+AH-287-K15,A,True,putative integrase ,False,16542
+AG-897-D14,A,True,Phage integrase family ,False,13848
+AG-896-M21,A,True,Integrase,True,53947
+AG-453-N02,A,True,Phage integrase family ,True,39410
+AG-895-F09,A,True,Phage integrase family ,False,16144
+AH-326-G03,A,True,putative integrase ,True,62335
+AG-896-J21,A,True,Phage integrase family ,True,27660
+AG-453-A04,A,True,Phage integrase family ,False,35887
+AG-365-B23,A,True,Phage integrase family ,True,84624
+AG-414-J07,A,True,phage integrase ,True,239670
+AG-895-E20,A,True,Phage integrase family ,True,20477
+AG-896-G21,A,True,integrase arm-type DNA-binding domain-containing protein ,True,51428
+AG-917-O13,A,True,integrase ,False,10597
+AG-900-N03,A,True,Phage integrase family ,False,27495
+AG-901-N23,A,True,Phage integrase family ,True,55293
+AG-359-M14,A,True,site-specific integrase ,False,139580
+AG-422-M20,A,True,Phage integrase family ,False,34395
+AH-321-A23,A,True,integrase ,False,58674
+AG-920-D06,A,True,putative integrase/recombinase protein ,False,18900
+AG-892-F15,A,True,integrase ,True,43820
+AG-901-I05,A,True,Phage integrase family ,False,21830
+AG-359-N20,A,True,phage integrase ,False,73200
+AG-470-O10,A,True,Phage integrase family ,True,54035
+AG-422-F21,A,True,putative integrase ,False,630962
+AG-410-P02,A,False,,True,145694
+AG-410-L06,B,False,,False,274924
+AG-410-N09,A,False,,True,782904
+AG-410-N09,B,False,,True,320908
+AG-410-E16,A,False,,False,55541
+AG-410-M03,A,False,,True,235273
+AG-410-G05,B,False,,False,158659
+AG-404-J19,A,False,,True,149505
+AG-361-O17,A,False,,False,54330
+AG-360-N17,A,False,,False,23589
+AG-359-P23,A,False,,True,96808
+AG-359-J16,A,False,,True,156732
+AG-343-K11,A,False,,False,120131
+AG-343-J18,A,False,,False,62200
+AG-343-P16,A,False,,True,425970
+AG-343-E13,A,False,,False,16401
+AG-343-B16,A,False,,True,188669
+AG-337-I11,A,False,,True,66505
+AG-333-F18,A,False,,True,36611
+AG-333-F22,A,False,,True,58337
+AG-325-L04,A,False,,True,120276
+AG-404-F18,A,False,,False,27716
+AG-404-I05,A,False,,False,103108
+AG-404-G18,A,False,,False,22120
+AG-404-I02,A,False,,True,19339
+AG-404-G13,A,False,,False,48065
+AG-390-F11,A,False,,True,38151
+AG-365-A09,A,False,,True,466723
+AG-365-A06,A,False,,False,44852
+AG-365-B08,A,False,,False,38892
+AG-362-D09,A,False,,False,25216
+AG-362-I22,A,False,,False,88435
+AG-362-G09,A,False,,True,73453
+AG-362-D02,A,False,,False,28490
+AG-410-L22,A,False,,True,390585
+AG-313-C05,A,False,,True,155751
+AG-422-C02,A,False,,False,18807
+AG-422-F23,A,False,,False,37725
+AG-422-A18,A,False,,False,113355
+AG-422-E11,A,False,,True,95940
+AG-422-P03,A,False,,False,106853
+AG-422-K09,A,False,,True,456508
+AG-422-A08,A,False,,True,25760
+AG-422-K04,B,False,,False,188418
+AG-422-F03,B,False,,False,507698
+AG-422-M22,A,False,,False,25015
+AG-422-F03,A,False,,True,261208
+AG-422-K04,A,False,,True,271802
+AG-422-A06,A,False,,False,148630
+AG-422-F07,A,False,,True,454692
+AG-422-G20,A,False,,False,50233
+AG-422-N02,A,False,,False,45852
+AG-422-E06,A,False,,False,145386
+AG-410-N09,C,False,,True,227626
+AG-410-E04,A,False,,False,65422
+AG-410-O06,A,False,,True,111870
+AG-410-P15,A,False,,True,271694
+AG-410-G05,C,False,,False,69830
+AG-410-G05,A,False,,False,136173
+AG-410-C21,A,False,,False,31017
+AG-410-D11,A,False,,True,326640
+AG-410-K11,A,False,,False,55569
+AG-410-N02,A,False,,False,36757
+AG-410-O06,B,False,,False,19642
+AG-414-I23,A,False,,False,137730
+AG-414-F11,A,False,,False,36393
+AG-414-C05,C,False,,False,108669
+AG-414-C10,A,False,,False,78810
+AG-414-I03,A,False,,False,91884
+AG-414-B23,A,False,,False,57668
+AG-414-C13,A,False,,False,79976
+AG-414-C15,A,False,,False,23537
+AG-414-O23,A,False,,False,172794
+AH-324-B02,A,False,,True,56834
+AG-457-P10,A,False,,True,78592
+AG-461-J13,A,False,,False,29812
+AG-461-G14,A,False,,False,28752
+AG-461-F04,A,False,,False,49690
+AG-457-K16,B,False,,False,78986
+AG-457-C07,A,False,,False,139574
+AG-457-A06,A,False,,False,39160
+AG-457-P14,A,False,,False,44741
+AG-457-M18,A,False,,False,37802
+AG-457-G07,A,False,,False,48333
+AG-457-D14,A,False,,False,53492
+AG-457-C17,A,False,,False,164065
+AG-313-E05,A,False,,True,145990
+AG-464-L14,A,False,,False,45817
+AG-464-M19,A,False,,False,23857
+AG-461-L05,A,False,,False,52749
+AG-464-K14,A,False,,False,11301
+AG-464-J23,A,False,,False,42862
+AG-464-J15,A,False,,False,15791
+AG-464-J03,A,False,,False,10331
+AG-464-J02,A,False,,False,28084
+AG-464-I21,A,False,,True,200006
+AG-464-G22,A,False,,False,32063
+AG-464-C04,A,False,,False,29738
+AG-464-B22,A,False,,False,24555
+AG-464-A02,A,False,,False,21302
+AG-461-N07,A,False,,False,54788
+AG-447-A07,A,False,,True,290054
+AG-447-K18,A,False,,False,21975
+AG-447-G13,A,False,,False,44507
+AG-447-E23,A,False,,False,186594
+AG-447-E13,A,False,,False,66034
+AG-447-E05,A,False,,False,118380
+AG-447-D18,A,False,,False,38616
+AG-447-B13,A,False,,False,25483
+AG-447-A15,A,False,,False,51889
+AG-457-B18,A,False,,False,29275
+AG-439-M08,A,False,,False,117269
+AG-439-K17,A,False,,False,45536
+AG-439-K14,A,False,,False,8103
+AG-439-I03,A,False,,False,63081
+AG-447-L21,A,False,,False,62606
+AG-457-B17,A,False,,False,62833
+AG-457-A21,A,False,,False,152176
+AG-453-O18,A,False,,False,37961
+AG-453-O08,A,False,,False,66215
+AG-453-N23,A,False,,False,57002
+AG-453-M22,A,False,,False,7763
+AG-453-M05,A,False,,False,35107
+AG-453-E17,A,False,,False,3494
+AG-453-D04,A,False,,False,38110
+AG-453-B21,A,False,,False,90452
+AG-453-A14,A,False,,False,36450
+AG-470-A17,A,False,,False,19872
+AG-337-J18,A,False,,False,53752
+AG-337-F21,A,False,,False,26896
+AG-333-J23,A,False,,True,101678
+AG-325-I09,A,False,,False,37146
+AG-319-K21,A,False,,False,30063
+AG-319-G21,A,False,,False,46593
+AH-326-E20,A,False,,True,151526
+AH-326-E17,A,False,,True,148634
+AH-326-C17,A,False,,True,93326
+AH-324-M11,A,False,,False,146974
+AH-287-K11,A,False,,True,151451
+AH-324-J03,A,False,,True,24704
+AH-324-F13,A,False,,True,218058
+AH-321-M02,A,False,,True,180412
+AH-321-G10,A,False,,False,76582
+AH-287-I14,A,False,,False,12778
+AH-287-N09,A,False,,True,100622
+AH-287-M17,A,False,,True,54479
+AG-349-K20,A,False,,False,9785
+AG-365-E21,A,False,,False,19005
+AH-287-P11,A,False,,False,46835
+AH-287-J11,A,False,,False,55030
+AG-464-F14,A,False,,False,37545
+AG-435-E13,A,False,,False,43063
+AG-390-G03,A,False,,False,9096
+AH-287-J19,A,False,,True,88113
+AG-898-N17,A,False,,True,286433
+AG-911-A11,A,False,,False,28244
+AG-908-C14,A,False,,False,33338
+AG-905-O11,A,False,,False,21887
+AG-905-M18,A,False,,True,34960
+AG-901-N08,A,False,,False,65586
+AG-900-G14,A,False,,False,9177
+AG-900-F22,A,False,,False,14231
+AG-899-J05,A,False,,False,66598
+AG-895-P04,A,False,,False,28188
+AH-287-E02,A,False,,False,207514
+AG-891-K07,A,False,,True,22293
+AG-470-P20,A,False,,True,45594
+AG-470-O07,A,False,,False,11416
+AG-470-L10,A,False,,False,15019
+AG-470-G20,A,False,,True,161666
+AG-470-G06,A,False,,False,50745
+AG-470-E04,A,False,,True,43848
+AG-913-D15,A,False,,False,200629
+AG-913-I21,A,False,,False,113844
+AG-926-E21,A,False,,False,25266
+AG-924-E23,A,False,,False,28995
+AG-923-O15,A,False,,False,93405
+AG-923-L09,A,False,,False,37071
+AG-923-G18,A,False,,False,13751
+AG-920-O22,A,False,,True,111008
+AG-920-J21,A,False,,True,54182
+AG-920-F02,A,False,,False,95077
+AG-919-N05,A,False,,False,35654
+AG-919-D15,A,False,,True,27048
+AG-917-K09,A,False,,False,11359
+AG-917-D20,A,False,,True,45295
+AG-917-B09,A,False,,False,10154
+AG-916-K08,A,False,,False,57717
+AG-916-E18,A,False,,False,19136
+AG-916-C16,A,False,,False,19380
+AG-916-B16,A,False,,False,72052
+AG-916-B03,A,False,,True,35573
+AG-915-J17,A,False,,True,90286
+AG-915-E17,A,False,,False,76106
+AG-914-G20,A,False,,False,8971
+AG-914-E13,A,False,,False,56494
+AG-913-J16,A,False,,True,71364
+AG-426-D16,A,False,,False,10339
+AG-439-A17,A,False,,False,32975
+AG-426-K10,A,False,,True,62701
+AG-430-J11,A,False,,False,87430
+AG-435-C14,A,False,,False,31569
+AG-439-A18,A,False,,False,23981
+AG-439-K06,A,False,,False,22181
+AG-439-N21,A,False,,False,19501
+AG-447-O18,A,False,,True,27957
+AG-426-K06,A,False,,False,51467
+AG-426-D06,A,False,,True,148897
+AG-426-C09,A,False,,False,70440
+AG-457-F11,A,False,,False,22835
+AG-457-K16,C,False,,False,47991
+AG-457-C15,A,False,,False,3960
+AG-453-C11,A,False,,False,50141
+AG-404-I11,A,False,,False,16160
+AG-404-G16,A,False,,False,2342
+AG-390-E21,A,False,,True,22897
+AG-422-I20,A,False,,False,128264
+AG-422-I18,A,False,,False,53306
+AH-326-K09,A,False,,True,241772
+AH-324-L18,A,False,,False,19298
+AH-326-K07,A,False,,False,46449
+AH-326-O17,A,False,,False,55275
+AG-899-M14,A,False,,True,4588
+AG-359-L02,A,False,,True,18313
+AG-414-G13,A,False,,True,33197
+AG-422-F10,A,False,,True,13053
+AH-321-G16,A,False,,False,60612
+AG-461-K05,A,False,,True,29527
+AG-915-G09,A,False,,True,62381
+AG-898-B02,A,False,,True,21298
+AG-896-J04,A,False,,True,22283
+AG-894-L14,A,False,,False,18697
+AG-410-F17,A,False,,False,28932
+AG-404-J17,A,False,,True,25802
+AG-914-J03,A,False,,True,18042
+AG-892-C19,A,False,,True,45860
+AH-287-G02,A,False,,False,139150
+AG-924-O09,A,False,,False,16731
+AG-895-I16,A,False,,False,53891
+AG-901-B09,A,False,,False,25813
+AG-903-N17,A,False,,False,14456
+AG-893-G21,A,False,,False,25351
+AG-915-E09,A,False,,False,31497
+AG-920-B08,A,False,,False,31432
+AG-917-P16,A,False,,True,37071
+AG-916-N02,A,False,,False,11340
+AG-916-D22,A,False,,False,29589
+AG-915-A05,A,False,,False,39132
+AG-912-O17,A,False,,False,11994
+AG-912-O08,A,False,,False,49096
+AG-909-I18,A,False,,True,34706
+AG-909-E03,A,False,,False,30027
+AG-907-E08,A,False,,False,36302
+AG-912-E19,A,False,,False,9305
+AG-911-A18,A,False,,False,98519
+AG-897-O14,A,False,,False,18901
+AG-435-I04,A,False,,False,108245
+AG-439-K02,A,False,,False,36773
+AG-435-J16,A,False,,False,23476
+AG-435-A19,A,False,,False,41633
+AG-430-D05,A,False,,True,151933
+AG-430-B06,A,False,,False,64800
+AG-426-P10,A,False,,False,28599
+AG-439-E20,A,False,,False,17543
+AG-913-K03,A,False,,False,15007
+AG-333-K13,A,False,,False,14858
+AG-343-E22,A,False,,False,27695
+AG-343-I09,A,False,,False,75373
+AG-319-J13,A,False,,False,44197
+AG-319-C15,A,False,,False,51336
+AG-313-D06,A,False,,False,164361
+AG-365-G13,A,False,,False,14683
+AG-365-A22,A,False,,False,306999
+AG-360-I23,A,False,,False,26738
+AG-359-O19,A,False,,True,119828
+AH-287-L15,A,False,,False,27287
+AG-925-C07,A,False,,True,43439
+AG-916-J07,A,False,,False,28775
+AG-916-N13,A,False,,False,74872
+AG-439-G02,A,False,,False,19773
+AG-430-A01,A,False,,False,59736
+AG-439-D15,A,False,,False,44255
+AG-913-E13,A,False,,False,123686
+AG-912-O18,A,False,,False,32295
+AG-914-A23,A,False,,False,26301
+AG-914-G03,A,False,,False,25231
+AG-911-O14,A,False,,False,24089
+AG-911-J13,A,False,,False,31633
+AG-911-L19,A,False,,False,59945
+AG-912-E18,A,False,,False,32916
+AG-912-L17,A,False,,False,28969
+AG-912-L06,A,False,,False,50944
+AG-912-L07,A,False,,False,60309
+AG-914-L23,A,False,,False,38870
+AG-916-D05,A,False,,False,39128
+AG-915-L05,A,False,,False,28730
+AG-915-N08,A,False,,False,48071
+AG-916-D16,A,False,,True,22652
+AG-908-A23,A,False,,False,29863
+AG-907-N03,A,False,,False,69080
+AG-907-I10,A,False,,False,30404
+AG-907-J13,A,False,,False,32102
+AG-907-E13,A,False,,False,22866
+AG-908-F15,A,False,,False,30927
+AG-905-A18,A,False,,False,74495
+AG-905-M04,A,False,,False,30458
+AG-907-C19,A,False,,False,61122
+AG-908-J20,A,False,,False,23017
+AG-910-K03,A,False,,False,49296
+AG-910-D08,A,False,,False,117984
+AG-910-F10,A,False,,True,20083
+AG-910-N05,A,False,,False,25306
+AG-909-L07,A,False,,False,53983
+AG-917-I20,A,False,,False,8035
+AG-439-C23,A,False,,True,147664
+AG-925-A18,A,False,,False,26065
+AG-925-B05,A,False,,False,33612
+AG-925-N07,A,False,,False,23180
+AH-287-B19,A,False,,False,51501
+AG-925-A11,A,False,,False,104962
+AH-287-C15,A,False,,False,58274
+AG-924-F18,A,False,,False,134878
+AH-287-C23,A,False,,False,72219
+AH-287-L04,A,False,,False,27557
+AG-919-D18,A,False,,False,47998
+AG-919-F18,A,False,,True,20697
+AG-919-G14,A,False,,False,29919
+AG-919-J08,A,False,,False,25413
+AG-918-D04,A,False,,False,12032
+AG-919-N22,A,False,,True,74556
+AG-920-B05,A,False,,False,32130
+AG-917-K19,A,False,,False,90854
+AG-917-L17,A,False,,False,47025
+AG-920-G14,A,False,,False,25689
+AG-362-D18,A,False,,False,10985
+AG-361-P10,A,False,,False,39030
+AG-365-G17,A,False,,False,5304
+AG-360-N15,A,False,,False,23181
+AG-360-F03,A,False,,False,37425
+AG-360-P11,A,False,,False,28386
+AG-422-G11,A,False,,False,33440
+AG-422-J20,A,False,,False,22688
+AG-422-A10,A,False,,False,36261
+AG-404-L13,A,False,,False,62340
+AG-414-M10,A,False,,False,8449
+AG-422-D16,A,False,,False,26464
+AG-904-C03,A,False,,False,22015
+AG-349-E22,A,False,,False,16523
+AG-333-M13,A,False,,False,18454
+AG-337-J16,A,False,,False,23991
+AG-337-K19,A,False,,False,31507
+AG-359-A06,A,False,,True,327455
+AG-359-A09,A,False,,False,8559
+AG-359-A23,A,False,,False,83725
+AG-325-C16,A,False,,False,42100
+AG-313-P06,A,False,,False,31314
+AG-313-D21,A,False,,False,5502
+AG-313-K06,A,False,,False,28591
+AG-426-I04,A,False,,False,26933
+AG-898-M06,A,False,,True,24175
+AG-898-K17,A,False,,False,11265
+AG-898-A15,A,False,,False,26848
+AG-899-A07,A,False,,False,21343
+AG-896-L16,A,False,,False,34130
+AG-896-I18,A,False,,False,88694
+AG-896-O03,A,False,,False,26948
+AG-898-A05,A,False,,False,21712
+AG-897-B22,A,False,,False,24197
+AG-901-O08,A,False,,False,38858
+AG-903-O05,A,False,,False,7583
+AG-901-G02,A,False,,True,149125
+AG-900-M15,A,False,,False,43324
+AG-899-M17,A,False,,False,18644
+AG-899-N03,A,False,,False,4594
+AG-899-O10,A,False,,False,149557
+AG-900-F07,A,False,,False,38974
+AG-901-C05,A,False,,False,34734
+AG-461-C23,A,False,,False,31751
+AG-453-P06,A,False,,False,59554
+AG-891-A17,A,False,,False,38575
+AG-896-C07,A,False,,False,16133
+AG-430-N23,A,False,,False,42953
+AG-447-O15,A,False,,False,17670
+AG-891-G11,A,False,,False,53436
+AG-894-C04,A,False,,False,29263
+AG-894-M17,A,False,,False,8671
+AG-896-A17,A,False,,False,7073
+AG-892-J20,A,False,,False,33682
+AG-892-B04,A,False,,True,23937
+AH-287-M19,A,False,,False,35460
+AH-287-M21,A,False,,False,59503
+AG-422-F07,B,False,,False,59069
+AG-422-I07,A,False,,False,44053
+AG-422-I07,B,False,,False,26571
+AG-422-J07,A,False,,False,39778
+AG-422-J21,A,False,,True,85667
+AG-422-K02,B,False,,False,296378
+AG-414-D20,A,False,,True,18172
+AG-414-L23,A,False,,False,57537
+AG-410-C07,A,False,,True,224061
+AG-414-A23,A,False,,False,64444
+AG-414-C05,A,False,,False,206640
+AG-414-C05,B,False,,False,89045
+AG-414-O04,A,False,,False,114066
+AG-422-E10,A,False,,False,216987
+AG-414-P02,A,False,,True,200991
+AG-422-O20,A,False,,False,42545
+AG-426-I22,A,False,,False,15023
+AG-422-P19,A,False,,False,58520
+AG-435-M19,A,False,,False,7036
+AG-435-F15,A,False,,False,8723
+AG-435-F23,A,False,,False,10381
+AG-435-M20,A,False,,False,10700
+AG-435-P04,A,False,,True,28515
+AG-435-P16,A,False,,False,7017
+AG-422-M10,A,False,,False,27697
+AG-422-N22,A,False,,False,20367
+AG-333-E20,A,False,,False,22965
+AG-325-M21,A,False,,False,36078
+AG-333-P03,A,False,,True,101093
+AG-319-G09,A,False,,False,26861
+AG-359-E22,A,False,,False,10100
+AG-349-C13,A,False,,False,41786
+AG-343-K03,A,False,,False,241824
+AG-343-K10,A,False,,False,14887
+AH-324-A03,A,False,,True,24901
+AH-321-J10,A,False,,False,59792
+AH-324-D06,A,False,,False,60563
+AH-287-P15,A,False,,False,49284
+AH-287-O20,A,False,,False,35161
+AH-321-B20,A,False,,False,6730
+AH-326-F11,A,False,,False,21239
+AH-324-L11,A,False,,False,65842
+AH-324-J16,A,False,,False,77194
+AH-326-D22,A,False,,False,32299
+AG-410-L22,C,False,,False,138243
+AG-410-G17,A,False,,False,63425
+AG-410-I11,A,False,,False,59469
+AG-410-J22,A,False,,True,92053
+AG-410-L06,A,False,,False,196858
+AG-410-P07,A,False,,False,79060
+AG-410-N19,A,False,,False,28210
+AG-410-O04,A,False,,False,52975
+AG-365-I18,A,False,,False,121358
+AG-365-C20,A,False,,False,25360
+AG-365-J22,A,False,,False,143549
+AG-390-D02,A,False,,False,25035
+AG-365-B21,A,False,,False,21308
+AG-365-A23,A,False,,False,40986
+AG-920-B11,A,False,,False,4042

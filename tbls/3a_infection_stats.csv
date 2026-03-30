@@ -1,0 +1,525 @@
+sag,element_id,contains_integrase,integrase_text,integrated_check,total_phage_contig_length,tf_count,tf_category,sag_contig_bp,host_genome_completeness_pct,FACS mode,pct_viral,classification,phyconcat_order,majority_phage,only_phage,integrated_element,phage_signal_only
+AG-333-G14,phage_AG-333-G14,True,phage integrase ,False,30515,0.0,0-2,382163,27,Syto9-Prok,7.98,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003283415,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-900-D02,phage_AG-900-D02,True,Phage integrase family ,True,46994,0.0,0-2,1892835,59,RSG,2.48,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CACIIZ01;s__CACIIZ01 sp902578545,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-893-G16,phage_AG-893-G16,True,Phage integrase family ,True,41229,0.0,0-2,2025197,41,RSG,2.04,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Puniceispirillaceae;g__MED-G116;s__,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,True,False
+AG-404-M18,phage_AG-404-M18,True,integrase ,False,23855,0.0,0-2,23055,0,Syto9-Prok,103.47,,,True,True,False,True
+AG-918-C11,phage_AG-918-C11,True,Phage integrase family ,False,57739,0.0,0-2,3272061,61,Syto9-Prok,1.76,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__UBA1014;s__UBA1014 sp001469005,SAR324__SAR324__SAR324,False,False,False,False
+AG-905-D19,phage_AG-905-D19,True,Phage integrase family ,False,64166,0.0,0-2,161188,0,Syto9-Prok,39.81,,,True,False,False,True
+AG-903-P13,phage_AG-903-P13,True,site-specific integrase ,True,49566,0.0,0-2,1696387,33,Syto9-Prok,2.92,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-365-L02,phage_AG-365-L02,True,Phage integrase family ,False,57786,0.0,0-2,1431625,32,Syto9-Prok,4.04,d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__UBA1096;g__UBA1096;s__,Verrucomicrobiota__Verrucomicrobiia__Limisphaerales,False,False,False,False
+AG-892-O17,phage_AG-892-O17,True,site-specific integrase ,False,26375,0.0,0-2,534326,0,RSG,4.94,,,False,False,False,True
+AG-359-J09,phage_AG-359-J09,True,site-specific integrase ,False,62466,0.0,0-2,1171631,14,Syto9-Prok,5.33,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-900-I06,phage_AG-900-I06,True,Phage integrase family ,False,29306,0.0,0-2,1044496,61,RSG,2.81,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902558895,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-422-G02,phage_AG-422-G02,True,phage integrase ,True,610528,11.0,>10,617939,0,Syto9-Prok,98.8,,,True,True,True,True
+AG-461-L02,phage_AG-461-L02,True,Integrase,True,44357,0.0,0-2,543744,48,Syto9-Prok,8.16,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-422-K02,phageA_AG-422-K02,True,phage-related integrase ,False,617577,18.0,>10,966890,0,Syto9-Prok,63.87,,,True,False,False,True
+AG-422-K02,phageB_AG-422-K02,False,,False,296378,2.0,0-2,966890,0,Syto9-Prok,30.65,,,True,False,False,True
+AG-896-F14,phage_AG-896-F14,True,Phage integrase family ,True,17744,0.0,0-2,359219,2,RSG,4.94,,,False,False,True,True
+AG-896-A07,phage_AG-896-A07,True,Phage integrase family ,False,47480,0.0,0-2,1229954,41,RSG,3.86,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__Marisalimonas;s__Marisalimonas sp902533225,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AH-287-B23,phage_AH-287-B23,True,Phage integrase family ,True,59597,0.0,0-2,573415,30,Syto9-Prok,10.39,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-903-F10,phage_AG-903-F10,True,phage integrase ,False,21888,1.0,0-2,21688,0,Syto9-Prok,100.92,,,True,True,False,True
+AG-917-B05,phage_AG-917-B05,True,Integrase,False,25777,0.0,0-2,592578,31,Syto9-Prok,4.35,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902527605,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-918-B08,phage_AG-918-B08,True,integrase ,True,71118,1.0,0-2,949020,80,Syto9-Prok,7.49,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__MED727;s__MED727 sp902633335,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-891-P02,phage_AG-891-P02,True,integrase ,False,30989,2.0,0-2,92478,0,RSG,33.51,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__SAR86;f__AG-339-G14;g__CASICS01;s__CASICS01 sp902635045,Pseudomonadota__Gammaproteobacteria__SAR86,True,False,False,False
+AG-910-N11,phage_AG-910-N11,True,Phage integrase family ,True,42587,1.0,0-2,795334,14,Syto9-Prok,5.35,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Parasynechococcus;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AH-287-K19,phage_AH-287-K19,True,Integrase,False,35492,0.0,0-2,759326,43,Syto9-Prok,4.67,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-907-C16,phage_AG-907-C16,True,Integrase,True,61211,2.0,0-2,1183770,74,Syto9-Prok,5.17,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-404-K22,phage_AG-404-K22,True,Phage integrase family ,True,29178,0.0,0-2,1364528,51,Syto9-Prok,2.14,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodospirillales;f__UBA2165;g__GCA-002721295;s__,Pseudomonadota__Alphaproteobacteria__Rhodospirillales,False,False,True,False
+AG-461-K23,phage_AG-461-K23,True,site-specific integrase ,True,101816,0.0,0-2,3101525,47,Syto9-Prok,3.28,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CPC320;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-457-G09,phage_AG-457-G09,True,Phage integrase family ,True,52426,0.0,0-2,438191,6,Syto9-Prok,11.96,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Thalassobaculales;f__Thalassobaculaceae;g__TMED26;s__TMED26 sp002694075,Pseudomonadota__Alphaproteobacteria__Thalassobaculales,False,False,True,False
+AG-893-O15,phage_AG-893-O15,True,integrase ,False,62805,1.0,0-2,1183854,13,RSG,5.31,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__UBA1014;s__,SAR324__SAR324__SAR324,False,False,False,False
+AG-905-E11,phage_AG-905-E11,True,Integrase,True,42744,0.0,0-2,1320466,93,Syto9-Prok,3.24,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902558435,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-390-E03,phage_AG-390-E03,True,integrase ,False,31607,2.0,0-2,1707336,66,Syto9-Prok,1.85,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Puniceispirillaceae;g__UBA3439;s__UBA3439 sp003212345,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AG-914-P14,phage_AG-914-P14,True,Phage integrase family ,False,26425,0.0,0-2,426724,8,Syto9-Prok,6.19,,,False,False,False,True
+AG-343-P09,phage_AG-343-P09,True,Phage integrase family ,False,31627,0.0,0-2,445549,39,Syto9-Prok,7.1,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902519845,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,False,False
+AG-893-J23,phageB_AG-893-J23,True,phage-related integrase ,True,88995,1.0,0-2,1518173,94,RSG,5.86,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-893-J23,phageA_AG-893-J23,True,Phage integrase family ,False,40189,0.0,0-2,1518173,94,RSG,2.65,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-360-M13,phage_AG-360-M13,True,Phage integrase family ,True,196897,1.0,0-2,1830236,36,Syto9-Prok,10.76,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__UBA1014;s__UBA1014 sp001469005,SAR324__SAR324__SAR324,False,False,True,False
+AG-895-A23,phage_AG-895-A23,True,Phage integrase family ,False,150077,2.0,0-2,1207942,31,RSG,12.42,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Thalassobaculales;f__Thalassobaculaceae;g__TMED26;s__TMED26 sp002694075,Pseudomonadota__Alphaproteobacteria__Thalassobaculales,False,False,False,False
+AG-901-C06,phage_AG-901-C06,True,Phage integrase family ,True,28279,0.0,0-2,1670113,37,Syto9-Prok,1.69,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-919-L13,phage_AG-919-L13,True,Phage integrase family ,True,30950,0.0,0-2,2239519,44,Syto9-Prok,1.38,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__JCVI-SCAAA005;s__,SAR324__SAR324__SAR324,False,False,True,False
+AG-422-B03,phage_AG-422-B03,True,Integrase,False,112584,1.0,0-2,2270696,34,Syto9-Prok,4.96,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__UBA8366;f__UBA8366;g__UBA6544;s__,Pseudomonadota__Alphaproteobacteria__UBA8366,False,False,False,False
+AG-461-J23,phage_AG-461-J23,True,Phage integrase family ,False,40419,0.0,0-2,2196888,38,Syto9-Prok,1.84,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-422-B14,phage_AG-422-B14,True,Phage integrase family ,False,28640,1.0,0-2,1036295,70,Syto9-Prok,2.76,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902570945,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-900-O17,phage_AG-900-O17,True,Integrase,True,58766,1.0,0-2,1005327,63,RSG,5.85,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902543295,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-898-B13,phage_AG-898-B13,True,Phage integrase family ,True,31136,2.0,0-2,427486,4,RSG,7.28,,,False,False,True,True
+AG-898-E20,phage_AG-898-E20,True,site-specific integrase ,False,32337,0.0,0-2,200070,0,RSG,16.16,,,False,False,False,True
+AG-891-D09,phage_AG-891-D09,True,Phage integrase family ,True,75526,0.0,0-2,1349046,35,RSG,5.6,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-891-L23,phage_AG-891-L23,True,site-specific integrase ,False,40287,0.0,0-2,1060821,2,RSG,3.8,,,False,False,False,True
+AG-891-N11,phage_AG-891-N11,True,Phage integrase family ,False,12711,0.0,0-2,488465,21,RSG,2.6,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902594705,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-422-D22,phage_AG-422-D22,True,integrase/recombinase ,True,58403,1.0,0-2,863626,56,Syto9-Prok,6.76,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__MED-G09;f__MED-G09;g__AG-430-B22;s__AG-430-B22 sp003212795,Pseudomonadota__Alphaproteobacteria__MED-G09,False,False,True,False
+AG-891-A04,phage_AG-891-A04,True,Phage integrase family ,False,62197,0.0,0-2,1914522,43,RSG,3.25,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-426-F15,phage_AG-426-F15,True,Phage integrase family ,True,51663,1.0,0-2,1360204,92,Syto9-Prok,3.8,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902577075,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-891-J15,phage_AG-891-J15,True,Phage integrase family ,True,26640,0.0,0-2,1371188,57,RSG,1.94,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__Marisalimonas;s__,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,True,False
+AG-404-P10,phage_AG-404-P10,True,integrase ,False,33426,0.0,0-2,1396741,11,Syto9-Prok,2.39,d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__UBA1096;g__UBA1096;s__,Verrucomicrobiota__Verrucomicrobiia__Limisphaerales,False,False,False,False
+AG-892-P18,phage_AG-892-P18,True,integrase ,False,11559,0.0,0-2,723928,65,RSG,1.6,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__Pelagibacter_A sp902601705,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-892-K03,phage_AG-892-K03,True,integrase ,True,58942,0.0,0-2,772991,18,RSG,7.63,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Parasynechococcus;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-920-O19,phage_AG-920-O19,True,integrase arm-type DNA-binding domain-containing protein ,True,50471,0.0,0-2,1706379,34,Syto9-Prok,2.96,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-404-L21,phage_AG-404-L21,True,phage integrase ,False,39775,2.0,0-2,39175,0,Syto9-Prok,101.53,,,True,True,False,True
+AG-447-N17,phage_AG-447-N17,True,Phage integrase family ,False,27165,2.0,0-2,892038,57,Syto9-Prok,3.05,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902595745,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-464-P14,phage_AG-464-P14,True,Phage integrase family ,False,373150,4.0,3-10,369950,0,Syto9-Prok,100.86,,,True,True,False,True
+AG-892-C18,phage_AG-892-C18,True,Phage integrase family ,True,42918,1.0,0-2,1039657,91,RSG,4.13,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902616645,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-457-C09,phage_AG-457-C09,True,Integrase,False,21975,0.0,0-2,570532,50,Syto9-Prok,3.85,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-453-G02,phage_AG-453-G02,True,integrase ,True,45311,0.0,0-2,1547589,33,Syto9-Prok,2.93,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__UBA1014;s__,SAR324__SAR324__SAR324,False,False,True,False
+AG-359-A03,phage_AG-359-A03,True,integrase arm-type DNA-binding domain-containing protein ,False,18722,0.0,0-2,2679604,57,Syto9-Prok,0.7,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-914-O23,phage_AG-914-O23,True,Integrase,True,64796,0.0,0-2,1977747,53,Syto9-Prok,3.28,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-430-N21,phage_AG-430-N21,True,Integrase,True,17345,0.0,0-2,401409,0,Syto9-Prok,4.32,,,False,False,True,True
+AG-908-B21,phage_AG-908-B21,True,integrase ,True,66153,1.0,0-2,808876,57,Syto9-Prok,8.18,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902566785,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-897-C02,phage_AG-897-C02,True,Phage integrase family ,False,34065,1.0,0-2,1044678,73,RSG,3.26,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902574685,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-904-G11,phage_AG-904-G11,True,integrase ,True,57267,1.0,0-2,724409,59,Syto9-Prok,7.91,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902554995,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-892-J03,phage_AG-892-J03,True,Phage integrase family ,True,35345,1.0,0-2,1376173,95,RSG,2.57,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902618205,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-313-O04,phage_AG-313-O04,True,integrase ,False,34185,1.0,0-2,84887,0,Syto9-Prok,40.27,,,True,False,False,True
+AG-313-P02,phage_AG-313-P02,True,Phage integrase family ,False,17327,0.0,0-2,355818,23,Syto9-Prok,4.87,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AH-324-N20,phage_AH-324-N20,True,Phage integrase family ,True,27845,0.0,0-2,967913,62,Syto9-Prok,2.88,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-343-K16,phage_AG-343-K16,True,Phage integrase family ,False,44962,0.0,0-2,1941374,62,Syto9-Prok,2.32,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__GCA-002684695;g__GCA-002684695;s__GCA-002684695 sp902532475,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AG-461-C20,phage_AG-461-C20,True,integrase arm-type DNA-binding domain-containing protein ,True,15481,0.0,0-2,714364,14,Syto9-Prok,2.17,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CACIJG01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-410-M03,phageB_AG-410-M03,True,Phage integrase family ,False,30568,0.0,0-2,342981,8,Syto9-Prok,8.91,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003214935,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-410-M03,phageA_AG-410-M03,False,,True,235273,8.0,3-10,342981,8,Syto9-Prok,68.6,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003214935,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,True,False
+AG-439-N16,phage_AG-439-N16,True,integrase ,False,35824,0.0,0-2,907638,83,Syto9-Prok,3.95,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__Pelagibacter_A sp902591415,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-916-A18,phage_AG-916-A18,True,Phage integrase family ,True,41189,1.0,0-2,1242659,24,Syto9-Prok,3.31,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Puniceispirillaceae;g__UBA8309;s__,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,True,False
+AG-915-J10,phage_AG-915-J10,True,Phage integrase family ,True,39429,0.0,0-2,406455,9,Syto9-Prok,9.7,,,False,False,True,True
+AG-914-A07,phage_AG-914-A07,True,Phage integrase family ,True,45849,0.0,0-2,785440,53,Syto9-Prok,5.84,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__Pelagibacter_A sp902635225,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-439-C13,phage_AG-439-C13,True,Phage integrase family ,True,63406,2.0,0-2,989831,75,Syto9-Prok,6.41,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__AG-414-E02;s__AG-414-E02 sp902588625,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-319-F15,phage_AG-319-F15,True,integrase arm-type DNA-binding domain-containing protein ,False,22886,0.0,0-2,2393638,65,Syto9-Prok,0.96,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CABZJG01;s__CABZJG01 sp902512685,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-904-C11,phage_AG-904-C11,True,integrase arm-type DNA-binding domain-containing protein ,True,25405,0.0,0-2,1690637,60,Syto9-Prok,1.5,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CACIJG01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-319-J10,phage_AG-319-J10,True,Phage integrase family ,False,48924,2.0,0-2,105366,0,Syto9-Prok,46.43,,,True,False,False,True
+AG-899-J14,phage_AG-899-J14,True,Phage integrase family ,True,18556,0.0,0-2,854584,53,RSG,2.17,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp000635495,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-319-E20,phage_AG-319-E20,True,Phage integrase family ,False,73112,0.0,0-2,1123459,49,Syto9-Prok,6.51,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-002733185;s__,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-911-O08,phage_AG-911-O08,True,Phage integrase family ,True,77492,1.0,0-2,920578,59,Syto9-Prok,8.42,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902633125,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-439-M17,phage_AG-439-M17,True,integrase ,False,40766,0.0,0-2,433933,42,Syto9-Prok,9.39,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__AG-414-E02;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-914-B08,phage_AG-914-B08,True,site-specific integrase ,True,25080,0.0,0-2,483568,0,Syto9-Prok,5.19,,,False,False,True,True
+AG-912-D17,phage_AG-912-D17,True,integrase ,True,22522,0.0,0-2,954469,86,Syto9-Prok,2.36,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__Pelagibacter_A sp902582165,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-911-F23,phage_AG-911-F23,True,Integrase,True,78435,1.0,0-2,749509,46,Syto9-Prok,10.46,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902615045,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-470-N06,phage_AG-470-N06,True,integrase ,True,65487,0.0,0-2,967453,31,Syto9-Prok,6.77,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__;s__,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,True,False
+AG-895-P08,phage_AG-895-P08,True,Phage integrase family ,True,24578,0.0,0-2,776102,38,RSG,3.17,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-359-L15,phage_AG-359-L15,True,integrase arm-type DNA-binding domain-containing protein ,False,28368,0.0,0-2,2171763,51,Syto9-Prok,1.31,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-365-F22,phage_AG-365-F22,True,site-specific integrase ,False,25791,0.0,0-2,567995,20,Syto9-Prok,4.54,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CACIIZ01;s__CACIIZ01 sp902614945,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-365-D18,phage_AG-365-D18,True,Integrase,True,40609,0.0,0-2,959186,68,Syto9-Prok,4.23,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__AG-414-E02;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AH-287-K15,phage_AH-287-K15,True,putative integrase ,False,16542,2.0,0-2,491383,23,Syto9-Prok,3.37,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,False,False
+AG-897-D14,phage_AG-897-D14,True,Phage integrase family ,False,13848,2.0,0-2,310963,27,RSG,4.45,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__UBA724;s__UBA724 sp902566635,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-896-M21,phage_AG-896-M21,True,Integrase,True,53947,0.0,0-2,966325,65,RSG,5.58,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__HIMB59;g__HIMB59;s__HIMB59 sp902522155,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,True,False
+AG-453-N02,phage_AG-453-N02,True,Phage integrase family ,True,39410,2.0,0-2,1253820,77,Syto9-Prok,3.14,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__AG-337-I02 sp902600225,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,True,False
+AG-895-F09,phage_AG-895-F09,True,Phage integrase family ,False,16144,0.0,0-2,1605130,41,RSG,1.01,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Puniceispirillaceae;g__UBA8309;s__UBA8309 sp016780765,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AH-326-G03,phage_AH-326-G03,True,putative integrase ,True,62335,1.0,0-2,909003,44,Syto9-Prok,6.86,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,True,False
+AG-896-J21,phage_AG-896-J21,True,Phage integrase family ,True,27660,0.0,0-2,916526,57,RSG,3.02,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902634885,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-453-A04,phage_AG-453-A04,True,Phage integrase family ,False,35887,0.0,0-2,1102546,22,Syto9-Prok,3.25,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__UBA1014;s__UBA1014 sp001469005,SAR324__SAR324__SAR324,False,False,False,False
+AG-365-B23,phage_AG-365-B23,True,Phage integrase family ,True,84624,0.0,0-2,1289361,37,Syto9-Prok,6.56,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Caulobacterales;f__Maricaulaceae;g__Oceanicaulis;s__Oceanicaulis sp030733545,Pseudomonadota__Alphaproteobacteria__Caulobacterales,False,False,True,False
+AG-414-J07,phage_AG-414-J07,True,phage integrase ,True,239670,4.0,3-10,266104,0,Syto9-Prok,90.07,,,True,True,True,True
+AG-895-E20,phage_AG-895-E20,True,Phage integrase family ,True,20477,0.0,0-2,711148,54,RSG,2.88,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902558445,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-896-G21,phage_AG-896-G21,True,integrase arm-type DNA-binding domain-containing protein ,True,51428,0.0,0-2,1164533,32,RSG,4.42,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-917-O13,phage_AG-917-O13,True,integrase ,False,10597,0.0,0-2,518241,50,Syto9-Prok,2.04,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-900-N03,phage_AG-900-N03,True,Phage integrase family ,False,27495,0.0,0-2,924698,41,RSG,2.97,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp000635495,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-901-N23,phage_AG-901-N23,True,Phage integrase family ,True,55293,0.0,0-2,580965,52,Syto9-Prok,9.52,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-359-M14,phage_AG-359-M14,True,site-specific integrase ,False,139580,6.0,3-10,144510,0,Syto9-Prok,96.59,,,True,True,False,True
+AG-422-M20,phage_AG-422-M20,True,Phage integrase family ,False,34395,0.0,0-2,978847,53,Syto9-Prok,3.51,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902574405,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AH-321-A23,phage_AH-321-A23,True,integrase ,False,58674,3.0,3-10,359970,25,Syto9-Prok,16.3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902595565,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-920-D06,phage_AG-920-D06,True,putative integrase/recombinase protein ,False,18900,1.0,0-2,836976,0,Syto9-Prok,2.26,,,False,False,False,True
+AG-892-F15,phage_AG-892-F15,True,integrase ,True,43820,2.0,0-2,1397227,99,RSG,3.14,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902617415,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-901-I05,phage_AG-901-I05,True,Phage integrase family ,False,21830,0.0,0-2,678207,14,Syto9-Prok,3.22,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Parasynechococcus;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-359-N20,phage_AG-359-N20,True,phage integrase ,False,73200,0.0,0-2,75645,0,Syto9-Prok,96.77,,,True,True,False,True
+AG-470-O10,phage_AG-470-O10,True,Phage integrase family ,True,54035,1.0,0-2,1125476,80,Syto9-Prok,4.8,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902611145,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-422-F21,phage_AG-422-F21,True,putative integrase ,False,630962,18.0,>10,624362,0,Syto9-Prok,101.06,,,True,True,False,True
+AG-410-P02,phage_AG-410-P02,False,,True,145694,5.0,3-10,256322,8,Syto9-Prok,56.84,,,True,False,True,True
+AG-410-L06,phageB_AG-410-L06,False,,False,274924,15.0,>10,474819,0,Syto9-Prok,57.9,,,True,False,False,True
+AG-410-L06,phageA_AG-410-L06,False,,False,196858,2.0,0-2,474819,0,Syto9-Prok,41.46,,,True,False,False,True
+AG-410-N09,phageA_AG-410-N09,False,,True,782904,27.0,>10,1450180,1,Syto9-Prok,53.99,,,True,False,True,True
+AG-410-N09,phageB_AG-410-N09,False,,True,320908,5.0,3-10,1450180,1,Syto9-Prok,22.13,,,True,False,True,True
+AG-410-N09,phageC_AG-410-N09,False,,True,227626,4.0,3-10,1450180,1,Syto9-Prok,15.7,,,False,False,True,True
+AG-410-E16,phage_AG-410-E16,False,,False,55541,0.0,0-2,210272,0,Syto9-Prok,26.41,,,True,False,False,True
+AG-410-G05,phageB_AG-410-G05,False,,False,158659,8.0,3-10,473725,10,Syto9-Prok,33.49,,,True,False,False,True
+AG-410-G05,phageC_AG-410-G05,False,,False,69830,0.0,0-2,473725,10,Syto9-Prok,14.74,,,False,False,False,True
+AG-410-G05,phageA_AG-410-G05,False,,False,136173,0.0,0-2,473725,10,Syto9-Prok,28.75,,,True,False,False,True
+AG-404-J19,phage_AG-404-J19,False,,True,149505,2.0,0-2,146905,0,Syto9-Prok,101.77,,,True,True,True,True
+AG-360-N17,phage_AG-360-N17,False,,False,23589,0.0,0-2,22989,0,Syto9-Prok,102.61,,,True,True,False,True
+AG-359-P23,phage_AG-359-P23,False,,True,96808,1.0,0-2,95408,0,Syto9-Prok,101.47,,,True,True,True,True
+AG-359-J16,phage_AG-359-J16,False,,True,156732,9.0,3-10,153732,0,Syto9-Prok,101.95,,,True,True,True,True
+AG-343-K11,phage_AG-343-K11,False,,False,120131,0.0,0-2,742478,47,Syto9-Prok,16.18,,,False,False,False,True
+AG-343-J18,phage_AG-343-J18,False,,False,62200,0.0,0-2,192936,0,Syto9-Prok,32.24,,,True,False,False,True
+AG-343-P16,phage_AG-343-P16,False,,True,425970,18.0,>10,451125,0,Syto9-Prok,94.42,,,True,True,True,True
+AG-343-E13,phage_AG-343-E13,False,,False,16401,0.0,0-2,234479,28,Syto9-Prok,6.99,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__GCA-2704625;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-343-B16,phage_AG-343-B16,False,,True,188669,6.0,3-10,187469,0,Syto9-Prok,100.64,,,True,True,True,True
+AG-337-I11,phage_AG-337-I11,False,,True,66505,1.0,0-2,1882126,68,Syto9-Prok,3.53,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CABZJG01;s__CABZJG01 sp902525995,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-333-F18,phage_AG-333-F18,False,,True,36611,1.0,0-2,515038,24,Syto9-Prok,7.11,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_B;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-333-F22,phage_AG-333-F22,False,,True,58337,3.0,3-10,1127210,17,Syto9-Prok,5.18,d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__UBA1096;g__UBA1096;s__,Verrucomicrobiota__Verrucomicrobiia__Limisphaerales,False,False,True,False
+AG-325-L04,phage_AG-325-L04,False,,True,120276,3.0,3-10,144024,0,Syto9-Prok,83.51,,,True,True,True,True
+AG-404-F18,phage_AG-404-F18,False,,False,27716,0.0,0-2,43060,0,Syto9-Prok,64.37,,,True,False,False,True
+AG-404-I05,phage_AG-404-I05,False,,False,103108,5.0,3-10,102308,0,Syto9-Prok,100.78,,,True,True,False,True
+AG-404-G18,phage_AG-404-G18,False,,False,22120,0.0,0-2,1741508,66,Syto9-Prok,1.27,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__CACIIZ01;s__CACIIZ01 sp902562285,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-404-I02,phage_AG-404-I02,False,,True,19339,0.0,0-2,1067277,41,Syto9-Prok,1.81,d__Bacteria;p__Marinisomatota;c__Marinisomatia;o__Marinisomatales;f__UBA1611;g__CACEUX01;s__CACEUX01 sp913020665,Marinisomatota__Marinisomatia__Marinisomatales,False,False,True,False
+AG-404-G13,phage_AG-404-G13,False,,False,48065,3.0,3-10,46865,0,Syto9-Prok,102.56,,,True,True,False,True
+AG-390-F11,phage_AG-390-F11,False,,True,38151,0.0,0-2,560963,39,Syto9-Prok,6.8,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp003209915,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-365-A09,phage_AG-365-A09,False,,True,466723,10.0,3-10,463123,0,Syto9-Prok,100.78,,,True,True,True,True
+AG-365-A06,phage_AG-365-A06,False,,False,44852,0.0,0-2,44452,0,Syto9-Prok,100.9,,,True,True,False,True
+AG-365-B08,phage_AG-365-B08,False,,False,38892,0.0,0-2,128850,0,Syto9-Prok,30.18,,,True,False,False,True
+AG-410-L22,phageA_AG-410-L22,False,,True,390585,3.0,3-10,1193883,5,Syto9-Prok,32.72,,,True,False,True,True
+AG-410-L22,phageC_AG-410-L22,False,,False,138243,3.0,3-10,1193883,5,Syto9-Prok,11.58,,,False,False,True,True
+AG-313-C05,phage_AG-313-C05,False,,True,155751,2.0,0-2,1429042,42,Syto9-Prok,10.9,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Psychroserpens;s__,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,True,False
+AG-422-C02,phage_AG-422-C02,False,,False,18807,0.0,0-2,682985,34,Syto9-Prok,2.75,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-422-F23,phage_AG-422-F23,False,,False,37725,0.0,0-2,36925,0,Syto9-Prok,102.17,,,True,True,False,True
+AG-422-A18,phage_AG-422-A18,False,,False,113355,2.0,0-2,111355,0,Syto9-Prok,101.8,,,True,True,False,True
+AG-422-E11,phage_AG-422-E11,False,,True,95940,1.0,0-2,94540,0,Syto9-Prok,101.48,,,True,True,True,True
+AG-422-P03,phage_AG-422-P03,False,,False,106853,1.0,0-2,283074,7,Syto9-Prok,37.75,,,True,False,False,True
+AG-422-K09,phage_AG-422-K09,False,,True,456508,13.0,>10,449708,0,Syto9-Prok,101.51,,,True,True,True,True
+AG-422-A08,phage_AG-422-A08,False,,True,25760,0.0,0-2,137507,7,Syto9-Prok,18.73,,,False,False,True,True
+AG-422-K04,phageB_AG-422-K04,False,,False,188418,2.0,0-2,469762,0,Syto9-Prok,40.11,,,True,False,True,True
+AG-422-K04,phageA_AG-422-K04,False,,True,271802,12.0,>10,469762,0,Syto9-Prok,57.86,,,True,False,True,True
+AG-422-F03,phageB_AG-422-F03,False,,False,507698,18.0,>10,762506,0,Syto9-Prok,66.58,,,True,False,True,True
+AG-422-F03,phageA_AG-422-F03,False,,True,261208,3.0,3-10,762506,0,Syto9-Prok,34.26,,,True,False,True,True
+AG-422-M22,phage_AG-422-M22,False,,False,25015,0.0,0-2,24215,0,Syto9-Prok,103.3,,,True,True,False,True
+AG-422-A06,phage_AG-422-A06,False,,False,148630,2.0,0-2,147030,0,Syto9-Prok,101.09,,,True,True,False,True
+AG-422-F07,phageA_AG-422-F07,False,,True,454692,17.0,>10,511361,0,Syto9-Prok,88.92,,,True,True,True,True
+AG-422-F07,phageB_AG-422-F07,False,,False,59069,1.0,0-2,511361,0,Syto9-Prok,11.55,,,False,False,True,True
+AG-422-G20,phage_AG-422-G20,False,,False,50233,2.0,0-2,805125,49,Syto9-Prok,6.24,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A marinus_L,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-422-N02,phage_AG-422-N02,False,,False,45852,1.0,0-2,50023,0,Syto9-Prok,91.66,,,True,True,False,True
+AG-422-E06,phage_AG-422-E06,False,,False,145386,5.0,3-10,144786,0,Syto9-Prok,100.41,,,True,True,False,True
+AG-410-E04,phage_AG-410-E04,False,,False,65422,0.0,0-2,71759,0,Syto9-Prok,91.17,,,True,True,False,True
+AG-410-O06,phageA_AG-410-O06,False,,True,111870,2.0,0-2,136549,0,Syto9-Prok,81.93,,,True,True,True,True
+AG-410-O06,phageB_AG-410-O06,False,,False,19642,1.0,0-2,136549,0,Syto9-Prok,14.38,,,False,False,True,True
+AG-410-P15,phage_AG-410-P15,False,,True,271694,2.0,0-2,1195710,78,Syto9-Prok,22.72,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__GCA-2704625;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-410-C21,phage_AG-410-C21,False,,False,31017,4.0,3-10,30217,0,Syto9-Prok,102.65,,,True,True,False,True
+AG-410-D11,phage_AG-410-D11,False,,True,326640,2.0,0-2,326240,0,Syto9-Prok,100.12,,,True,True,True,True
+AG-410-K11,phage_AG-410-K11,False,,False,55569,0.0,0-2,3136547,83,Syto9-Prok,1.77,d__Bacteria;p__Planctomycetota;c__Planctomycetia;o__Pirellulales;f__Lacipirellulaceae;g__Bythopirellula;s__Bythopirellula sp963935315,Planctomycetota__Planctomycetia__Pirellulales,False,False,False,False
+AG-410-N02,phage_AG-410-N02,False,,False,36757,0.0,0-2,36557,0,Syto9-Prok,100.55,,,True,True,False,True
+AG-414-I23,phage_AG-414-I23,False,,False,137730,6.0,3-10,136530,0,Syto9-Prok,100.88,,,True,True,False,True
+AG-414-F11,phage_AG-414-F11,False,,False,36393,1.0,0-2,35793,0,Syto9-Prok,101.68,,,True,True,False,True
+AG-414-C05,phageC_AG-414-C05,False,,False,108669,0.0,0-2,463177,0,Syto9-Prok,23.46,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Poseidoniaceae;g__Poseidonia;s__Poseidonia sp964014905,Thermoplasmatota__Poseidoniia__Poseidoniales,True,False,False,False
+AG-414-C05,phageA_AG-414-C05,False,,False,206640,9.0,3-10,463177,0,Syto9-Prok,44.61,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Poseidoniaceae;g__Poseidonia;s__Poseidonia sp964014905,Thermoplasmatota__Poseidoniia__Poseidoniales,True,False,False,False
+AG-414-C05,phageB_AG-414-C05,False,,False,89045,0.0,0-2,463177,0,Syto9-Prok,19.22,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Poseidoniaceae;g__Poseidonia;s__Poseidonia sp964014905,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AG-414-C10,phage_AG-414-C10,False,,False,78810,0.0,0-2,78210,0,Syto9-Prok,100.77,,,True,True,False,True
+AG-414-I03,phage_AG-414-I03,False,,False,91884,1.0,0-2,90684,0,Syto9-Prok,101.32,,,True,True,False,True
+AG-414-B23,phage_AG-414-B23,False,,False,57668,0.0,0-2,65166,0,Syto9-Prok,88.49,,,True,True,False,True
+AG-414-C13,phage_AG-414-C13,False,,False,79976,0.0,0-2,78576,0,Syto9-Prok,101.78,,,True,True,False,True
+AG-414-C15,phage_AG-414-C15,False,,False,23537,0.0,0-2,22737,0,Syto9-Prok,103.52,,,True,True,False,True
+AG-414-O23,phage_AG-414-O23,False,,False,172794,4.0,3-10,171794,0,Syto9-Prok,100.58,,,True,True,False,True
+AH-324-B02,phage_AH-324-B02,False,,True,56834,1.0,0-2,59121,0,Syto9-Prok,96.13,,,True,True,True,True
+AG-457-P10,phage_AG-457-P10,False,,True,78592,5.0,3-10,77192,0,Syto9-Prok,101.81,,,True,True,True,True
+AG-461-J13,phage_AG-461-J13,False,,False,29812,0.0,0-2,1212701,33,Syto9-Prok,2.46,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-461-G14,phage_AG-461-G14,False,,False,28752,1.0,0-2,28352,0,Syto9-Prok,101.41,,,True,True,False,True
+AG-461-F04,phage_AG-461-F04,False,,False,49690,0.0,0-2,463814,28,Syto9-Prok,10.71,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003279925,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-457-K16,phageB_AG-457-K16,False,,False,78986,2.0,0-2,188045,0,Syto9-Prok,42.0,,,True,False,False,True
+AG-457-K16,phageC_AG-457-K16,False,,False,47991,0.0,0-2,188045,0,Syto9-Prok,25.52,,,True,False,False,True
+AG-457-C07,phage_AG-457-C07,False,,False,139574,9.0,3-10,137574,0,Syto9-Prok,101.45,,,True,True,False,True
+AG-457-A06,phage_AG-457-A06,False,,False,39160,0.0,0-2,37960,0,Syto9-Prok,103.16,,,True,True,False,True
+AG-457-P14,phage_AG-457-P14,False,,False,44741,0.0,0-2,47853,0,Syto9-Prok,93.5,,,True,True,False,True
+AG-457-M18,phage_AG-457-M18,False,,False,37802,0.0,0-2,37002,0,Syto9-Prok,102.16,,,True,True,False,True
+AG-457-G07,phage_AG-457-G07,False,,False,48333,0.0,0-2,47533,0,Syto9-Prok,101.68,,,True,True,False,True
+AG-457-D14,phage_AG-457-D14,False,,False,53492,1.0,0-2,67450,0,Syto9-Prok,79.31,,,True,False,False,True
+AG-457-C17,phage_AG-457-C17,False,,False,164065,4.0,3-10,180823,4,Syto9-Prok,90.73,,,True,True,False,True
+AG-313-E05,phage_AG-313-E05,False,,True,145990,4.0,3-10,142790,0,Syto9-Prok,102.24,,,True,True,True,True
+AG-464-L14,phage_AG-464-L14,False,,False,45817,1.0,0-2,43217,0,Syto9-Prok,106.02,,,True,True,False,True
+AG-464-M19,phage_AG-464-M19,False,,False,23857,0.0,0-2,23457,0,Syto9-Prok,101.71,,,True,True,False,True
+AG-461-L05,phage_AG-461-L05,False,,False,52749,2.0,0-2,51549,0,Syto9-Prok,102.33,,,True,True,False,True
+AG-464-K14,phage_AG-464-K14,False,,False,11301,2.0,0-2,142428,6,Syto9-Prok,7.93,d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__Nitrosopumilaceae;g__Nitrosopelagicus;s__,Thermoproteota__Nitrososphaeria__Nitrososphaerales,False,False,False,False
+AG-464-J23,phage_AG-464-J23,False,,False,42862,2.0,0-2,41862,0,Syto9-Prok,102.39,,,True,True,False,True
+AG-464-J15,phage_AG-464-J15,False,,False,15791,0.0,0-2,766998,14,Syto9-Prok,2.06,d__Bacteria;p__Myxococcota;c__UBA9042;o__GCA-2863065;f__GCA-2863065;g__;s__,Myxococcota__UBA9042__GCA-2863065,False,False,False,False
+AG-464-J03,phage_AG-464-J03,False,,False,10331,0.0,0-2,616487,60,Syto9-Prok,1.68,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__AG-414-E02;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-464-J02,phage_AG-464-J02,False,,False,28084,0.0,0-2,950574,61,Syto9-Prok,2.95,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902556825,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-464-I21,phage_AG-464-I21,False,,True,200006,1.0,0-2,199406,0,Syto9-Prok,100.3,,,True,True,True,True
+AG-464-G22,phage_AG-464-G22,False,,False,32063,2.0,0-2,31863,0,Syto9-Prok,100.63,,,True,True,False,True
+AG-464-C04,phage_AG-464-C04,False,,False,29738,0.0,0-2,780896,50,Syto9-Prok,3.81,d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__Nitrosopumilaceae;g__Nitrosopelagicus;s__,Thermoproteota__Nitrososphaeria__Nitrososphaerales,False,False,False,False
+AG-464-B22,phage_AG-464-B22,False,,False,24555,2.0,0-2,582138,37,Syto9-Prok,4.22,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__Thalassarchaeum;s__Thalassarchaeum betae_B,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AG-464-A02,phage_AG-464-A02,False,,False,21302,0.0,0-2,734214,65,Syto9-Prok,2.9,d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__Nitrosopumilaceae;g__Nitrosopelagicus;s__,Thermoproteota__Nitrososphaeria__Nitrososphaerales,False,False,False,False
+AG-461-N07,phage_AG-461-N07,False,,False,54788,0.0,0-2,436692,32,Syto9-Prok,12.55,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__TMED113;g__GCA-2696965;s__GCA-2696965 sp002171975,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-447-A07,phage_AG-447-A07,False,,True,290054,3.0,3-10,292684,2,Syto9-Prok,99.1,,,True,True,True,True
+AG-447-K18,phage_AG-447-K18,False,,False,21975,2.0,0-2,386189,11,Syto9-Prok,5.69,,,False,False,False,True
+AG-447-G13,phage_AG-447-G13,False,,False,44507,1.0,0-2,43907,0,Syto9-Prok,101.37,,,True,True,False,True
+AG-447-E23,phage_AG-447-E23,False,,False,186594,8.0,3-10,1042045,70,Syto9-Prok,17.91,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902566785,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-447-E13,phage_AG-447-E13,False,,False,66034,0.0,0-2,65834,0,Syto9-Prok,100.3,,,True,True,False,True
+AG-447-E05,phage_AG-447-E05,False,,False,118380,0.0,0-2,2356095,58,Syto9-Prok,5.02,d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__UBA1096;g__UBA1096;s__UBA1096 sp002170545,Verrucomicrobiota__Verrucomicrobiia__Limisphaerales,False,False,False,False
+AG-447-D18,phage_AG-447-D18,False,,False,38616,0.0,0-2,40729,0,Syto9-Prok,94.81,,,True,True,False,True
+AG-447-B13,phage_AG-447-B13,False,,False,25483,0.0,0-2,27043,0,Syto9-Prok,94.23,,,True,True,False,True
+AG-447-A15,phage_AG-447-A15,False,,False,51889,2.0,0-2,51689,0,Syto9-Prok,100.39,,,True,True,False,True
+AG-457-B18,phage_AG-457-B18,False,,False,29275,1.0,0-2,28675,0,Syto9-Prok,102.09,,,True,True,False,True
+AG-439-M08,phage_AG-439-M08,False,,False,117269,2.0,0-2,115669,0,Syto9-Prok,101.38,,,True,True,False,True
+AG-439-K17,phage_AG-439-K17,False,,False,45536,0.0,0-2,394110,35,Syto9-Prok,11.55,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902543245,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-439-I03,phage_AG-439-I03,False,,False,63081,3.0,3-10,799032,43,Syto9-Prok,7.89,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_B;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-447-L21,phage_AG-447-L21,False,,False,62606,1.0,0-2,192028,8,Syto9-Prok,32.6,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__MGIIb-O5;s__MGIIb-O5 sp002501805,Thermoplasmatota__Poseidoniia__Poseidoniales,True,False,False,False
+AG-457-B17,phage_AG-457-B17,False,,False,62833,2.0,0-2,904411,61,Syto9-Prok,6.95,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-457-A21,phage_AG-457-A21,False,,False,152176,1.0,0-2,204478,5,Syto9-Prok,74.42,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_B;s__Prochlorococcus_B marinus_B,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,False,False
+AG-453-O18,phage_AG-453-O18,False,,False,37961,0.0,0-2,48060,0,Syto9-Prok,78.99,,,True,False,False,True
+AG-453-O08,phage_AG-453-O08,False,,False,66215,2.0,0-2,64615,0,Syto9-Prok,102.48,,,True,True,False,True
+AG-453-N23,phage_AG-453-N23,False,,False,57002,1.0,0-2,152504,6,Syto9-Prok,37.38,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902585665,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,True,False,False,False
+AG-453-M05,phage_AG-453-M05,False,,False,35107,0.0,0-2,196204,13,Syto9-Prok,17.89,,,False,False,False,True
+AG-453-D04,phage_AG-453-D04,False,,False,38110,1.0,0-2,389989,23,Syto9-Prok,9.77,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-453-B21,phage_AG-453-B21,False,,False,90452,3.0,3-10,89452,0,Syto9-Prok,101.12,,,True,True,False,True
+AG-453-A14,phage_AG-453-A14,False,,False,36450,2.0,0-2,35650,0,Syto9-Prok,102.24,,,True,True,False,True
+AG-470-A17,phage_AG-470-A17,False,,False,19872,1.0,0-2,641026,36,Syto9-Prok,3.1,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-337-J18,phage_AG-337-J18,False,,False,53752,4.0,3-10,1096772,53,Syto9-Prok,4.9,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902526435,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-337-F21,phage_AG-337-F21,False,,False,26896,0.0,0-2,1715669,47,Syto9-Prok,1.57,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-333-J23,phage_AG-333-J23,False,,True,101678,3.0,3-10,330404,12,Syto9-Prok,30.77,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_B;s__Prochlorococcus_B marinus_B,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,True,False
+AG-325-I09,phage_AG-325-I09,False,,False,37146,0.0,0-2,1367936,86,Syto9-Prok,2.72,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Eutrophosalina;s__Eutrophosalina sp003331885,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-319-K21,phage_AG-319-K21,False,,False,30063,0.0,0-2,777573,52,Syto9-Prok,3.87,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-2700405;s__GCA-2700405 sp004213965,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-319-G21,phage_AG-319-G21,False,,False,46593,1.0,0-2,656460,49,Syto9-Prok,7.1,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AH-326-E20,phage_AH-326-E20,False,,True,151526,2.0,0-2,151126,0,Syto9-Prok,100.26,,,True,True,True,True
+AH-326-E17,phage_AH-326-E17,False,,True,148634,0.0,0-2,147434,0,Syto9-Prok,100.81,,,True,True,True,True
+AH-326-C17,phage_AH-326-C17,False,,True,93326,1.0,0-2,656320,23,Syto9-Prok,14.22,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__MGIIb-P;s__MGIIb-P sp002498455,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,True,False
+AH-324-M11,phage_AH-324-M11,False,,False,146974,0.0,0-2,193210,0,Syto9-Prok,76.07,,,True,False,False,True
+AH-287-K11,phage_AH-287-K11,False,,True,151451,1.0,0-2,159648,0,Syto9-Prok,94.87,,,True,True,True,True
+AH-324-J03,phage_AH-324-J03,False,,True,24704,2.0,0-2,594299,0,Syto9-Prok,4.16,,,False,False,True,True
+AH-324-F13,phage_AH-324-F13,False,,True,218058,0.0,0-2,229955,0,Syto9-Prok,94.83,,,True,True,True,True
+AH-321-M02,phage_AH-321-M02,False,,True,180412,1.0,0-2,210907,0,Syto9-Prok,85.54,,,True,True,True,True
+AH-321-G10,phage_AH-321-G10,False,,False,76582,0.0,0-2,95815,0,Syto9-Prok,79.93,,,True,False,False,True
+AH-287-I14,phage_AH-287-I14,False,,False,12778,1.0,0-2,1444879,77,Syto9-Prok,0.88,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__BACL11;g__GCA-002715885;s__GCA-002715885 sp002715885,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AH-287-N09,phage_AH-287-N09,False,,True,100622,0.0,0-2,128466,0,Syto9-Prok,78.33,,,True,False,True,True
+AH-287-M17,phage_AH-287-M17,False,,True,54479,0.0,0-2,52879,0,Syto9-Prok,103.03,,,True,True,True,True
+AG-365-E21,phage_AG-365-E21,False,,False,19005,0.0,0-2,440672,7,Syto9-Prok,4.31,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__UBA8653;s__UBA8653 sp002705085,Planctomycetota__Phycisphaerae__Phycisphaerales,False,False,False,False
+AH-287-P11,phage_AH-287-P11,False,,False,46835,1.0,0-2,798536,0,Syto9-Prok,5.87,,,False,False,False,True
+AH-287-J11,phage_AH-287-J11,False,,False,55030,0.0,0-2,113440,4,Syto9-Prok,48.51,,,True,False,False,True
+AG-464-F14,phage_AG-464-F14,False,,False,37545,0.0,0-2,1094949,18,Syto9-Prok,3.43,d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Limisphaerales;f__UBA1096;g__UBA1096;s__,Verrucomicrobiota__Verrucomicrobiia__Limisphaerales,False,False,False,False
+AG-435-E13,phage_AG-435-E13,False,,False,43063,1.0,0-2,795393,50,Syto9-Prok,5.41,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AH-287-J19,phage_AH-287-J19,False,,True,88113,1.0,0-2,88983,0,Syto9-Prok,99.02,,,True,True,True,True
+AG-898-N17,phage_AG-898-N17,False,,True,286433,5.0,3-10,285233,0,RSG,100.42,,,True,True,True,True
+AG-911-A11,phage_AG-911-A11,False,,False,28244,0.0,0-2,2021319,41,Syto9-Prok,1.4,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LGRT01;s__LGRT01 sp016778765,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,False,False
+AG-908-C14,phage_AG-908-C14,False,,False,33338,2.0,0-2,32338,0,Syto9-Prok,103.09,,,True,True,False,True
+AG-905-O11,phage_AG-905-O11,False,,False,21887,0.0,0-2,340717,7,Syto9-Prok,6.42,,,False,False,False,True
+AG-905-M18,phage_AG-905-M18,False,,True,34960,0.0,0-2,903251,80,Syto9-Prok,3.87,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902560185,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-901-N08,phage_AG-901-N08,False,,False,65586,2.0,0-2,70035,0,Syto9-Prok,93.65,,,True,True,False,True
+AG-900-F22,phage_AG-900-F22,False,,False,14231,0.0,0-2,352203,4,RSG,4.04,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp000635495,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-899-J05,phage_AG-899-J05,False,,False,66598,1.0,0-2,931219,35,RSG,7.15,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__Marisalimonas;s__Marisalimonas sp902618025,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AG-895-P04,phage_AG-895-P04,False,,False,28188,0.0,0-2,268750,19,RSG,10.49,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__TMED96;s__,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AH-287-E02,phage_AH-287-E02,False,,False,207514,1.0,0-2,206314,0,Syto9-Prok,100.58,,,True,True,False,True
+AG-891-K07,phage_AG-891-K07,False,,True,22293,1.0,0-2,893633,53,RSG,2.49,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003280965,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-470-P20,phage_AG-470-P20,False,,True,45594,0.0,0-2,2359193,52,Syto9-Prok,1.93,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__LFER01 sp902633655,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-470-O07,phage_AG-470-O07,False,,False,11416,0.0,0-2,1355639,60,Syto9-Prok,0.84,d__Bacteria;p__Marinisomatota;c__Marinisomatia;o__Marinisomatales;f__UBA1611;g__GCA-2691785;s__GCA-2691785 sp902611135,Marinisomatota__Marinisomatia__Marinisomatales,False,False,False,False
+AG-470-L10,phage_AG-470-L10,False,,False,15019,0.0,0-2,400432,24,Syto9-Prok,3.75,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-470-G20,phage_AG-470-G20,False,,True,161666,2.0,0-2,161466,0,Syto9-Prok,100.12,,,True,True,True,True
+AG-470-G06,phage_AG-470-G06,False,,False,50745,0.0,0-2,423104,21,Syto9-Prok,11.99,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__HIMB114;s__HIMB114 sp003209195,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-470-E04,phage_AG-470-E04,False,,True,43848,0.0,0-2,2763286,65,Syto9-Prok,1.59,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Chitinophagales;f__Saprospiraceae;g__GYS-P2D;s__GYS-P2D sp902609095,Bacteroidota__Bacteroidia__Chitinophagales,False,False,True,False
+AG-913-D15,phage_AG-913-D15,False,,False,200629,1.0,0-2,199629,0,Syto9-Prok,100.5,,,True,True,False,True
+AG-913-I21,phage_AG-913-I21,False,,False,113844,0.0,0-2,111844,0,Syto9-Prok,101.79,,,True,True,False,True
+AG-920-O22,phage_AG-920-O22,False,,True,111008,1.0,0-2,109608,0,Syto9-Prok,101.28,,,True,True,True,True
+AG-920-J21,phage_AG-920-J21,False,,True,54182,1.0,0-2,66027,0,Syto9-Prok,82.06,,,True,True,True,True
+AG-920-F02,phage_AG-920-F02,False,,False,95077,4.0,3-10,94077,0,Syto9-Prok,101.06,,,True,True,False,True
+AG-919-N05,phage_AG-919-N05,False,,False,35654,1.0,0-2,111901,0,Syto9-Prok,31.86,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__UBA8653;s__UBA8653 sp002862275,Planctomycetota__Phycisphaerae__Phycisphaerales,True,False,False,False
+AG-919-D15,phage_AG-919-D15,False,,True,27048,0.0,0-2,40699,0,Syto9-Prok,66.46,,,True,False,True,True
+AG-917-K09,phage_AG-917-K09,False,,False,11359,0.0,0-2,79091,0,Syto9-Prok,14.36,,,False,False,False,True
+AG-917-D20,phage_AG-917-D20,False,,True,45295,0.0,0-2,1179388,75,Syto9-Prok,3.84,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-917-B09,phage_AG-917-B09,False,,False,10154,0.0,0-2,1355609,83,Syto9-Prok,0.75,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902600475,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-916-K08,phage_AG-916-K08,False,,False,57717,0.0,0-2,56917,0,Syto9-Prok,101.41,,,True,True,False,True
+AG-916-E18,phage_AG-916-E18,False,,False,19136,0.0,0-2,842671,55,Syto9-Prok,2.27,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp000635495,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-916-C16,phage_AG-916-C16,False,,False,19380,0.0,0-2,43761,0,Syto9-Prok,44.29,,,True,False,False,True
+AG-916-B16,phage_AG-916-B16,False,,False,72052,0.0,0-2,1293180,81,Syto9-Prok,5.57,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003280965,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-916-B03,phage_AG-916-B03,False,,True,35573,0.0,0-2,746626,60,Syto9-Prok,4.76,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902635975,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-915-J17,phage_AG-915-J17,False,,True,90286,0.0,0-2,88886,0,Syto9-Prok,101.58,,,True,True,True,True
+AG-915-E17,phage_AG-915-E17,False,,False,76106,0.0,0-2,124961,0,Syto9-Prok,60.9,,,True,False,False,True
+AG-914-E13,phage_AG-914-E13,False,,False,56494,0.0,0-2,81784,0,Syto9-Prok,69.08,,,True,False,False,True
+AG-913-J16,phage_AG-913-J16,False,,True,71364,2.0,0-2,887572,33,Syto9-Prok,8.04,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003280965,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-426-D16,phage_AG-426-D16,False,,False,10339,0.0,0-2,1292573,79,Syto9-Prok,0.8,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902576415,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-439-A17,phage_AG-439-A17,False,,False,32975,0.0,0-2,1023225,70,Syto9-Prok,3.22,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp003213165,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,False,False
+AG-426-K10,phage_AG-426-K10,False,,True,62701,0.0,0-2,1158981,71,Syto9-Prok,5.41,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003280965,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,True,False
+AG-430-J11,phage_AG-430-J11,False,,False,87430,0.0,0-2,86030,0,Syto9-Prok,101.63,,,True,True,False,True
+AG-435-C14,phage_AG-435-C14,False,,False,31569,0.0,0-2,30769,0,Syto9-Prok,102.6,,,True,True,False,True
+AG-439-A18,phage_AG-439-A18,False,,False,23981,1.0,0-2,23181,0,Syto9-Prok,103.45,,,True,True,False,True
+AG-439-K06,phage_AG-439-K06,False,,False,22181,0.0,0-2,21781,0,Syto9-Prok,101.84,,,True,True,False,True
+AG-439-N21,phage_AG-439-N21,False,,False,19501,0.0,0-2,854432,53,Syto9-Prok,2.28,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902595195,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,False,False
+AG-447-O18,phage_AG-447-O18,False,,True,27957,2.0,0-2,1256685,66,Syto9-Prok,2.22,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MED-G13;s__MED-G13 sp002697255,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,True,False
+AG-426-K06,phage_AG-426-K06,False,,False,51467,1.0,0-2,50267,0,Syto9-Prok,102.39,,,True,True,False,True
+AG-426-D06,phage_AG-426-D06,False,,True,148897,2.0,0-2,218458,0,Syto9-Prok,68.16,,,True,False,True,True
+AG-426-C09,phage_AG-426-C09,False,,False,70440,2.0,0-2,72712,0,Syto9-Prok,96.88,,,True,True,False,True
+AG-457-F11,phage_AG-457-F11,False,,False,22835,0.0,0-2,1012221,48,Syto9-Prok,2.26,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__MGIIb-P;s__MGIIb-P sp002701965,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AG-453-C11,phage_AG-453-C11,False,,False,50141,0.0,0-2,1982441,31,Syto9-Prok,2.53,d__Bacteria;p__Verrucomicrobiota;c__Verrucomicrobiia;o__Verrucomicrobiales;f__Akkermansiaceae;g__Roseibacillus_B;s__Roseibacillus_B sp963935445,Verrucomicrobiota__Verrucomicrobiia__Verrucomicrobiales,False,False,False,False
+AG-404-I11,phage_AG-404-I11,False,,False,16160,2.0,0-2,396335,15,Syto9-Prok,4.08,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-390-E21,phage_AG-390-E21,False,,True,22897,0.0,0-2,1005223,80,Syto9-Prok,2.28,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902556265,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-422-I20,phage_AG-422-I20,False,,False,128264,3.0,3-10,1159954,71,Syto9-Prok,11.06,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__UBA36;s__UBA36 sp902573085,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AG-422-I18,phage_AG-422-I18,False,,False,53306,1.0,0-2,1080397,53,Syto9-Prok,4.93,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__UBA36;s__UBA36 sp902573015,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AH-326-K09,phage_AH-326-K09,False,,True,241772,3.0,3-10,239772,0,Syto9-Prok,100.83,,,True,True,True,True
+AH-324-L18,phage_AH-324-L18,False,,False,19298,0.0,0-2,286349,7,Syto9-Prok,6.74,,,False,False,False,True
+AH-326-K07,phage_AH-326-K07,False,,False,46449,0.0,0-2,151431,1,Syto9-Prok,30.67,,,True,False,False,True
+AH-326-O17,phage_AH-326-O17,False,,False,55275,0.0,0-2,54475,0,Syto9-Prok,101.47,,,True,True,False,True
+AG-359-L02,phage_AG-359-L02,False,,True,18313,0.0,0-2,1071215,51,Syto9-Prok,1.71,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__TMED109;f__TMED131;g__GCA-2720125;s__,Pseudomonadota__Alphaproteobacteria__TMED109,False,False,True,False
+AG-414-G13,phage_AG-414-G13,False,,True,33197,0.0,0-2,1110800,74,Syto9-Prok,2.99,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp003282445,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,True,False
+AG-422-F10,phage_AG-422-F10,False,,True,13053,0.0,0-2,912851,70,Syto9-Prok,1.43,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902572225,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AH-321-G16,phage_AH-321-G16,False,,False,60612,0.0,0-2,59412,0,Syto9-Prok,102.02,,,True,True,False,True
+AG-461-K05,phage_AG-461-K05,False,,True,29527,0.0,0-2,1760929,53,Syto9-Prok,1.68,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Cytophagales;f__Cyclobacteriaceae;g__UBA4465;s__UBA4465 sp902605755,Bacteroidota__Bacteroidia__Cytophagales,False,False,True,False
+AG-915-G09,phage_AG-915-G09,False,,True,62381,2.0,0-2,61381,0,Syto9-Prok,101.63,,,True,True,True,True
+AG-898-B02,phage_AG-898-B02,False,,True,21298,0.0,0-2,1353334,78,RSG,1.57,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Eutrophosalina;s__Eutrophosalina sp902587325,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,True,False
+AG-896-J04,phage_AG-896-J04,False,,True,22283,0.0,0-2,1622917,71,RSG,1.37,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Litorivicinaceae;g__HIMB30;s__HIMB30 sp902528165,Pseudomonadota__Gammaproteobacteria__Pseudomonadales,False,False,True,False
+AG-894-L14,phage_AG-894-L14,False,,False,18697,0.0,0-2,1001064,63,RSG,1.87,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003278535,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-410-F17,phage_AG-410-F17,False,,False,28932,0.0,0-2,247397,32,Syto9-Prok,11.69,d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__Nitrosopumilaceae;g__Nitrosopelagicus;s__Nitrosopelagicus sp902552015,Thermoproteota__Nitrososphaeria__Nitrososphaerales,False,False,False,False
+AG-404-J17,phage_AG-404-J17,False,,True,25802,0.0,0-2,1470050,49,Syto9-Prok,1.76,d__Bacteria;p__SAR324;c__SAR324;o__SAR324;f__NAC60-12;g__Arctic96AD-7;s__,SAR324__SAR324__SAR324,False,False,True,False
+AG-914-J03,phage_AG-914-J03,False,,True,18042,0.0,0-2,810643,22,Syto9-Prok,2.23,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Rhodobacterales;f__Rhodobacteraceae;g__LFER01;s__,Pseudomonadota__Alphaproteobacteria__Rhodobacterales,False,False,True,False
+AG-892-C19,phage_AG-892-C19,False,,True,45860,0.0,0-2,1733213,67,RSG,2.65,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__Marisalimonas;s__Marisalimonas sp902616615,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,True,False
+AH-287-G02,phage_AH-287-G02,False,,False,139150,9.0,3-10,851928,30,Syto9-Prok,16.33,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__UBA8316;s__UBA8316 sp002687665,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-895-I16,phage_AG-895-I16,False,,False,53891,0.0,0-2,377344,0,RSG,14.28,,,False,False,False,True
+AG-901-B09,phage_AG-901-B09,False,,False,25813,0.0,0-2,135268,0,Syto9-Prok,19.08,,,False,False,False,True
+AG-903-N17,phage_AG-903-N17,False,,False,14456,1.0,0-2,39019,0,Syto9-Prok,37.05,,,True,False,False,True
+AG-893-G21,phage_AG-893-G21,False,,False,25351,2.0,0-2,2107874,82,RSG,1.2,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__GCA-002684695;g__GCA-002684695;s__GCA-002684695 sp902612965,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AG-915-E09,phage_AG-915-E09,False,,False,31497,0.0,0-2,1808863,79,Syto9-Prok,1.74,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__Marisalimonadaceae;g__Marisalimonas;s__Marisalimonas sp902593735,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AG-920-B08,phage_AG-920-B08,False,,False,31432,0.0,0-2,31232,1,Syto9-Prok,100.64,,,True,True,False,True
+AG-917-P16,phage_AG-917-P16,False,,True,37071,1.0,0-2,36471,0,Syto9-Prok,101.65,,,True,True,True,True
+AG-916-N02,phage_AG-916-N02,False,,False,11340,0.0,0-2,81027,0,Syto9-Prok,14.0,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Parasynechococcus;s__Parasynechococcus marisnigri,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-916-D22,phage_AG-916-D22,False,,False,29589,0.0,0-2,39566,0,Syto9-Prok,74.78,,,True,False,False,True
+AG-915-A05,phage_AG-915-A05,False,,False,39132,0.0,0-2,120057,4,Syto9-Prok,32.59,,,True,False,False,True
+AG-912-O17,phage_AG-912-O17,False,,False,11994,0.0,0-2,912886,52,Syto9-Prok,1.31,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003278535,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-912-O08,phage_AG-912-O08,False,,False,49096,0.0,0-2,67045,0,Syto9-Prok,73.23,,,True,False,False,True
+AG-909-I18,phage_AG-909-I18,False,,True,34706,0.0,0-2,33506,0,Syto9-Prok,103.58,,,True,True,True,True
+AG-909-E03,phage_AG-909-E03,False,,False,30027,0.0,0-2,29427,0,Syto9-Prok,102.04,,,True,True,False,True
+AG-907-E08,phage_AG-907-E08,False,,False,36302,0.0,0-2,57154,0,Syto9-Prok,63.52,,,True,False,False,True
+AG-911-A18,phage_AG-911-A18,False,,False,98519,0.0,0-2,96119,0,Syto9-Prok,102.5,,,True,True,False,True
+AG-897-O14,phage_AG-897-O14,False,,False,18901,0.0,0-2,691669,22,RSG,2.73,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Puniceispirillales;f__GCA-002684695;g__GCA-002684695;s__,Pseudomonadota__Alphaproteobacteria__Puniceispirillales,False,False,False,False
+AG-435-I04,phage_AG-435-I04,False,,False,108245,1.0,0-2,107445,0,Syto9-Prok,100.74,,,True,True,False,True
+AG-439-K02,phage_AG-439-K02,False,,False,36773,0.0,0-2,52139,0,Syto9-Prok,70.53,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp002724835,Actinomycetota__Acidimicrobiia__Actinomarinales,True,False,False,False
+AG-435-J16,phage_AG-435-J16,False,,False,23476,1.0,0-2,23076,0,Syto9-Prok,101.73,,,True,True,False,True
+AG-435-A19,phage_AG-435-A19,False,,False,41633,0.0,0-2,41233,0,Syto9-Prok,100.97,,,True,True,False,True
+AG-430-D05,phage_AG-430-D05,False,,True,151933,3.0,3-10,301932,7,Syto9-Prok,50.32,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003213855,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,True,False
+AG-430-B06,phage_AG-430-B06,False,,False,64800,0.0,0-2,63600,0,Syto9-Prok,101.89,,,True,True,False,True
+AG-426-P10,phage_AG-426-P10,False,,False,28599,1.0,0-2,27599,0,Syto9-Prok,103.62,,,True,True,False,True
+AG-439-E20,phage_AG-439-E20,False,,False,17543,0.0,0-2,335118,30,Syto9-Prok,5.23,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__GCA-2704625;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-913-K03,phage_AG-913-K03,False,,False,15007,0.0,0-2,86722,4,Syto9-Prok,17.3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902537665,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-333-K13,phage_AG-333-K13,False,,False,14858,0.0,0-2,337902,16,Syto9-Prok,4.4,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__AG-422-B15;g__AG-422-B15;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-343-E22,phage_AG-343-E22,False,,False,27695,0.0,0-2,212684,18,Syto9-Prok,13.02,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-343-I09,phage_AG-343-I09,False,,False,75373,0.0,0-2,926292,46,Syto9-Prok,8.14,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__UBA36;s__UBA36 sp902530535,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AG-319-J13,phage_AG-319-J13,False,,False,44197,0.0,0-2,1205984,68,Syto9-Prok,3.66,d__Archaea;p__Thermoplasmatota;c__Poseidoniia;o__Poseidoniales;f__Thalassarchaeaceae;g__MGIIb-O2;s__MGIIb-O2 sp002494975,Thermoplasmatota__Poseidoniia__Poseidoniales,False,False,False,False
+AG-319-C15,phage_AG-319-C15,False,,False,51336,0.0,0-2,518883,17,Syto9-Prok,9.89,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__UBA7430;g__MED-G21;s__,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-313-D06,phage_AG-313-D06,False,,False,164361,1.0,0-2,162761,0,Syto9-Prok,100.98,,,True,True,False,True
+AG-365-G13,phage_AG-365-G13,False,,False,14683,0.0,0-2,839885,60,Syto9-Prok,1.75,d__Archaea;p__Thermoproteota;c__Nitrososphaeria;o__Nitrososphaerales;f__Nitrosopumilaceae;g__Nitrosopelagicus;s__Nitrosopelagicus sp902552015,Thermoproteota__Nitrososphaeria__Nitrososphaerales,False,False,False,False
+AG-365-A22,phage_AG-365-A22,False,,False,306999,7.0,3-10,305999,0,Syto9-Prok,100.33,,,True,True,False,True
+AG-360-I23,phage_AG-360-I23,False,,False,26738,0.0,0-2,29059,0,Syto9-Prok,92.01,,,True,True,False,True
+AG-359-O19,phage_AG-359-O19,False,,True,119828,1.0,0-2,117828,0,Syto9-Prok,101.7,,,True,True,True,True
+AH-287-L15,phage_AH-287-L15,False,,False,27287,0.0,0-2,1113235,71,Syto9-Prok,2.45,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A marinus_Q,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-916-J07,phage_AG-916-J07,False,,False,28775,0.0,0-2,37063,0,Syto9-Prok,77.64,,,True,False,False,True
+AG-916-N13,phage_AG-916-N13,False,,False,74872,1.0,0-2,74472,0,Syto9-Prok,100.54,,,True,True,False,True
+AG-439-G02,phage_AG-439-G02,False,,False,19773,0.0,0-2,291446,21,Syto9-Prok,6.78,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp003212295,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-430-A01,phage_AG-430-A01,False,,False,59736,1.0,0-2,237612,0,Syto9-Prok,25.14,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp003280965,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,False,False
+AG-439-D15,phage_AG-439-D15,False,,False,44255,4.0,3-10,1151845,93,Syto9-Prok,3.84,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__AG-422-B15;g__AG-422-B15;s__AG-422-B15 sp902588785,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-913-E13,phage_AG-913-E13,False,,False,123686,8.0,3-10,123086,0,Syto9-Prok,100.49,,,True,True,False,True
+AG-912-O18,phage_AG-912-O18,False,,False,32295,0.0,0-2,533024,34,Syto9-Prok,6.06,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-914-A23,phage_AG-914-A23,False,,False,26301,0.0,0-2,26101,0,Syto9-Prok,100.77,,,True,True,False,True
+AG-914-G03,phage_AG-914-G03,False,,False,25231,0.0,0-2,24831,0,Syto9-Prok,101.61,,,True,True,False,True
+AG-911-O14,phage_AG-911-O14,False,,False,24089,0.0,0-2,23889,0,Syto9-Prok,100.84,,,True,True,False,True
+AG-911-J13,phage_AG-911-J13,False,,False,31633,1.0,0-2,31433,0,Syto9-Prok,100.64,,,True,True,False,True
+AG-911-L19,phage_AG-911-L19,False,,False,59945,0.0,0-2,59745,0,Syto9-Prok,100.33,,,True,True,False,True
+AG-912-E18,phage_AG-912-E18,False,,False,32916,2.0,0-2,32516,0,Syto9-Prok,101.23,,,True,True,False,True
+AG-912-L17,phage_AG-912-L17,False,,False,28969,2.0,0-2,28169,0,Syto9-Prok,102.84,,,True,True,False,True
+AG-912-L06,phage_AG-912-L06,False,,False,50944,0.0,0-2,50744,0,Syto9-Prok,100.39,,,True,True,False,True
+AG-912-L07,phage_AG-912-L07,False,,False,60309,0.0,0-2,60109,0,Syto9-Prok,100.33,,,True,True,False,True
+AG-914-L23,phage_AG-914-L23,False,,False,38870,0.0,0-2,38070,0,Syto9-Prok,102.1,,,True,True,False,True
+AG-916-D05,phage_AG-916-D05,False,,False,39128,0.0,0-2,749364,63,Syto9-Prok,5.22,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp003209915,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-915-L05,phage_AG-915-L05,False,,False,28730,0.0,0-2,838060,67,Syto9-Prok,3.43,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902595405,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-915-N08,phage_AG-915-N08,False,,False,48071,4.0,3-10,47671,0,Syto9-Prok,100.84,,,True,True,False,True
+AG-916-D16,phage_AG-916-D16,False,,True,22652,1.0,0-2,1020762,81,Syto9-Prok,2.22,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__MED727;s__MED727 sp902596745,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-908-A23,phage_AG-908-A23,False,,False,29863,0.0,0-2,28863,0,Syto9-Prok,103.46,,,True,True,False,True
+AG-907-N03,phage_AG-907-N03,False,,False,69080,3.0,3-10,68080,0,Syto9-Prok,101.47,,,True,True,False,True
+AG-907-I10,phage_AG-907-I10,False,,False,30404,2.0,0-2,368344,41,Syto9-Prok,8.25,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-907-J13,phage_AG-907-J13,False,,False,32102,1.0,0-2,31902,0,Syto9-Prok,100.63,,,True,True,False,True
+AG-907-E13,phage_AG-907-E13,False,,False,22866,4.0,3-10,22266,0,Syto9-Prok,102.69,,,True,True,False,True
+AG-908-F15,phage_AG-908-F15,False,,False,30927,2.0,0-2,900093,55,Syto9-Prok,3.44,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__TMED127;f__TMED127;g__GCA-2691245;s__GCA-2691245 sp902567115,Pseudomonadota__Alphaproteobacteria__TMED127,False,False,False,False
+AG-905-A18,phage_AG-905-A18,False,,False,74495,4.0,3-10,73295,0,Syto9-Prok,101.64,,,True,True,False,True
+AG-905-M04,phage_AG-905-M04,False,,False,30458,0.0,0-2,30258,0,Syto9-Prok,100.66,,,True,True,False,True
+AG-907-C19,phage_AG-907-C19,False,,False,61122,1.0,0-2,234860,8,Syto9-Prok,26.02,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__Pelagibacter_A sp902589305,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,True,False,False,False
+AG-908-J20,phage_AG-908-J20,False,,False,23017,0.0,0-2,22617,0,Syto9-Prok,101.77,,,True,True,False,True
+AG-910-K03,phage_AG-910-K03,False,,False,49296,1.0,0-2,1067614,56,Syto9-Prok,4.62,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__AG-337-I02 sp902575815,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,False,False
+AG-910-D08,phage_AG-910-D08,False,,False,117984,4.0,3-10,116584,0,Syto9-Prok,101.2,,,True,True,False,True
+AG-910-F10,phage_AG-910-F10,False,,True,20083,1.0,0-2,525515,41,Syto9-Prok,3.82,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-910-N05,phage_AG-910-N05,False,,False,25306,0.0,0-2,24906,0,Syto9-Prok,101.61,,,True,True,False,True
+AG-909-L07,phage_AG-909-L07,False,,False,53983,5.0,3-10,52383,0,Syto9-Prok,103.05,,,True,True,False,True
+AG-439-C23,phage_AG-439-C23,False,,True,147664,3.0,3-10,147264,0,Syto9-Prok,100.27,,,True,True,True,True
+AH-287-B19,phage_AH-287-B19,False,,False,51501,2.0,0-2,51301,0,Syto9-Prok,100.39,,,True,True,False,True
+AH-287-C15,phage_AH-287-C15,False,,False,58274,5.0,3-10,557150,40,Syto9-Prok,10.46,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter_A;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AH-287-C23,phage_AH-287-C23,False,,False,72219,7.0,3-10,71619,0,Syto9-Prok,100.84,,,True,True,False,True
+AH-287-L04,phage_AH-287-L04,False,,False,27557,1.0,0-2,27157,0,Syto9-Prok,101.47,,,True,True,False,True
+AG-919-D18,phage_AG-919-D18,False,,False,47998,1.0,0-2,1105726,65,Syto9-Prok,4.34,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902615045,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-919-F18,phage_AG-919-F18,False,,True,20697,2.0,0-2,694773,42,Syto9-Prok,2.98,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902595465,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-919-G14,phage_AG-919-G14,False,,False,29919,0.0,0-2,1065160,74,Syto9-Prok,2.81,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902615855,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,False,False
+AG-919-J08,phage_AG-919-J08,False,,False,25413,3.0,3-10,25213,0,Syto9-Prok,100.79,,,True,True,False,True
+AG-918-D04,phage_AG-918-D04,False,,False,12032,0.0,0-2,283001,8,Syto9-Prok,4.25,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902582845,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-919-N22,phage_AG-919-N22,False,,True,74556,2.0,0-2,1409744,39,Syto9-Prok,5.29,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Halieaceae;g__Luminiphilus;s__,Pseudomonadota__Gammaproteobacteria__Pseudomonadales,False,False,True,False
+AG-920-B05,phage_AG-920-B05,False,,False,32130,0.0,0-2,160631,3,Syto9-Prok,20.0,d__Bacteria;p__Marinisomatota;c__Marinisomatia;o__Marinisomatales;f__TCS55;g__TMED144;s__TMED144 sp902615915,Marinisomatota__Marinisomatia__Marinisomatales,False,False,False,False
+AG-917-K19,phage_AG-917-K19,False,,False,90854,6.0,3-10,88654,0,Syto9-Prok,102.48,,,True,True,False,True
+AG-917-L17,phage_AG-917-L17,False,,False,47025,0.0,0-2,46425,0,Syto9-Prok,101.29,,,True,True,False,True
+AG-920-G14,phage_AG-920-G14,False,,False,25689,3.0,3-10,781261,63,Syto9-Prok,3.29,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902633965,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-360-N15,phage_AG-360-N15,False,,False,23181,1.0,0-2,667890,58,Syto9-Prok,3.47,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902528645,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-360-F03,phage_AG-360-F03,False,,False,37425,3.0,3-10,36625,0,Syto9-Prok,102.18,,,True,True,False,True
+AG-360-P11,phage_AG-360-P11,False,,False,28386,0.0,0-2,596241,38,Syto9-Prok,4.76,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp003209915,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-422-G11,phage_AG-422-G11,False,,False,33440,1.0,0-2,33040,0,Syto9-Prok,101.21,,,True,True,False,True
+AG-422-J20,phage_AG-422-J20,False,,False,22688,1.0,0-2,985842,85,Syto9-Prok,2.3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__GCA-2704625;s__GCA-2704625 sp902573425,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-422-A10,phage_AG-422-A10,False,,False,36261,2.0,0-2,350124,15,Syto9-Prok,10.36,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902533795,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,False,False
+AG-404-L13,phage_AG-404-L13,False,,False,62340,0.0,0-2,1176263,67,Syto9-Prok,5.3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902563435,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-422-D16,phage_AG-422-D16,False,,False,26464,0.0,0-2,1279946,77,Syto9-Prok,2.07,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902606505,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-904-C03,phage_AG-904-C03,False,,False,22015,4.0,3-10,21015,0,Syto9-Prok,104.76,,,True,True,False,True
+AG-349-E22,phage_AG-349-E22,False,,False,16523,0.0,0-2,392587,30,Syto9-Prok,4.21,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp003281045,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-333-M13,phage_AG-333-M13,False,,False,18454,1.0,0-2,252934,29,Syto9-Prok,7.3,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-337-J16,phage_AG-337-J16,False,,False,23991,0.0,0-2,1268208,55,Syto9-Prok,1.89,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Sanyastnellaceae;g__UBA11663;s__UBA11663 sp002313415,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-337-K19,phage_AG-337-K19,False,,False,31507,2.0,0-2,818750,66,Syto9-Prok,3.85,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-359-A06,phage_AG-359-A06,False,,True,327455,6.0,3-10,327255,0,Syto9-Prok,100.06,,,True,True,True,True
+AG-359-A23,phage_AG-359-A23,False,,False,83725,3.0,3-10,86695,0,Syto9-Prok,96.57,,,True,True,False,True
+AG-325-C16,phage_AG-325-C16,False,,False,42100,1.0,0-2,349342,20,Syto9-Prok,12.05,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-313-P06,phage_AG-313-P06,False,,False,31314,1.0,0-2,518938,28,Syto9-Prok,6.03,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-313-K06,phage_AG-313-K06,False,,False,28591,0.0,0-2,28391,0,Syto9-Prok,100.7,,,True,True,False,True
+AG-426-I04,phage_AG-426-I04,False,,False,26933,1.0,0-2,1519505,94,Syto9-Prok,1.77,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__MarineAlpha5-Bin3;s__MarineAlpha5-Bin3 sp902577425,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,False,False
+AG-898-M06,phage_AG-898-M06,False,,True,24175,0.0,0-2,132217,6,RSG,18.28,d__Bacteria;p__Planctomycetota;c__Phycisphaerae;o__Phycisphaerales;f__SM1A02;g__UBA8087;s__UBA8087 sp002862305,Planctomycetota__Phycisphaerae__Phycisphaerales,False,False,True,False
+AG-898-K17,phage_AG-898-K17,False,,False,11265,1.0,0-2,566159,36,RSG,1.99,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-898-A15,phage_AG-898-A15,False,,False,26848,1.0,0-2,461587,36,RSG,5.82,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp000635495,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-899-A07,phage_AG-899-A07,False,,False,21343,1.0,0-2,40171,0,RSG,53.13,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp002026015,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,False,False
+AG-896-L16,phage_AG-896-L16,False,,False,34130,5.0,3-10,924908,53,RSG,3.69,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902599105,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-896-I18,phage_AG-896-I18,False,,False,88694,4.0,3-10,87694,0,RSG,101.14,,,True,True,False,True
+AG-896-O03,phage_AG-896-O03,False,,False,26948,0.0,0-2,26548,0,RSG,101.51,,,True,True,False,True
+AG-898-A05,phage_AG-898-A05,False,,False,21712,1.0,0-2,90619,4,RSG,23.96,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902541315,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,True,False,False,False
+AG-897-B22,phage_AG-897-B22,False,,False,24197,1.0,0-2,654733,32,RSG,3.7,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-901-O08,phage_AG-901-O08,False,,False,38858,0.0,0-2,38058,0,Syto9-Prok,102.1,,,True,True,False,True
+AG-901-G02,phage_AG-901-G02,False,,True,149125,0.0,0-2,148925,0,Syto9-Prok,100.13,,,True,True,True,True
+AG-900-M15,phage_AG-900-M15,False,,False,43324,0.0,0-2,42324,0,RSG,102.36,,,True,True,False,True
+AG-899-M17,phage_AG-899-M17,False,,False,18644,0.0,0-2,1405864,87,RSG,1.33,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__AG-337-I02 sp902540265,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,False,False
+AG-899-O10,phage_AG-899-O10,False,,False,149557,1.0,0-2,149357,0,RSG,100.13,,,True,True,False,True
+AG-900-F07,phage_AG-900-F07,False,,False,38974,0.0,0-2,38774,0,RSG,100.52,,,True,True,False,True
+AG-901-C05,phage_AG-901-C05,False,,False,34734,0.0,0-2,33934,0,Syto9-Prok,102.36,,,True,True,False,True
+AG-461-C23,phage_AG-461-C23,False,,False,31751,1.0,0-2,31551,0,Syto9-Prok,100.63,,,True,True,False,True
+AG-453-P06,phage_AG-453-P06,False,,False,59554,2.0,0-2,305908,21,Syto9-Prok,19.47,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-891-A17,phage_AG-891-A17,False,,False,38575,2.0,0-2,884824,76,RSG,4.36,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902611635,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-896-C07,phage_AG-896-C07,False,,False,16133,0.0,0-2,893722,50,RSG,1.81,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,False,False
+AG-430-N23,phage_AG-430-N23,False,,False,42953,1.0,0-2,885447,79,Syto9-Prok,4.85,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-447-O15,phage_AG-447-O15,False,,False,17670,0.0,0-2,1470819,91,Syto9-Prok,1.2,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__HIMB59;f__GCA-002718135;g__AG-337-I02;s__AG-337-I02 sp902595855,Pseudomonadota__Alphaproteobacteria__HIMB59,False,False,False,False
+AG-891-G11,phage_AG-891-G11,False,,False,53436,0.0,0-2,1076350,61,RSG,4.96,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__SAR86;f__AG-339-G14;g__CASICS01;s__CASICS01 sp902635045,Pseudomonadota__Gammaproteobacteria__SAR86,False,False,False,False
+AG-894-C04,phage_AG-894-C04,False,,False,29263,2.0,0-2,28663,0,RSG,102.09,,,True,True,False,True
+AG-892-J20,phage_AG-892-J20,False,,False,33682,5.0,3-10,39503,0,RSG,85.26,,,True,True,False,True
+AG-892-B04,phage_AG-892-B04,False,,True,23937,0.0,0-2,335988,8,RSG,7.12,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__TMED127;f__TMED127;g__GCA-002690875;s__GCA-002690875 sp902618535,Pseudomonadota__Alphaproteobacteria__TMED127,False,False,True,False
+AH-287-M19,phage_AH-287-M19,False,,False,35460,0.0,0-2,72439,0,Syto9-Prok,48.95,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902626065,Actinomycetota__Acidimicrobiia__Actinomarinales,True,False,False,False
+AH-287-M21,phage_AH-287-M21,False,,False,59503,1.0,0-2,87852,0,Syto9-Prok,67.73,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902628635,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,True,False,False,False
+AG-422-I07,phageA_AG-422-I07,False,,False,44053,0.0,0-2,139803,4,Syto9-Prok,31.51,,,True,False,False,True
+AG-422-I07,phageB_AG-422-I07,False,,False,26571,2.0,0-2,139803,4,Syto9-Prok,19.01,,,False,False,False,True
+AG-422-J07,phage_AG-422-J07,False,,False,39778,2.0,0-2,38978,0,Syto9-Prok,102.05,,,True,True,False,True
+AG-422-J21,phage_AG-422-J21,False,,True,85667,2.0,0-2,847581,65,Syto9-Prok,10.11,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902573385,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-414-D20,phage_AG-414-D20,False,,True,18172,1.0,0-2,468089,27,Syto9-Prok,3.88,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-414-L23,phage_AG-414-L23,False,,False,57537,0.0,0-2,162768,0,Syto9-Prok,35.35,,,True,False,False,True
+AG-410-C07,phage_AG-410-C07,False,,True,224061,16.0,>10,378003,5,Syto9-Prok,59.27,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902597375,Actinomycetota__Acidimicrobiia__Actinomarinales,True,False,True,False
+AG-414-A23,phage_AG-414-A23,False,,False,64444,0.0,0-2,921690,74,Syto9-Prok,6.99,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902619925,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-414-O04,phage_AG-414-O04,False,,False,114066,0.0,0-2,159942,0,Syto9-Prok,71.32,,,True,False,False,True
+AG-422-E10,phage_AG-422-E10,False,,False,216987,6.0,3-10,1068524,51,Syto9-Prok,20.31,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-414-P02,phage_AG-414-P02,False,,True,200991,7.0,3-10,200791,0,Syto9-Prok,100.1,,,True,True,True,True
+AG-422-O20,phage_AG-422-O20,False,,False,42545,0.0,0-2,167788,6,Syto9-Prok,25.36,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902572595,Cyanobacteriota__Cyanobacteriia__PCC-6307,True,False,False,False
+AG-426-I22,phage_AG-426-I22,False,,False,15023,0.0,0-2,433374,33,Syto9-Prok,3.47,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp001989455,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-422-P19,phage_AG-422-P19,False,,False,58520,2.0,0-2,504867,8,Syto9-Prok,11.59,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__GCA-002705445;f__GCA-002716945;g__GCA-2720195;s__,Pseudomonadota__Gammaproteobacteria__GCA-002705445,False,False,False,False
+AG-435-F23,phage_AG-435-F23,False,,False,10381,0.0,0-2,21369,0,Syto9-Prok,48.58,,,True,False,False,True
+AG-435-M20,phage_AG-435-M20,False,,False,10700,0.0,0-2,354773,24,Syto9-Prok,3.02,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-435-P04,phage_AG-435-P04,False,,True,28515,1.0,0-2,607069,47,Syto9-Prok,4.7,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,True,False
+AG-422-M10,phage_AG-422-M10,False,,False,27697,0.0,0-2,1080246,57,Syto9-Prok,2.56,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__MED-G13;s__MED-G13 sp902626365,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-422-N22,phage_AG-422-N22,False,,False,20367,0.0,0-2,744218,58,Syto9-Prok,2.74,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902574725,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-333-E20,phage_AG-333-E20,False,,False,22965,1.0,0-2,1710084,58,Syto9-Prok,1.34,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__Pseudomonadales;f__Halieaceae;g__CABYJX01;s__CABYJX01 sp902519405,Pseudomonadota__Gammaproteobacteria__Pseudomonadales,False,False,False,False
+AG-325-M21,phage_AG-325-M21,False,,False,36078,2.0,0-2,74699,0,Syto9-Prok,48.3,,,True,False,False,True
+AG-333-P03,phage_AG-333-P03,False,,True,101093,2.0,0-2,198650,0,Syto9-Prok,50.89,,,True,False,True,True
+AG-319-G09,phage_AG-319-G09,False,,False,26861,0.0,0-2,1041925,34,Syto9-Prok,2.58,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__GCA-002733185;s__GCA-002733185 sp004213605,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-359-E22,phage_AG-359-E22,False,,False,10100,0.0,0-2,507076,15,Syto9-Prok,1.99,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Parasynechococcus;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-349-C13,phage_AG-349-C13,False,,False,41786,3.0,3-10,1522417,85,Syto9-Prok,2.74,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__Prochlorococcus_A sp902535175,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-343-K03,phage_AG-343-K03,False,,False,241824,14.0,>10,1173127,65,Syto9-Prok,20.61,d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Flavobacteriales;f__Flavobacteriaceae;g__Marisimplicoccus;s__Marisimplicoccus sp902586435,Bacteroidota__Bacteroidia__Flavobacteriales,False,False,False,False
+AG-343-K10,phage_AG-343-K10,False,,False,14887,1.0,0-2,282162,20,Syto9-Prok,5.28,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__TMED109;f__TMED109;g__TMED109;s__,Pseudomonadota__Alphaproteobacteria__TMED109,False,False,False,False
+AH-324-A03,phage_AH-324-A03,False,,True,24901,0.0,0-2,876193,50,Syto9-Prok,2.84,d__Bacteria;p__Actinomycetota;c__Acidimicrobiia;o__Actinomarinales;f__Actinomarinaceae;g__Actinomarina;s__Actinomarina sp902625455,Actinomycetota__Acidimicrobiia__Actinomarinales,False,False,True,False
+AH-321-J10,phage_AH-321-J10,False,,False,59792,1.0,0-2,165054,13,Syto9-Prok,36.23,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902595115,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,True,False,False,False
+AH-324-D06,phage_AH-324-D06,False,,False,60563,1.0,0-2,60363,0,Syto9-Prok,100.33,,,True,True,False,True
+AH-287-P15,phage_AH-287-P15,False,,False,49284,0.0,0-2,48884,0,Syto9-Prok,100.82,,,True,True,False,True
+AH-287-O20,phage_AH-287-O20,False,,False,35161,1.0,0-2,733911,55,Syto9-Prok,4.79,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902625825,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AH-326-F11,phage_AH-326-F11,False,,False,21239,0.0,0-2,51081,0,Syto9-Prok,41.58,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__Pelagibacter sp902537895,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,True,False,False,False
+AH-324-L11,phage_AH-324-L11,False,,False,65842,7.0,3-10,67177,0,Syto9-Prok,98.01,,,True,True,False,True
+AH-324-J16,phage_AH-324-J16,False,,False,77194,2.0,0-2,76194,0,Syto9-Prok,101.31,,,True,True,False,True
+AH-326-D22,phage_AH-326-D22,False,,False,32299,0.0,0-2,928785,55,Syto9-Prok,3.48,d__Bacteria;p__Cyanobacteriota;c__Cyanobacteriia;o__PCC-6307;f__Cyanobiaceae;g__Prochlorococcus_A;s__,Cyanobacteriota__Cyanobacteriia__PCC-6307,False,False,False,False
+AG-410-G17,phage_AG-410-G17,False,,False,63425,0.0,0-2,63225,0,Syto9-Prok,100.32,,,True,True,False,True
+AG-410-I11,phage_AG-410-I11,False,,False,59469,0.0,0-2,59269,0,Syto9-Prok,100.34,,,True,True,False,True
+AG-410-J22,phage_AG-410-J22,False,,True,92053,0.0,0-2,1716867,47,Syto9-Prok,5.36,d__Bacteria;p__Myxococcota;c__UBA796;o__UBA9615;f__UBA9615;g__UBA6601;s__,Myxococcota__UBA796__UBA9615,False,False,True,False
+AG-410-P07,phage_AG-410-P07,False,,False,79060,0.0,0-2,427692,3,Syto9-Prok,18.49,,,False,False,False,True
+AG-410-N19,phage_AG-410-N19,False,,False,28210,0.0,0-2,28010,0,Syto9-Prok,100.71,,,True,True,False,True
+AG-410-O04,phage_AG-410-O04,False,,False,52975,0.0,0-2,325662,8,Syto9-Prok,16.27,,,False,False,False,True
+AG-365-I18,phage_AG-365-I18,False,,False,121358,3.0,3-10,120758,0,Syto9-Prok,100.5,,,True,True,False,True
+AG-365-C20,phage_AG-365-C20,False,,False,25360,1.0,0-2,1030459,78,Syto9-Prok,2.46,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-365-J22,phage_AG-365-J22,False,,False,143549,9.0,3-10,142549,0,Syto9-Prok,100.7,,,True,True,False,True
+AG-390-D02,phage_AG-390-D02,False,,False,25035,2.0,0-2,1102506,88,Syto9-Prok,2.27,d__Bacteria;p__Pseudomonadota;c__Alphaproteobacteria;o__Pelagibacterales;f__Pelagibacteraceae;g__Pelagibacter;s__,Pseudomonadota__Alphaproteobacteria__Pelagibacterales,False,False,False,False
+AG-365-B21,phage_AG-365-B21,False,,False,21308,1.0,0-2,75193,0,Syto9-Prok,28.34,d__Bacteria;p__Pseudomonadota;c__Gammaproteobacteria;o__SAR86;f__SAR86;g__GCA-2730855;s__GCA-2730855 sp902532675,Pseudomonadota__Gammaproteobacteria__SAR86,True,False,False,False
+AG-365-A23,phage_AG-365-A23,False,,False,40986,1.0,0-2,40786,0,Syto9-Prok,100.49,,,True,True,False,True

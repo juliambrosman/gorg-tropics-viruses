@@ -1,0 +1,29 @@
+Field_Sample_ID,Cruise,Feature,Lattitude,Longitude,Depth_m,Latitude
+SWC-14,GEOTRACES,Coastal North Africa,24.00 N,-22.0,60,24.0
+SWC-11,GEOTRACES,Northern edge of Sargasso Sea,36.20 N,-53.31,10,36.2
+SWC-19,GEOTRACES,Off the SW coast of South Africa,-34.98 N,16.02,20,-34.98
+SWC-09,BATS ML,BATS Mixed Layer ~20% narB,31.07 N,-64.17,10,31.07
+121 Fiji-Hawaii 2007,3 c.1,equatorial,-3 N,-166.0,100,-3.0
+117 Fiji-Hawaii 2007,3 c.1,equatorial,-3 N,-166.0,15,-3.0
+SWC-06,BiG-RAPA,"DCM, only 3% of Pro detected by qPCR",-26.25 N,-103.96,180,-26.25
+SWC-10,BATS DCM,BATS DCM region >30% narB,31.07 N,-64.17,100,31.07
+SWC-04,BiG-RAPA,"DCM, <1% PAR",-23.46 N,-88.77,112,-23.46
+SWC-21,GEOTRACES,North of New Zealand,-30.00 N,174.0,50,-30.0
+SWC-01,BiG-RAPA,Oxygenated surface water,-20.08 N,-70.8,20,-20.08
+SWC-15,GEOTRACES,"Off the North American Shelf, SE of WHOI",38.32 N,-68.87,90,38.32
+133 Fiji-Hawaii 2007,5 c.1,equatorial,5 N,-162.0,15,5.0
+SWC-13,GEOTRACES,North Equatorial Current,9.55 N,-50.47,100,9.55
+SWC-16,GEOTRACES,Over Mid-Atlantic Ridge,26.14 N,-44.83,90,26.14
+SWC-18,GEOTRACES,TENATSO time-series station,17.40 N,-24.5,72,17.4
+137 Fiji-Hawaii 2007,5 c.1,equatorial,5 N,-162.0,100,5.0
+SWC-07,HOT ML,HOT Mixed Layer ~25% narB,23.75 N,-158.0,5,23.75
+SWC-03,BiG-RAPA,"Mixed layer, 50% PAR",-23.46 N,-88.77,14,-23.46
+SWC-12,GEOTRACES,"SW edge of Sargosso Sea, N of Puerto Rico",24.71 N,-67.07,100,24.71
+SWC-17,GEOTRACES,SE edge of Sargasso Sea,22.33 N,-35.87,100,22.33
+SWC-08,HOT DCM,HOT DCM region >30% narB (HLII and LLI),23.75 N,-158.0,100,23.75
+SWC-22,GEOTRACES,32.5 S Line SW Pacific,-32.50 N,-170.0,75,-32.5
+SWC-02,BiG-RAPA,"Secondary DCM, oxygen deplete",-20.08 N,-70.8,55,-20.08
+SWC-05,BiG-RAPA,"Mixed layer, 50% PAR",-26.25 N,-103.96,14,-26.25
+SWC-20,GEOTRACES,Austrialia coast,-30.00 N,156.0,50,-30.0
+SWC-24,GEOTRACES,32.5 S Line SW Pacific,-32.50 N,-154.0,100,-32.5
+SWC-23,GEOTRACES,32.5 S Line SW Pacific,-32.50 N,-170.0,200,-32.5

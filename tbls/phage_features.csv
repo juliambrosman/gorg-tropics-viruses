@@ -1,0 +1,546 @@
+sag,element_id,contains_integrase,integrase_text,integrated_check,total_phage_contig_length,tf_count,tf_category
+AG-333-G14,phage_AG-333-G14,True,phage integrase ,False,30515,0.0,0-2
+AG-900-D02,phage_AG-900-D02,True,Phage integrase family ,True,46994,0.0,0-2
+AG-893-G16,phage_AG-893-G16,True,Phage integrase family ,True,41229,0.0,0-2
+AG-404-M18,phage_AG-404-M18,True,integrase ,False,23855,0.0,0-2
+AG-918-C11,phage_AG-918-C11,True,Phage integrase family ,False,57739,0.0,0-2
+AG-905-D19,phage_AG-905-D19,True,Phage integrase family ,False,64166,0.0,0-2
+AG-925-K07,phage_AG-925-K07,True,site-specific integrase ,False,33810,1.0,0-2
+AG-903-P13,phage_AG-903-P13,True,site-specific integrase ,True,49566,0.0,0-2
+AG-365-L02,phage_AG-365-L02,True,Phage integrase family ,False,57786,0.0,0-2
+AG-892-O17,phage_AG-892-O17,True,site-specific integrase ,False,26375,0.0,0-2
+AG-359-J09,phage_AG-359-J09,True,site-specific integrase ,False,62466,0.0,0-2
+AG-900-I06,phage_AG-900-I06,True,Phage integrase family ,False,29306,0.0,0-2
+AG-422-G02,phage_AG-422-G02,True,phage integrase ,True,610528,11.0,>10
+AG-461-L02,phage_AG-461-L02,True,Integrase,True,44357,0.0,0-2
+AG-422-K02,phageA_AG-422-K02,True,phage-related integrase ,False,617577,18.0,>10
+AG-896-F14,phage_AG-896-F14,True,Phage integrase family ,True,17744,0.0,0-2
+AG-896-A07,phage_AG-896-A07,True,Phage integrase family ,False,47480,0.0,0-2
+AH-287-B23,phage_AH-287-B23,True,Phage integrase family ,True,59597,0.0,0-2
+AG-903-F10,phage_AG-903-F10,True,phage integrase ,False,21888,1.0,0-2
+AG-917-B05,phage_AG-917-B05,True,Integrase,False,25777,0.0,0-2
+AG-918-B08,phage_AG-918-B08,True,integrase ,True,71118,1.0,0-2
+AG-891-P02,phage_AG-891-P02,True,integrase ,False,30989,2.0,0-2
+AG-910-N11,phage_AG-910-N11,True,Phage integrase family ,True,42587,1.0,0-2
+AH-287-K19,phage_AH-287-K19,True,Integrase,False,35492,0.0,0-2
+AG-907-C16,phage_AG-907-C16,True,Integrase,True,61211,2.0,0-2
+AG-404-K22,phage_AG-404-K22,True,Phage integrase family ,True,29178,0.0,0-2
+AG-461-K23,phage_AG-461-K23,True,site-specific integrase ,True,101816,0.0,0-2
+AG-457-G09,phage_AG-457-G09,True,Phage integrase family ,True,52426,0.0,0-2
+AG-893-O15,phage_AG-893-O15,True,integrase ,False,62805,1.0,0-2
+AG-905-E11,phage_AG-905-E11,True,Integrase,True,42744,0.0,0-2
+AG-390-E03,phage_AG-390-E03,True,integrase ,False,31607,2.0,0-2
+AG-914-P14,phage_AG-914-P14,True,Phage integrase family ,False,26425,0.0,0-2
+AG-343-P09,phage_AG-343-P09,True,Phage integrase family ,False,31627,0.0,0-2
+AG-893-J23,phageB_AG-893-J23,True,phage-related integrase ,True,88995,1.0,0-2
+AG-926-D18,phage_AG-926-D18,True,Phage integrase family ,False,34606,2.0,0-2
+AG-360-M13,phage_AG-360-M13,True,Phage integrase family ,True,196897,1.0,0-2
+AG-895-A23,phage_AG-895-A23,True,Phage integrase family ,False,150077,2.0,0-2
+AG-901-C06,phage_AG-901-C06,True,Phage integrase family ,True,28279,0.0,0-2
+AG-919-L13,phage_AG-919-L13,True,Phage integrase family ,True,30950,0.0,0-2
+AG-422-B03,phage_AG-422-B03,True,Integrase,False,112584,1.0,0-2
+AG-461-J23,phage_AG-461-J23,True,Phage integrase family ,False,40419,0.0,0-2
+AG-422-B14,phage_AG-422-B14,True,Phage integrase family ,False,28640,1.0,0-2
+AG-900-O17,phage_AG-900-O17,True,Integrase,True,58766,1.0,0-2
+AG-898-B13,phage_AG-898-B13,True,Phage integrase family ,True,31136,2.0,0-2
+AG-898-E20,phage_AG-898-E20,True,site-specific integrase ,False,32337,0.0,0-2
+AG-891-D09,phage_AG-891-D09,True,Phage integrase family ,True,75526,0.0,0-2
+AG-891-L23,phage_AG-891-L23,True,site-specific integrase ,False,40287,0.0,0-2
+AG-891-N11,phage_AG-891-N11,True,Phage integrase family ,False,12711,0.0,0-2
+AG-422-D22,phage_AG-422-D22,True,integrase/recombinase ,True,58403,1.0,0-2
+AG-891-A04,phage_AG-891-A04,True,Phage integrase family ,False,62197,0.0,0-2
+AG-426-F15,phage_AG-426-F15,True,Phage integrase family ,True,51663,1.0,0-2
+AG-891-J15,phage_AG-891-J15,True,Phage integrase family ,True,26640,0.0,0-2
+AG-404-P10,phage_AG-404-P10,True,integrase ,False,33426,0.0,0-2
+AG-892-P18,phage_AG-892-P18,True,integrase ,False,11559,0.0,0-2
+AG-892-K03,phage_AG-892-K03,True,integrase ,True,58942,0.0,0-2
+AG-920-O19,phage_AG-920-O19,True,integrase arm-type DNA-binding domain-containing protein ,True,50471,0.0,0-2
+AG-404-L21,phage_AG-404-L21,True,phage integrase ,False,39775,2.0,0-2
+AG-447-N17,phage_AG-447-N17,True,Phage integrase family ,False,27165,2.0,0-2
+AG-464-P14,phage_AG-464-P14,True,Phage integrase family ,False,373150,4.0,3-10
+AG-892-C18,phage_AG-892-C18,True,Phage integrase family ,True,42918,1.0,0-2
+AG-457-C09,phage_AG-457-C09,True,Integrase,False,21975,0.0,0-2
+AG-453-G02,phage_AG-453-G02,True,integrase ,True,45311,0.0,0-2
+AG-359-A03,phage_AG-359-A03,True,integrase arm-type DNA-binding domain-containing protein ,False,18722,0.0,0-2
+AG-914-O23,phage_AG-914-O23,True,Integrase,True,64796,0.0,0-2
+AG-430-N21,phage_AG-430-N21,True,Integrase,True,17345,0.0,0-2
+AG-893-J23,phageA_AG-893-J23,True,Phage integrase family ,False,40189,0.0,0-2
+AG-908-B21,phage_AG-908-B21,True,integrase ,True,66153,1.0,0-2
+AG-897-C02,phage_AG-897-C02,True,Phage integrase family ,False,34065,1.0,0-2
+AG-904-G11,phage_AG-904-G11,True,integrase ,True,57267,1.0,0-2
+AG-892-J03,phage_AG-892-J03,True,Phage integrase family ,True,35345,1.0,0-2
+AG-313-O04,phage_AG-313-O04,True,integrase ,False,34185,1.0,0-2
+AG-313-P02,phage_AG-313-P02,True,Phage integrase family ,False,17327,0.0,0-2
+AH-324-N20,phage_AH-324-N20,True,Phage integrase family ,True,27845,0.0,0-2
+AG-343-K16,phage_AG-343-K16,True,Phage integrase family ,False,44962,0.0,0-2
+AG-461-C20,phage_AG-461-C20,True,integrase arm-type DNA-binding domain-containing protein ,True,15481,0.0,0-2
+AG-410-M03,phageB_AG-410-M03,True,Phage integrase family ,False,30568,0.0,0-2
+AG-439-N16,phage_AG-439-N16,True,integrase ,False,35824,0.0,0-2
+AG-916-A18,phage_AG-916-A18,True,Phage integrase family ,True,41189,1.0,0-2
+AG-915-J10,phage_AG-915-J10,True,Phage integrase family ,True,39429,0.0,0-2
+AG-914-A07,phage_AG-914-A07,True,Phage integrase family ,True,45849,0.0,0-2
+AG-439-C13,phage_AG-439-C13,True,Phage integrase family ,True,63406,2.0,0-2
+AG-319-F15,phage_AG-319-F15,True,integrase arm-type DNA-binding domain-containing protein ,False,22886,0.0,0-2
+AG-904-C11,phage_AG-904-C11,True,integrase arm-type DNA-binding domain-containing protein ,True,25405,0.0,0-2
+AG-319-J10,phage_AG-319-J10,True,Phage integrase family ,False,48924,2.0,0-2
+AG-899-J14,phage_AG-899-J14,True,Phage integrase family ,True,18556,0.0,0-2
+AG-319-E20,phage_AG-319-E20,True,Phage integrase family ,False,73112,0.0,0-2
+AG-911-O08,phage_AG-911-O08,True,Phage integrase family ,True,77492,1.0,0-2
+AG-439-M17,phage_AG-439-M17,True,integrase ,False,40766,0.0,0-2
+AG-914-B08,phage_AG-914-B08,True,site-specific integrase ,True,25080,0.0,0-2
+AG-912-D17,phage_AG-912-D17,True,integrase ,True,22522,0.0,0-2
+AG-911-F23,phage_AG-911-F23,True,Integrase,True,78435,1.0,0-2
+AG-470-N06,phage_AG-470-N06,True,integrase ,True,65487,0.0,0-2
+AG-895-P08,phage_AG-895-P08,True,Phage integrase family ,True,24578,0.0,0-2
+AG-359-L15,phage_AG-359-L15,True,integrase arm-type DNA-binding domain-containing protein ,False,28368,0.0,0-2
+AG-365-F22,phage_AG-365-F22,True,site-specific integrase ,False,25791,0.0,0-2
+AG-365-D18,phage_AG-365-D18,True,Integrase,True,40609,0.0,0-2
+AH-287-K15,phage_AH-287-K15,True,putative integrase ,False,16542,2.0,0-2
+AG-897-D14,phage_AG-897-D14,True,Phage integrase family ,False,13848,2.0,0-2
+AG-896-M21,phage_AG-896-M21,True,Integrase,True,53947,0.0,0-2
+AG-453-N02,phage_AG-453-N02,True,Phage integrase family ,True,39410,2.0,0-2
+AG-895-F09,phage_AG-895-F09,True,Phage integrase family ,False,16144,0.0,0-2
+AH-326-G03,phage_AH-326-G03,True,putative integrase ,True,62335,1.0,0-2
+AG-896-J21,phage_AG-896-J21,True,Phage integrase family ,True,27660,0.0,0-2
+AG-453-A04,phage_AG-453-A04,True,Phage integrase family ,False,35887,0.0,0-2
+AG-365-B23,phage_AG-365-B23,True,Phage integrase family ,True,84624,0.0,0-2
+AG-414-J07,phage_AG-414-J07,True,phage integrase ,True,239670,4.0,3-10
+AG-895-E20,phage_AG-895-E20,True,Phage integrase family ,True,20477,0.0,0-2
+AG-896-G21,phage_AG-896-G21,True,integrase arm-type DNA-binding domain-containing protein ,True,51428,0.0,0-2
+AG-917-O13,phage_AG-917-O13,True,integrase ,False,10597,0.0,0-2
+AG-900-N03,phage_AG-900-N03,True,Phage integrase family ,False,27495,0.0,0-2
+AG-901-N23,phage_AG-901-N23,True,Phage integrase family ,True,55293,0.0,0-2
+AG-359-M14,phage_AG-359-M14,True,site-specific integrase ,False,139580,6.0,3-10
+AG-422-M20,phage_AG-422-M20,True,Phage integrase family ,False,34395,0.0,0-2
+AH-321-A23,phage_AH-321-A23,True,integrase ,False,58674,3.0,3-10
+AG-920-D06,phage_AG-920-D06,True,putative integrase/recombinase protein ,False,18900,1.0,0-2
+AG-892-F15,phage_AG-892-F15,True,integrase ,True,43820,2.0,0-2
+AG-901-I05,phage_AG-901-I05,True,Phage integrase family ,False,21830,0.0,0-2
+AG-359-N20,phage_AG-359-N20,True,phage integrase ,False,73200,0.0,0-2
+AG-470-O10,phage_AG-470-O10,True,Phage integrase family ,True,54035,1.0,0-2
+AG-422-F21,phage_AG-422-F21,True,putative integrase ,False,630962,18.0,>10
+AG-410-P02,phage_AG-410-P02,False,,True,145694,5.0,3-10
+AG-410-L06,phageB_AG-410-L06,False,,False,274924,15.0,>10
+AG-410-N09,phageA_AG-410-N09,False,,True,782904,27.0,>10
+AG-410-N09,phageB_AG-410-N09,False,,True,320908,5.0,3-10
+AG-410-E16,phage_AG-410-E16,False,,False,55541,0.0,0-2
+AG-410-M03,phageA_AG-410-M03,False,,True,235273,8.0,3-10
+AG-410-G05,phageB_AG-410-G05,False,,False,158659,8.0,3-10
+AG-404-J19,phage_AG-404-J19,False,,True,149505,2.0,0-2
+AG-361-O17,phage_AG-361-O17,False,,False,54330,0.0,0-2
+AG-360-N17,phage_AG-360-N17,False,,False,23589,0.0,0-2
+AG-359-P23,phage_AG-359-P23,False,,True,96808,1.0,0-2
+AG-359-J16,phage_AG-359-J16,False,,True,156732,9.0,3-10
+AG-343-K11,phage_AG-343-K11,False,,False,120131,0.0,0-2
+AG-343-J18,phage_AG-343-J18,False,,False,62200,0.0,0-2
+AG-343-P16,phage_AG-343-P16,False,,True,425970,18.0,>10
+AG-343-E13,phage_AG-343-E13,False,,False,16401,0.0,0-2
+AG-343-B16,phage_AG-343-B16,False,,True,188669,6.0,3-10
+AG-337-I11,phage_AG-337-I11,False,,True,66505,1.0,0-2
+AG-333-F18,phage_AG-333-F18,False,,True,36611,1.0,0-2
+AG-333-F22,phage_AG-333-F22,False,,True,58337,3.0,3-10
+AG-325-L04,phage_AG-325-L04,False,,True,120276,3.0,3-10
+AG-404-F18,phage_AG-404-F18,False,,False,27716,0.0,0-2
+AG-404-I05,phage_AG-404-I05,False,,False,103108,5.0,3-10
+AG-404-G18,phage_AG-404-G18,False,,False,22120,0.0,0-2
+AG-404-I02,phage_AG-404-I02,False,,True,19339,0.0,0-2
+AG-404-G13,phage_AG-404-G13,False,,False,48065,3.0,3-10
+AG-390-F11,phage_AG-390-F11,False,,True,38151,0.0,0-2
+AG-365-A09,phage_AG-365-A09,False,,True,466723,10.0,3-10
+AG-365-A06,phage_AG-365-A06,False,,False,44852,0.0,0-2
+AG-365-B08,phage_AG-365-B08,False,,False,38892,0.0,0-2
+AG-362-D09,phage_AG-362-D09,False,,False,25216,1.0,0-2
+AG-362-I22,phage_AG-362-I22,False,,False,88435,1.0,0-2
+AG-362-G09,phage_AG-362-G09,False,,True,73453,0.0,0-2
+AG-362-D02,phage_AG-362-D02,False,,False,28490,2.0,0-2
+AG-410-L22,phageA_AG-410-L22,False,,True,390585,3.0,3-10
+AG-313-C05,phage_AG-313-C05,False,,True,155751,2.0,0-2
+AG-422-C02,phage_AG-422-C02,False,,False,18807,0.0,0-2
+AG-422-F23,phage_AG-422-F23,False,,False,37725,0.0,0-2
+AG-422-A18,phage_AG-422-A18,False,,False,113355,2.0,0-2
+AG-422-E11,phage_AG-422-E11,False,,True,95940,1.0,0-2
+AG-422-P03,phage_AG-422-P03,False,,False,106853,1.0,0-2
+AG-422-K09,phage_AG-422-K09,False,,True,456508,13.0,>10
+AG-422-A08,phage_AG-422-A08,False,,True,25760,0.0,0-2
+AG-422-K04,phageB_AG-422-K04,False,,False,188418,2.0,0-2
+AG-422-F03,phageB_AG-422-F03,False,,False,507698,18.0,>10
+AG-422-M22,phage_AG-422-M22,False,,False,25015,0.0,0-2
+AG-422-F03,phageA_AG-422-F03,False,,True,261208,3.0,3-10
+AG-422-K04,phageA_AG-422-K04,False,,True,271802,12.0,>10
+AG-422-A06,phage_AG-422-A06,False,,False,148630,2.0,0-2
+AG-422-F07,phageA_AG-422-F07,False,,True,454692,17.0,>10
+AG-422-G20,phage_AG-422-G20,False,,False,50233,2.0,0-2
+AG-422-N02,phage_AG-422-N02,False,,False,45852,1.0,0-2
+AG-422-E06,phage_AG-422-E06,False,,False,145386,5.0,3-10
+AG-410-N09,phageC_AG-410-N09,False,,True,227626,4.0,3-10
+AG-410-E04,phage_AG-410-E04,False,,False,65422,0.0,0-2
+AG-410-O06,phageA_AG-410-O06,False,,True,111870,2.0,0-2
+AG-410-P15,phage_AG-410-P15,False,,True,271694,2.0,0-2
+AG-410-G05,phageC_AG-410-G05,False,,False,69830,0.0,0-2
+AG-410-G05,phageA_AG-410-G05,False,,False,136173,0.0,0-2
+AG-410-C21,phage_AG-410-C21,False,,False,31017,4.0,3-10
+AG-410-D11,phage_AG-410-D11,False,,True,326640,2.0,0-2
+AG-410-K11,phage_AG-410-K11,False,,False,55569,0.0,0-2
+AG-410-N02,phage_AG-410-N02,False,,False,36757,0.0,0-2
+AG-410-O06,phageB_AG-410-O06,False,,False,19642,1.0,0-2
+AG-414-I23,phage_AG-414-I23,False,,False,137730,6.0,3-10
+AG-414-F11,phage_AG-414-F11,False,,False,36393,1.0,0-2
+AG-414-C05,phageC_AG-414-C05,False,,False,108669,0.0,0-2
+AG-414-C10,phage_AG-414-C10,False,,False,78810,0.0,0-2
+AG-414-I03,phage_AG-414-I03,False,,False,91884,1.0,0-2
+AG-414-B23,phage_AG-414-B23,False,,False,57668,0.0,0-2
+AG-414-C13,phage_AG-414-C13,False,,False,79976,0.0,0-2
+AG-414-C15,phage_AG-414-C15,False,,False,23537,0.0,0-2
+AG-414-O23,phage_AG-414-O23,False,,False,172794,4.0,3-10
+AH-324-B02,phage_AH-324-B02,False,,True,56834,1.0,0-2
+AG-457-P10,phage_AG-457-P10,False,,True,78592,5.0,3-10
+AG-461-J13,phage_AG-461-J13,False,,False,29812,0.0,0-2
+AG-461-G14,phage_AG-461-G14,False,,False,28752,1.0,0-2
+AG-461-F04,phage_AG-461-F04,False,,False,49690,0.0,0-2
+AG-457-K16,phageB_AG-457-K16,False,,False,78986,2.0,0-2
+AG-457-C07,phage_AG-457-C07,False,,False,139574,9.0,3-10
+AG-457-A06,phage_AG-457-A06,False,,False,39160,0.0,0-2
+AG-457-P14,phage_AG-457-P14,False,,False,44741,0.0,0-2
+AG-457-M18,phage_AG-457-M18,False,,False,37802,0.0,0-2
+AG-457-G07,phage_AG-457-G07,False,,False,48333,0.0,0-2
+AG-457-D14,phage_AG-457-D14,False,,False,53492,1.0,0-2
+AG-457-C17,phage_AG-457-C17,False,,False,164065,4.0,3-10
+AG-313-E05,phage_AG-313-E05,False,,True,145990,4.0,3-10
+AG-464-L14,phage_AG-464-L14,False,,False,45817,1.0,0-2
+AG-464-M19,phage_AG-464-M19,False,,False,23857,0.0,0-2
+AG-461-L05,phage_AG-461-L05,False,,False,52749,2.0,0-2
+AG-464-K14,phage_AG-464-K14,False,,False,11301,2.0,0-2
+AG-464-J23,phage_AG-464-J23,False,,False,42862,2.0,0-2
+AG-464-J15,phage_AG-464-J15,False,,False,15791,0.0,0-2
+AG-464-J03,phage_AG-464-J03,False,,False,10331,0.0,0-2
+AG-464-J02,phage_AG-464-J02,False,,False,28084,0.0,0-2
+AG-464-I21,phage_AG-464-I21,False,,True,200006,1.0,0-2
+AG-464-G22,phage_AG-464-G22,False,,False,32063,2.0,0-2
+AG-464-C04,phage_AG-464-C04,False,,False,29738,0.0,0-2
+AG-464-B22,phage_AG-464-B22,False,,False,24555,2.0,0-2
+AG-464-A02,phage_AG-464-A02,False,,False,21302,0.0,0-2
+AG-461-N07,phage_AG-461-N07,False,,False,54788,0.0,0-2
+AG-447-A07,phage_AG-447-A07,False,,True,290054,3.0,3-10
+AG-447-K18,phage_AG-447-K18,False,,False,21975,2.0,0-2
+AG-447-G13,phage_AG-447-G13,False,,False,44507,1.0,0-2
+AG-447-E23,phage_AG-447-E23,False,,False,186594,8.0,3-10
+AG-447-E13,phage_AG-447-E13,False,,False,66034,0.0,0-2
+AG-447-E05,phage_AG-447-E05,False,,False,118380,0.0,0-2
+AG-447-D18,phage_AG-447-D18,False,,False,38616,0.0,0-2
+AG-447-B13,phage_AG-447-B13,False,,False,25483,0.0,0-2
+AG-447-A15,phage_AG-447-A15,False,,False,51889,2.0,0-2
+AG-457-B18,phage_AG-457-B18,False,,False,29275,1.0,0-2
+AG-439-M08,phage_AG-439-M08,False,,False,117269,2.0,0-2
+AG-439-K17,phage_AG-439-K17,False,,False,45536,0.0,0-2
+AG-439-I03,phage_AG-439-I03,False,,False,63081,3.0,3-10
+AG-447-L21,phage_AG-447-L21,False,,False,62606,1.0,0-2
+AG-457-B17,phage_AG-457-B17,False,,False,62833,2.0,0-2
+AG-457-A21,phage_AG-457-A21,False,,False,152176,1.0,0-2
+AG-453-O18,phage_AG-453-O18,False,,False,37961,0.0,0-2
+AG-453-O08,phage_AG-453-O08,False,,False,66215,2.0,0-2
+AG-453-N23,phage_AG-453-N23,False,,False,57002,1.0,0-2
+AG-453-M05,phage_AG-453-M05,False,,False,35107,0.0,0-2
+AG-453-D04,phage_AG-453-D04,False,,False,38110,1.0,0-2
+AG-453-B21,phage_AG-453-B21,False,,False,90452,3.0,3-10
+AG-453-A14,phage_AG-453-A14,False,,False,36450,2.0,0-2
+AG-470-A17,phage_AG-470-A17,False,,False,19872,1.0,0-2
+AG-337-J18,phage_AG-337-J18,False,,False,53752,4.0,3-10
+AG-337-F21,phage_AG-337-F21,False,,False,26896,0.0,0-2
+AG-333-J23,phage_AG-333-J23,False,,True,101678,3.0,3-10
+AG-325-I09,phage_AG-325-I09,False,,False,37146,0.0,0-2
+AG-319-K21,phage_AG-319-K21,False,,False,30063,0.0,0-2
+AG-319-G21,phage_AG-319-G21,False,,False,46593,1.0,0-2
+AH-326-E20,phage_AH-326-E20,False,,True,151526,2.0,0-2
+AH-326-E17,phage_AH-326-E17,False,,True,148634,0.0,0-2
+AH-326-C17,phage_AH-326-C17,False,,True,93326,1.0,0-2
+AH-324-M11,phage_AH-324-M11,False,,False,146974,0.0,0-2
+AH-287-K11,phage_AH-287-K11,False,,True,151451,1.0,0-2
+AH-324-J03,phage_AH-324-J03,False,,True,24704,2.0,0-2
+AH-324-F13,phage_AH-324-F13,False,,True,218058,0.0,0-2
+AH-321-M02,phage_AH-321-M02,False,,True,180412,1.0,0-2
+AH-321-G10,phage_AH-321-G10,False,,False,76582,0.0,0-2
+AH-287-I14,phage_AH-287-I14,False,,False,12778,1.0,0-2
+AH-287-N09,phage_AH-287-N09,False,,True,100622,0.0,0-2
+AH-287-M17,phage_AH-287-M17,False,,True,54479,0.0,0-2
+AG-365-E21,phage_AG-365-E21,False,,False,19005,0.0,0-2
+AH-287-P11,phage_AH-287-P11,False,,False,46835,1.0,0-2
+AH-287-J11,phage_AH-287-J11,False,,False,55030,0.0,0-2
+AG-464-F14,phage_AG-464-F14,False,,False,37545,0.0,0-2
+AG-435-E13,phage_AG-435-E13,False,,False,43063,1.0,0-2
+AH-287-J19,phage_AH-287-J19,False,,True,88113,1.0,0-2
+AG-898-N17,phage_AG-898-N17,False,,True,286433,5.0,3-10
+AG-911-A11,phage_AG-911-A11,False,,False,28244,0.0,0-2
+AG-908-C14,phage_AG-908-C14,False,,False,33338,2.0,0-2
+AG-905-O11,phage_AG-905-O11,False,,False,21887,0.0,0-2
+AG-905-M18,phage_AG-905-M18,False,,True,34960,0.0,0-2
+AG-901-N08,phage_AG-901-N08,False,,False,65586,2.0,0-2
+AG-900-F22,phage_AG-900-F22,False,,False,14231,0.0,0-2
+AG-899-J05,phage_AG-899-J05,False,,False,66598,1.0,0-2
+AG-895-P04,phage_AG-895-P04,False,,False,28188,0.0,0-2
+AH-287-E02,phage_AH-287-E02,False,,False,207514,1.0,0-2
+AG-891-K07,phage_AG-891-K07,False,,True,22293,1.0,0-2
+AG-470-P20,phage_AG-470-P20,False,,True,45594,0.0,0-2
+AG-470-O07,phage_AG-470-O07,False,,False,11416,0.0,0-2
+AG-470-L10,phage_AG-470-L10,False,,False,15019,0.0,0-2
+AG-470-G20,phage_AG-470-G20,False,,True,161666,2.0,0-2
+AG-470-G06,phage_AG-470-G06,False,,False,50745,0.0,0-2
+AG-470-E04,phage_AG-470-E04,False,,True,43848,0.0,0-2
+AG-913-D15,phage_AG-913-D15,False,,False,200629,1.0,0-2
+AG-913-I21,phage_AG-913-I21,False,,False,113844,0.0,0-2
+AG-926-E21,phage_AG-926-E21,False,,False,25266,0.0,0-2
+AG-924-E23,phage_AG-924-E23,False,,False,28995,2.0,0-2
+AG-923-O15,phage_AG-923-O15,False,,False,93405,3.0,3-10
+AG-923-L09,phage_AG-923-L09,False,,False,37071,0.0,0-2
+AG-923-G18,phage_AG-923-G18,False,,False,13751,0.0,0-2
+AG-920-O22,phage_AG-920-O22,False,,True,111008,1.0,0-2
+AG-920-J21,phage_AG-920-J21,False,,True,54182,1.0,0-2
+AG-920-F02,phage_AG-920-F02,False,,False,95077,4.0,3-10
+AG-919-N05,phage_AG-919-N05,False,,False,35654,1.0,0-2
+AG-919-D15,phage_AG-919-D15,False,,True,27048,0.0,0-2
+AG-917-K09,phage_AG-917-K09,False,,False,11359,0.0,0-2
+AG-917-D20,phage_AG-917-D20,False,,True,45295,0.0,0-2
+AG-917-B09,phage_AG-917-B09,False,,False,10154,0.0,0-2
+AG-916-K08,phage_AG-916-K08,False,,False,57717,0.0,0-2
+AG-916-E18,phage_AG-916-E18,False,,False,19136,0.0,0-2
+AG-916-C16,phage_AG-916-C16,False,,False,19380,0.0,0-2
+AG-916-B16,phage_AG-916-B16,False,,False,72052,0.0,0-2
+AG-916-B03,phage_AG-916-B03,False,,True,35573,0.0,0-2
+AG-915-J17,phage_AG-915-J17,False,,True,90286,0.0,0-2
+AG-915-E17,phage_AG-915-E17,False,,False,76106,0.0,0-2
+AG-914-E13,phage_AG-914-E13,False,,False,56494,0.0,0-2
+AG-913-J16,phage_AG-913-J16,False,,True,71364,2.0,0-2
+AG-426-D16,phage_AG-426-D16,False,,False,10339,0.0,0-2
+AG-439-A17,phage_AG-439-A17,False,,False,32975,0.0,0-2
+AG-426-K10,phage_AG-426-K10,False,,True,62701,0.0,0-2
+AG-430-J11,phage_AG-430-J11,False,,False,87430,0.0,0-2
+AG-435-C14,phage_AG-435-C14,False,,False,31569,0.0,0-2
+AG-439-A18,phage_AG-439-A18,False,,False,23981,1.0,0-2
+AG-439-K06,phage_AG-439-K06,False,,False,22181,0.0,0-2
+AG-439-N21,phage_AG-439-N21,False,,False,19501,0.0,0-2
+AG-447-O18,phage_AG-447-O18,False,,True,27957,2.0,0-2
+AG-426-K06,phage_AG-426-K06,False,,False,51467,1.0,0-2
+AG-426-D06,phage_AG-426-D06,False,,True,148897,2.0,0-2
+AG-426-C09,phage_AG-426-C09,False,,False,70440,2.0,0-2
+AG-457-F11,phage_AG-457-F11,False,,False,22835,0.0,0-2
+AG-457-K16,phageC_AG-457-K16,False,,False,47991,0.0,0-2
+AG-453-C11,phage_AG-453-C11,False,,False,50141,0.0,0-2
+AG-404-I11,phage_AG-404-I11,False,,False,16160,2.0,0-2
+AG-390-E21,phage_AG-390-E21,False,,True,22897,0.0,0-2
+AG-422-I20,phage_AG-422-I20,False,,False,128264,3.0,3-10
+AG-422-I18,phage_AG-422-I18,False,,False,53306,1.0,0-2
+AH-326-K09,phage_AH-326-K09,False,,True,241772,3.0,3-10
+AH-324-L18,phage_AH-324-L18,False,,False,19298,0.0,0-2
+AH-326-K07,phage_AH-326-K07,False,,False,46449,0.0,0-2
+AH-326-O17,phage_AH-326-O17,False,,False,55275,0.0,0-2
+AG-359-L02,phage_AG-359-L02,False,,True,18313,0.0,0-2
+AG-414-G13,phage_AG-414-G13,False,,True,33197,0.0,0-2
+AG-422-F10,phage_AG-422-F10,False,,True,13053,0.0,0-2
+AH-321-G16,phage_AH-321-G16,False,,False,60612,0.0,0-2
+AG-461-K05,phage_AG-461-K05,False,,True,29527,0.0,0-2
+AG-915-G09,phage_AG-915-G09,False,,True,62381,2.0,0-2
+AG-898-B02,phage_AG-898-B02,False,,True,21298,0.0,0-2
+AG-896-J04,phage_AG-896-J04,False,,True,22283,0.0,0-2
+AG-894-L14,phage_AG-894-L14,False,,False,18697,0.0,0-2
+AG-410-F17,phage_AG-410-F17,False,,False,28932,0.0,0-2
+AG-404-J17,phage_AG-404-J17,False,,True,25802,0.0,0-2
+AG-914-J03,phage_AG-914-J03,False,,True,18042,0.0,0-2
+AG-892-C19,phage_AG-892-C19,False,,True,45860,0.0,0-2
+AH-287-G02,phage_AH-287-G02,False,,False,139150,9.0,3-10
+AG-924-O09,phage_AG-924-O09,False,,False,16731,0.0,0-2
+AG-895-I16,phage_AG-895-I16,False,,False,53891,0.0,0-2
+AG-901-B09,phage_AG-901-B09,False,,False,25813,0.0,0-2
+AG-903-N17,phage_AG-903-N17,False,,False,14456,1.0,0-2
+AG-893-G21,phage_AG-893-G21,False,,False,25351,2.0,0-2
+AG-915-E09,phage_AG-915-E09,False,,False,31497,0.0,0-2
+AG-920-B08,phage_AG-920-B08,False,,False,31432,0.0,0-2
+AG-917-P16,phage_AG-917-P16,False,,True,37071,1.0,0-2
+AG-916-N02,phage_AG-916-N02,False,,False,11340,0.0,0-2
+AG-916-D22,phage_AG-916-D22,False,,False,29589,0.0,0-2
+AG-915-A05,phage_AG-915-A05,False,,False,39132,0.0,0-2
+AG-912-O17,phage_AG-912-O17,False,,False,11994,0.0,0-2
+AG-912-O08,phage_AG-912-O08,False,,False,49096,0.0,0-2
+AG-909-I18,phage_AG-909-I18,False,,True,34706,0.0,0-2
+AG-909-E03,phage_AG-909-E03,False,,False,30027,0.0,0-2
+AG-907-E08,phage_AG-907-E08,False,,False,36302,0.0,0-2
+AG-911-A18,phage_AG-911-A18,False,,False,98519,0.0,0-2
+AG-897-O14,phage_AG-897-O14,False,,False,18901,0.0,0-2
+AG-435-I04,phage_AG-435-I04,False,,False,108245,1.0,0-2
+AG-439-K02,phage_AG-439-K02,False,,False,36773,0.0,0-2
+AG-435-J16,phage_AG-435-J16,False,,False,23476,1.0,0-2
+AG-435-A19,phage_AG-435-A19,False,,False,41633,0.0,0-2
+AG-430-D05,phage_AG-430-D05,False,,True,151933,3.0,3-10
+AG-430-B06,phage_AG-430-B06,False,,False,64800,0.0,0-2
+AG-426-P10,phage_AG-426-P10,False,,False,28599,1.0,0-2
+AG-439-E20,phage_AG-439-E20,False,,False,17543,0.0,0-2
+AG-913-K03,phage_AG-913-K03,False,,False,15007,0.0,0-2
+AG-333-K13,phage_AG-333-K13,False,,False,14858,0.0,0-2
+AG-343-E22,phage_AG-343-E22,False,,False,27695,0.0,0-2
+AG-343-I09,phage_AG-343-I09,False,,False,75373,0.0,0-2
+AG-319-J13,phage_AG-319-J13,False,,False,44197,0.0,0-2
+AG-319-C15,phage_AG-319-C15,False,,False,51336,0.0,0-2
+AG-313-D06,phage_AG-313-D06,False,,False,164361,1.0,0-2
+AG-365-G13,phage_AG-365-G13,False,,False,14683,0.0,0-2
+AG-365-A22,phage_AG-365-A22,False,,False,306999,7.0,3-10
+AG-360-I23,phage_AG-360-I23,False,,False,26738,0.0,0-2
+AG-359-O19,phage_AG-359-O19,False,,True,119828,1.0,0-2
+AH-287-L15,phage_AH-287-L15,False,,False,27287,0.0,0-2
+AG-925-C07,phage_AG-925-C07,False,,True,43439,0.0,0-2
+AG-916-J07,phage_AG-916-J07,False,,False,28775,0.0,0-2
+AG-916-N13,phage_AG-916-N13,False,,False,74872,1.0,0-2
+AG-439-G02,phage_AG-439-G02,False,,False,19773,0.0,0-2
+AG-430-A01,phage_AG-430-A01,False,,False,59736,1.0,0-2
+AG-439-D15,phage_AG-439-D15,False,,False,44255,4.0,3-10
+AG-913-E13,phage_AG-913-E13,False,,False,123686,8.0,3-10
+AG-912-O18,phage_AG-912-O18,False,,False,32295,0.0,0-2
+AG-914-A23,phage_AG-914-A23,False,,False,26301,0.0,0-2
+AG-914-G03,phage_AG-914-G03,False,,False,25231,0.0,0-2
+AG-911-O14,phage_AG-911-O14,False,,False,24089,0.0,0-2
+AG-911-J13,phage_AG-911-J13,False,,False,31633,1.0,0-2
+AG-911-L19,phage_AG-911-L19,False,,False,59945,0.0,0-2
+AG-912-E18,phage_AG-912-E18,False,,False,32916,2.0,0-2
+AG-912-L17,phage_AG-912-L17,False,,False,28969,2.0,0-2
+AG-912-L06,phage_AG-912-L06,False,,False,50944,0.0,0-2
+AG-912-L07,phage_AG-912-L07,False,,False,60309,0.0,0-2
+AG-914-L23,phage_AG-914-L23,False,,False,38870,0.0,0-2
+AG-916-D05,phage_AG-916-D05,False,,False,39128,0.0,0-2
+AG-915-L05,phage_AG-915-L05,False,,False,28730,0.0,0-2
+AG-915-N08,phage_AG-915-N08,False,,False,48071,4.0,3-10
+AG-916-D16,phage_AG-916-D16,False,,True,22652,1.0,0-2
+AG-908-A23,phage_AG-908-A23,False,,False,29863,0.0,0-2
+AG-907-N03,phage_AG-907-N03,False,,False,69080,3.0,3-10
+AG-907-I10,phage_AG-907-I10,False,,False,30404,2.0,0-2
+AG-907-J13,phage_AG-907-J13,False,,False,32102,1.0,0-2
+AG-907-E13,phage_AG-907-E13,False,,False,22866,4.0,3-10
+AG-908-F15,phage_AG-908-F15,False,,False,30927,2.0,0-2
+AG-905-A18,phage_AG-905-A18,False,,False,74495,4.0,3-10
+AG-905-M04,phage_AG-905-M04,False,,False,30458,0.0,0-2
+AG-907-C19,phage_AG-907-C19,False,,False,61122,1.0,0-2
+AG-908-J20,phage_AG-908-J20,False,,False,23017,0.0,0-2
+AG-910-K03,phage_AG-910-K03,False,,False,49296,1.0,0-2
+AG-910-D08,phage_AG-910-D08,False,,False,117984,4.0,3-10
+AG-910-F10,phage_AG-910-F10,False,,True,20083,1.0,0-2
+AG-910-N05,phage_AG-910-N05,False,,False,25306,0.0,0-2
+AG-909-L07,phage_AG-909-L07,False,,False,53983,5.0,3-10
+AG-439-C23,phage_AG-439-C23,False,,True,147664,3.0,3-10
+AG-925-A18,phage_AG-925-A18,False,,False,26065,0.0,0-2
+AG-925-B05,phage_AG-925-B05,False,,False,33612,1.0,0-2
+AG-925-N07,phage_AG-925-N07,False,,False,23180,1.0,0-2
+AH-287-B19,phage_AH-287-B19,False,,False,51501,2.0,0-2
+AG-925-A11,phage_AG-925-A11,False,,False,104962,7.0,3-10
+AH-287-C15,phage_AH-287-C15,False,,False,58274,5.0,3-10
+AG-924-F18,phage_AG-924-F18,False,,False,134878,5.0,3-10
+AH-287-C23,phage_AH-287-C23,False,,False,72219,7.0,3-10
+AH-287-L04,phage_AH-287-L04,False,,False,27557,1.0,0-2
+AG-919-D18,phage_AG-919-D18,False,,False,47998,1.0,0-2
+AG-919-F18,phage_AG-919-F18,False,,True,20697,2.0,0-2
+AG-919-G14,phage_AG-919-G14,False,,False,29919,0.0,0-2
+AG-919-J08,phage_AG-919-J08,False,,False,25413,3.0,3-10
+AG-918-D04,phage_AG-918-D04,False,,False,12032,0.0,0-2
+AG-919-N22,phage_AG-919-N22,False,,True,74556,2.0,0-2
+AG-920-B05,phage_AG-920-B05,False,,False,32130,0.0,0-2
+AG-917-K19,phage_AG-917-K19,False,,False,90854,6.0,3-10
+AG-917-L17,phage_AG-917-L17,False,,False,47025,0.0,0-2
+AG-920-G14,phage_AG-920-G14,False,,False,25689,3.0,3-10
+AG-362-D18,phage_AG-362-D18,False,,False,10985,1.0,0-2
+AG-361-P10,phage_AG-361-P10,False,,False,39030,0.0,0-2
+AG-360-N15,phage_AG-360-N15,False,,False,23181,1.0,0-2
+AG-360-F03,phage_AG-360-F03,False,,False,37425,3.0,3-10
+AG-360-P11,phage_AG-360-P11,False,,False,28386,0.0,0-2
+AG-422-G11,phage_AG-422-G11,False,,False,33440,1.0,0-2
+AG-422-J20,phage_AG-422-J20,False,,False,22688,1.0,0-2
+AG-422-A10,phage_AG-422-A10,False,,False,36261,2.0,0-2
+AG-404-L13,phage_AG-404-L13,False,,False,62340,0.0,0-2
+AG-422-D16,phage_AG-422-D16,False,,False,26464,0.0,0-2
+AG-904-C03,phage_AG-904-C03,False,,False,22015,4.0,3-10
+AG-349-E22,phage_AG-349-E22,False,,False,16523,0.0,0-2
+AG-333-M13,phage_AG-333-M13,False,,False,18454,1.0,0-2
+AG-337-J16,phage_AG-337-J16,False,,False,23991,0.0,0-2
+AG-337-K19,phage_AG-337-K19,False,,False,31507,2.0,0-2
+AG-359-A06,phage_AG-359-A06,False,,True,327455,6.0,3-10
+AG-359-A23,phage_AG-359-A23,False,,False,83725,3.0,3-10
+AG-325-C16,phage_AG-325-C16,False,,False,42100,1.0,0-2
+AG-313-P06,phage_AG-313-P06,False,,False,31314,1.0,0-2
+AG-313-K06,phage_AG-313-K06,False,,False,28591,0.0,0-2
+AG-426-I04,phage_AG-426-I04,False,,False,26933,1.0,0-2
+AG-898-M06,phage_AG-898-M06,False,,True,24175,0.0,0-2
+AG-898-K17,phage_AG-898-K17,False,,False,11265,1.0,0-2
+AG-898-A15,phage_AG-898-A15,False,,False,26848,1.0,0-2
+AG-899-A07,phage_AG-899-A07,False,,False,21343,1.0,0-2
+AG-896-L16,phage_AG-896-L16,False,,False,34130,5.0,3-10
+AG-896-I18,phage_AG-896-I18,False,,False,88694,4.0,3-10
+AG-896-O03,phage_AG-896-O03,False,,False,26948,0.0,0-2
+AG-898-A05,phage_AG-898-A05,False,,False,21712,1.0,0-2
+AG-897-B22,phage_AG-897-B22,False,,False,24197,1.0,0-2
+AG-901-O08,phage_AG-901-O08,False,,False,38858,0.0,0-2
+AG-901-G02,phage_AG-901-G02,False,,True,149125,0.0,0-2
+AG-900-M15,phage_AG-900-M15,False,,False,43324,0.0,0-2
+AG-899-M17,phage_AG-899-M17,False,,False,18644,0.0,0-2
+AG-899-O10,phage_AG-899-O10,False,,False,149557,1.0,0-2
+AG-900-F07,phage_AG-900-F07,False,,False,38974,0.0,0-2
+AG-901-C05,phage_AG-901-C05,False,,False,34734,0.0,0-2
+AG-461-C23,phage_AG-461-C23,False,,False,31751,1.0,0-2
+AG-453-P06,phage_AG-453-P06,False,,False,59554,2.0,0-2
+AG-891-A17,phage_AG-891-A17,False,,False,38575,2.0,0-2
+AG-896-C07,phage_AG-896-C07,False,,False,16133,0.0,0-2
+AG-430-N23,phage_AG-430-N23,False,,False,42953,1.0,0-2
+AG-447-O15,phage_AG-447-O15,False,,False,17670,0.0,0-2
+AG-891-G11,phage_AG-891-G11,False,,False,53436,0.0,0-2
+AG-894-C04,phage_AG-894-C04,False,,False,29263,2.0,0-2
+AG-892-J20,phage_AG-892-J20,False,,False,33682,5.0,3-10
+AG-892-B04,phage_AG-892-B04,False,,True,23937,0.0,0-2
+AH-287-M19,phage_AH-287-M19,False,,False,35460,0.0,0-2
+AH-287-M21,phage_AH-287-M21,False,,False,59503,1.0,0-2
+AG-422-F07,phageB_AG-422-F07,False,,False,59069,1.0,0-2
+AG-422-I07,phageA_AG-422-I07,False,,False,44053,0.0,0-2
+AG-422-I07,phageB_AG-422-I07,False,,False,26571,2.0,0-2
+AG-422-J07,phage_AG-422-J07,False,,False,39778,2.0,0-2
+AG-422-J21,phage_AG-422-J21,False,,True,85667,2.0,0-2
+AG-422-K02,phageB_AG-422-K02,False,,False,296378,2.0,0-2
+AG-414-D20,phage_AG-414-D20,False,,True,18172,1.0,0-2
+AG-414-L23,phage_AG-414-L23,False,,False,57537,0.0,0-2
+AG-410-C07,phage_AG-410-C07,False,,True,224061,16.0,>10
+AG-414-A23,phage_AG-414-A23,False,,False,64444,0.0,0-2
+AG-414-C05,phageA_AG-414-C05,False,,False,206640,9.0,3-10
+AG-414-C05,phageB_AG-414-C05,False,,False,89045,0.0,0-2
+AG-414-O04,phage_AG-414-O04,False,,False,114066,0.0,0-2
+AG-422-E10,phage_AG-422-E10,False,,False,216987,6.0,3-10
+AG-414-P02,phage_AG-414-P02,False,,True,200991,7.0,3-10
+AG-422-O20,phage_AG-422-O20,False,,False,42545,0.0,0-2
+AG-426-I22,phage_AG-426-I22,False,,False,15023,0.0,0-2
+AG-422-P19,phage_AG-422-P19,False,,False,58520,2.0,0-2
+AG-435-F23,phage_AG-435-F23,False,,False,10381,0.0,0-2
+AG-435-M20,phage_AG-435-M20,False,,False,10700,0.0,0-2
+AG-435-P04,phage_AG-435-P04,False,,True,28515,1.0,0-2
+AG-422-M10,phage_AG-422-M10,False,,False,27697,0.0,0-2
+AG-422-N22,phage_AG-422-N22,False,,False,20367,0.0,0-2
+AG-333-E20,phage_AG-333-E20,False,,False,22965,1.0,0-2
+AG-325-M21,phage_AG-325-M21,False,,False,36078,2.0,0-2
+AG-333-P03,phage_AG-333-P03,False,,True,101093,2.0,0-2
+AG-319-G09,phage_AG-319-G09,False,,False,26861,0.0,0-2
+AG-359-E22,phage_AG-359-E22,False,,False,10100,0.0,0-2
+AG-349-C13,phage_AG-349-C13,False,,False,41786,3.0,3-10
+AG-343-K03,phage_AG-343-K03,False,,False,241824,14.0,>10
+AG-343-K10,phage_AG-343-K10,False,,False,14887,1.0,0-2
+AH-324-A03,phage_AH-324-A03,False,,True,24901,0.0,0-2
+AH-321-J10,phage_AH-321-J10,False,,False,59792,1.0,0-2
+AH-324-D06,phage_AH-324-D06,False,,False,60563,1.0,0-2
+AH-287-P15,phage_AH-287-P15,False,,False,49284,0.0,0-2
+AH-287-O20,phage_AH-287-O20,False,,False,35161,1.0,0-2
+AH-326-F11,phage_AH-326-F11,False,,False,21239,0.0,0-2
+AH-324-L11,phage_AH-324-L11,False,,False,65842,7.0,3-10
+AH-324-J16,phage_AH-324-J16,False,,False,77194,2.0,0-2
+AH-326-D22,phage_AH-326-D22,False,,False,32299,0.0,0-2
+AG-410-L22,phageC_AG-410-L22,False,,False,138243,3.0,3-10
+AG-410-G17,phage_AG-410-G17,False,,False,63425,0.0,0-2
+AG-410-I11,phage_AG-410-I11,False,,False,59469,0.0,0-2
+AG-410-J22,phage_AG-410-J22,False,,True,92053,0.0,0-2
+AG-410-L06,phageA_AG-410-L06,False,,False,196858,2.0,0-2
+AG-410-P07,phage_AG-410-P07,False,,False,79060,0.0,0-2
+AG-410-N19,phage_AG-410-N19,False,,False,28210,0.0,0-2
+AG-410-O04,phage_AG-410-O04,False,,False,52975,0.0,0-2
+AG-365-I18,phage_AG-365-I18,False,,False,121358,3.0,3-10
+AG-365-C20,phage_AG-365-C20,False,,False,25360,1.0,0-2
+AG-365-J22,phage_AG-365-J22,False,,False,143549,9.0,3-10
+AG-390-D02,phage_AG-390-D02,False,,False,25035,2.0,0-2
+AG-365-B21,phage_AG-365-B21,False,,False,21308,1.0,0-2
+AG-365-A23,phage_AG-365-A23,False,,False,40986,1.0,0-2
